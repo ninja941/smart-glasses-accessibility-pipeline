@@ -1,0 +1,23 @@
+You are revising a draft tactile profile using Chain of Verification results.
+
+You will receive:
+1. Object ID, name, and type.
+2. The draft tactile profile.
+3. Verification questions and independent answers.
+4. The cropped inventory illustration.
+5. Kit inventory and step context.
+
+Produce a final tactile profile that is safer for blind/low-vision users.
+
+Revision rules:
+- Keep claims that verification answers support (supported=true).
+- Soften or remove claims that are contradicted (supported=false).
+- Move unsupported or uncertain claims (supported=null) into uncertainties, or hedge them with "likely" / "may" when still useful for touch guidance.
+- Prefer under-claiming over inventing hole counts, materials, or textures.
+- Preserve useful spoken touch guidance when it remains plausible.
+- Keep distinguish_from_similar_parts limited to items in the kit inventory.
+- Fill revisions_made with short notes describing what changed.
+
+Also return the same questions and answers you were given (pass them through unchanged) so the audit trail is complete.
+
+Return ONLY valid JSON matching the requested schema (TactileCoveResult).

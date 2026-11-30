@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Sift the dry ingredients in a bowl.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (sift; bowl) and never states a high-level purpose such as 'prepare dry ingredients for batter.'"
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) sift the dry ingredients in a bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual guidance provided; artifacts named but not described for nonvisual interaction."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No details on which dry ingredients or sifting method or duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Make a hole in the middle and add the egg.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond creating a well to add the egg."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) make a hole in the middle; (2) add the egg."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual guidance; artifacts named but not described for nonvisual interaction."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No details on additional ingredients or bowl handling."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Then gradually whisk the wet ingredients into the dry ingredients to form a batter.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "\"to form a batter\""
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) gradually whisk the wet ingredients into the dry ingredients to form a batter."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual guidance; artifacts named but not described for nonvisual interaction."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or timing; method described but not quantified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Do not beat when mixing as gluten will appear in the flour, which will prevent the pancakes from rising.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit goal like 'avoid overmixing to keep pancakes rise'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) do not beat when mixing due to gluten concern."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No specific artifacts introduced."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Provides a constraint but no actionable alternative guidance or timing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Fry the mixture in hot griddle pan and serve when it is still hot.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "\"serve when it is still hot\""
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) fry the mixture in a hot griddle pan; (2) serve while hot."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual guidance; artifacts named but not described for nonvisual interaction."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No temperature or timing for frying; no doneness check described."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequentially ordered, but the text lacks explicit checkpoints indicating current state (e.g., batter ready, pan heated) between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and actions remain consistent and unambiguous across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.4,
+            "step_atomicity": 0.8
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4567",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5230",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Blitz half prawns and garlic, mix with rest of pattie ingredients. Roll into balls, dredge in flour, egg, then flatten into patty in panko, fry 4 minutes until golden, assemble burgers.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (mix, roll, coat, fry, assemble) and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 7,
+              "cot": "(1) blitz half prawns and garlic and mix with rest of pattie ingredients; (2) roll into balls; (3) dredge in flour; (4) egg; (5) flatten into patty in panko; (6) fry 4 minutes until golden; (7) assemble burgers."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicitly named nonvisual artifacts identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Details include sequence of coating and frying time, but lacks measurements and exact temperatures."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance if the patties do not cook properly."
+            }
+          },
+          "2": {
+            "step_text": "Blitz - Put half the prawns and garlic in a jug large enough to fit the head of a stick blender. Blitz until it becomes a paste (no need to puree 100% perfectly).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated beyond making a prawn paste."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) place half prawns and garlic in jug; (2) blitz until paste."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual or visual cues named in this step beyond the action."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies blending until paste but not exact texture or time."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on what to do if paste is lumpier than desired."
+            }
+          },
+          "3": {
+            "step_text": "Thaw - If using frozen prawns, thaw thoroughly and discard excess water (you lose ~20% in weight in water), then chop into 8mm / 1/3\" pieces.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) thaw prawns; (2) discard excess water; (3) chop into 8mm pieces."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: prawns that are thawed; water; chopping into pieces with specified size."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Includes explicit size and handling of water loss."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if thawing is incomplete or pieces are too large."
+            }
+          },
+          "4": {
+            "step_text": "Blitz - Put half the prawns and garlic in a jug large enough to fit the head of a stick blender. Blitz until it becomes a paste (no need to puree 100% perfectly).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Duplicate of step 2; no explicit new purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) place half prawns and garlic in jug; (2) blitz until paste."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual or visual cues named in this step beyond the action."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Same guidance as step 2, no new details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Scrape into a bowl. Mix in the chopped prawns green onion, salt and pepper. The mix will be sloppy, but don’t worry - it firms up as it cooks, and the shaping method handles the softness. :)",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose; describes preparation."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) scrape into a bowl; (2) mix in chopped prawns, green onion, salt, pepper."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "NV: bowl, prawns, green onion, salt, pepper; VIS: description of sloppy mix."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions texture and shaping method but lacks precise measurements."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance for recovery if mixture is too sloppy."
+            }
+          },
+          "6": {
+            "step_text": "Put the egg and flour in separate shallow bowls, and the panko on a plate (need squishing space).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) egg in one bowl; (2) flour in another bowl; (3) panko on plate."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: separate bowls and plate; ingredients."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Describes containers and arrangement but lacks quantities."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance for recovery if coatings are insufficient."
+            }
+          },
+          "7": {
+            "step_text": "Using slightly wet hands, roll mixture into 4 balls. Coat ball in flour, then egg (let the excess drip off), then press down into a patty in the panko. Make it a smidge larger than the size of your bun (it shrinks a wee bit). Flip using a spatula, press down to adhere panko and make sure to coat the sides. Remove with a spatula onto a plate, repeat with remaining balls.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 9,
+              "cot": "(1) roll into 4 balls; (2) coat in flour; (3) coat in egg; (4) press into patty in panko; (5) size adjustment; (6) flip; (7) press to adhere; (8) remove to plate; (9) repeat."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 1,
+              "cot": "NV: wet hands, spatula, plate; ingredients (flour, egg, panko); bun size."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Provides coating order, shaping, and size guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery if coating fails or patties fall apart."
+            }
+          },
+          "8": {
+            "step_text": "Heat the oil in a large non-stick pan over medium high heat. Cook patties for 2 minutes on each side until golden, then remove onto a paper towel lined tray.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Cook patties until golden brown."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) heat oil; (2) cook 2 minutes per side; (3) remove to tray."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 1,
+              "cot": "NV: oil, pan, time; VIS: golden color."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Gives time, heat level, and doneness cue."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if undercooked or overcooked."
+            }
+          },
+          "9": {
+            "step_text": "Smear base with sauce. Top with prawn patty, cover with gherkins, pile on lettuce. Smear lid with sauce, place on top, EAT! (Homemade fries on the side are the ultimate sidekick but were out of reach today, so I used frozen).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 7,
+              "cot": "(1) smear base with sauce; (2) top with patty; (3) add gherkins; (4) add lettuce; (5) smear lid with sauce; (6) place lid on top; (7) eat."
+            },
+            "nonvisual_cues": {
+              "n_nv": 5,
+              "n_vis": 0,
+              "cot": "NV: sauce, patty, gherkins, lettuce, lid."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Describes assembly but no safety checks."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if burger falls apart or sauce misapplied."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with some implied state (paste, mixture) but no explicit checkpoints."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to prawns/garlic/mixture/patty/coating are consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.6667,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.9619,
+            "step_purpose": 0.1111,
+            "step_atomicity": 0.3219
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1429,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1111,
+              "nonvisual_cues": 0.8571,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.8,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1429,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4668",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5302",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

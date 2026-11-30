@@ -1,0 +1,868 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Brown meatballs for 3-4 minutes.",
+      "final_instruction": "Purpose: Browning meatballs develops color and flavor to start the sauce-building process.\nIdentify: a large non-stick pan, cooking oil, and the meatballs.\nActions:\n1) Heat a small amount of cooking oil in the large non-stick pan over high heat until shimmering.\n2) Add the meatballs to the pan and cook, stirring or turning occasionally, for 3-4 minutes until the exterior is browned.\n3) Confirm exterior browning has begun; if after 4 minutes the outside is not browned, continue cooking in 1-2 minute increments while stirring to brown all sides.\nNonvisual cues:\n- Listen for steady sizzling and smell of browning meat; the surface should feel firmer to the touch with a utensil when adequately browned.\nRecovery:\nIf browning does not proceed, pause and reheat briefly or adjust heat to maintain active sizzling without burning.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a defined purpose for the action (browning meatballs) to clarify intended result."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included nonvisual cues (sizzling sound, aroma, and a tactile firmness cue) to identify progress without visuals."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Introduced explicit heat level (high heat) and a concrete, testable action (browning for 3-4 minutes)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a recovery path: continue cooking in small time increments if browning is not complete."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Add garlic and cook for last 15 seconds.",
+      "final_instruction": "Purpose: Infuse the dish with garlic flavor late in the browning stage.\nIdentify: garlic cloves (finely chopped) and the pan with meatballs.\nActions:\n1) Add the chopped garlic to the pan with the meatballs.\n2) Stir and cook for the remaining 15 seconds until the garlic is just fragrant and lightly golden, taking care not to burn.\nNonvisual cues:\n- Listen for a brief, steady sizzle and a rising garlic aroma; avoid letting the garlic turn very dark or burnt.\nRecovery:\nIf the garlic begins to brown too quickly, reduce heat slightly and continue stirring until just golden.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Provided explicit purpose for garlic addition."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (sizzle and aroma) to guide timing and doneness nonvisually."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Reduce stock by half and simmer for 1 minute.",
+      "final_instruction": "Purpose: Intensify the sauce by reducing the stock.\nIdentify: stock already in the pan from earlier steps and the pan containing the meatball mixture.\nActions:\n1) Bring the liquid in the pan to a gentle simmer.\n2) Continue simmering until the stock reduces by about half, which should take approximately 1 minute.\nNonvisual cues:\n- Observe smaller, steady bubbles and a thickening appearance of the sauce without relying on color alone.\nRecovery:\nIf the liquid does not reduce within 1 minute, continue to simmer in short 30-second increments until the volume is reduced by half.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a clear purpose (reduce stock) for this action."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (simmering and thickening) to monitor reduction nonvisually."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add the remaining ingredients and simmer for 4 minutes.",
+      "final_instruction": "Purpose: Complete the sauce by adding all remaining components and reduce for flavor integration.\nIdentify: any remaining ingredients not yet added in earlier steps and the pan with the meatballs and reduced stock.\nActions:\n1) Add the remaining ingredients from the recipe to the pan.\n2) Simmer the mixture for 4 minutes, maintaining a gentle simmer.\nNonvisual cues:\n- Expect the sauce to thicken slightly and coat the meat and pasta when ready.\nRecovery:\nIf the sauce seems too thin after 4 minutes, continue simmering in 1–2 minute increments until desired consistency is reached.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added for completing the sauce."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues about sauce coating and consistency."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Serve.",
+      "final_instruction": "Purpose: Plate and present the finished dish for eating.\nIdentify: bowls or plates and any preferred garnishes.\nActions:\n1) Divide the meatballs and sauce into bowls or plates for serving.\n2) Serve immediately.\nNonvisual cues:\n- Aroma of the finished dish should be apparent; portioning should be even across servings.\nRecovery:\nIf portions are uneven, redistribute contents with a clean utensil to equalize servings.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Introduced explicit purpose (serving) for this step."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (aroma and portioning guidance) to aid nonvisual final checks."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Brown meatballs – Heat the oil in a large non-stick pan over high heat.",
+      "final_instruction": "Purpose: Prepare the pan and oil for browning by heating the fat to a suitable temperature.\nIdentify: oil and a large non-stick pan.\nActions:\n1) Place the large non-stick pan on the stove.\n2) Add oil to the pan and heat over high heat until it shimmers.\nRecovery:\nIf smoking occurs, reduce heat slightly and keep a steady shimmer before continuing.\nNonvisual cues:\n- Listen for steady sizzle and feel for heat when the pan surface is hot to the touch (with appropriate safety).\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Made explicit the purpose of heating oil for browning."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided nonvisual cues (sizzle, shimmer) and a tactile heat cue."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Add the meatballs and stir for 4-5 minutes until lightly browned but still raw inside.",
+      "final_instruction": "Purpose: Brown the meatballs evenly while maintaining some interior moisture for finishing in later steps.\nIdentify: meatballs and the pan with hot oil.\nActions:\n1) Add the meatballs to the hot pan.\n2) Stir and cook for 4-5 minutes until the exterior is browned but the inside remains raw.\nNonvisual cues:\n- Listen for sustained sizzling; the surface should look browned to an observer and feel firmer on the outside when handled with a utensil, while the interior remains soft.\nRecovery:\nIf interior is not yet raw, continue cooking in short intervals until exterior browns evenly.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose of browning while retaining interior moisture."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (sizzle and texture cue) to judge browning."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Add garlic and stir for just 15 seconds until light golden.",
+      "final_instruction": "Purpose: Briefly enhance aroma by cooking garlic with the meat and oil.\nIdentify: garlic and the pan with meat and oil.\nActions:\n1) Add the garlic to the pan.\n2) Stir for 15 seconds until the garlic is light golden.\nNonvisual cues:\n- Listen for a short burst of sizzling; rely on a fragrance cue and the brief aroma change rather than color alone.\nRecovery:\nIf garlic approaches burning, remove from heat momentarily and resume stirring at a lower heat.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Provided purpose for garlic addition."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (sizzle, aroma) to guide timing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Add cooked pasta with 1/2 cup of the pasta cooking water into the pan with meatballs. Toss over medium heat for 1 - 2 minutes until the sauce is stuck to the pasta and it's stained red, rather than pooled in the base of the pan. Divide between bowls and enjoy!",
+      "final_instruction": "Purpose: Combine pasta with meatballs and sauce and emulsify the sauce onto the pasta.\nIdentify: cooked pasta, pasta cooking water, and the pan with meatballs.\nActions:\n1) Add the cooked pasta and 1/2 cup of the pasta cooking water into the pan with the meatballs.\n2) Toss over medium heat for 1-2 minutes until the sauce coats the pasta and is not pooling in the pan.\n3) Divide the mixture between bowls and enjoy.\nNonvisual cues:\n- The sauce should coat the pasta evenly and cling rather than pooling; listen for a gentle simmer and steady mixing action.\nRecovery:\nIf the sauce does not coat the pasta evenly, continue tossing for up to 1 additional minute.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose for combining pasta with meatballs and sauce."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (coating and non-pooling) to guide final texture."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "Sausages - Not all sausages are made equal! Splotchy bits of meat inside typical mean more meat, less fillers (I aim for 80%+ meat, look at the ingredient label). Save the economical uniform pink ones for the weekend fundraiser sausage sizzle. :)",
+      "final_instruction": "Purpose: Guide sausage selection to optimize meat content and cost for this dish.\nIdentify: sausage packages and their labels.\nActions:\n1) Review sausage meat content on the ingredient label.\n2) Reserve the more economical pink sausages for the weekend fundraiser.\nNonvisual cues:\n- Note the general appearance and labeling cues on sausage packaging; rely on the label wording rather than color alone.\nRecovery:\nIf labels are unclear, choose sausages with higher meat content when possible and adjust later steps accordingly.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: choosing sausages based on meat content."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided nonvisual cues regarding labeling cues."
+        }
+      ]
+    },
+    {
+      "source_step_id": "11",
+      "original_instruction": "The recipe calls for 700g/1.4lb which might sound like a lot but if you think about making regular meatballs, the default starts with 500g/1lb mince then you add breadcrumbs, egg etc to fill it out. 500g/1lb sausages is a little short to serve 4, and way too much sauce too!",
+      "final_instruction": "Purpose: Consider scaling quantities to suit servings and sauce balance.\nIdentify: the suggested quantity in the recipe and the baseline quantities used for meat and filling ingredients.\nActions:\n1) Consider adjusting quantities to 700 g rather than 500 g for a typical 4-serving portions, to balance meat content and sauce.\nNonvisual cues:\n- If you are tracking portions by weight, use a kitchen scale to compare the suggested amounts to the baseline.\nRecovery:\nIf you cannot adjust quantities, proceed with the current amounts and adjust later steps to balance sauce quantity as needed.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose: guidance on scaling quantities."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided nonvisual cue about using a scale for accurate measurement."
+        }
+      ]
+    },
+    {
+      "source_step_id": "12",
+      "original_instruction": "Cut so the pieces are uniform in size so they cook up into \\\"meatballs\\\" rather than \\\"meat-cylinders\\\". Don't worry if they get a bit smeary and wonky when you cut, they will self-fix into meatball shapes when cooking!",
+      "final_instruction": "Purpose: Create evenly sized pieces to ensure uniform cooking and proper meatball formation.\nIdentify: the pieces of meat to be cut from sausage filling.\nActions:\n1) Cut the meat into uniform pieces to promote even cooking and shape into meatballs during cooking.\n2) Do not worry if pieces appear smeary; they will form meatball shapes as they cook.\nNonvisual cues:\n- Listen for consistent sizzle when the pieces are in the pan and feel uniform in size to ensure even cooking.\nRecovery:\nIf pieces are uneven, trim or reshape quickly to approximate uniform size before returning to heat.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose: uniform cutting for even cooking."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues (sound and feel) to assess uniformity."
+        }
+      ]
+    },
+    {
+      "source_step_id": "13",
+      "original_instruction": "Chicken stock/broth rather than water gives the sauce a flavour boost to compensate for not simmering slowly for 20 minutes. You can substitute with water if you have the time to allow the same to develop flavour! (Very low simmer 20 minutes, return the meatballs in for the last 7 minutes or so).",
+      "final_instruction": "Purpose: Flavor the sauce by using stock or a long, slow simmer as stated. \nIdentify: chicken stock/broth or water and the meatballs in the pan.\nActions:\n1) Use chicken stock instead of water to make the sauce, if available.\n2) If substituting with water, plan a very low simmer for 20 minutes, then return the meatballs to the pan for the last 7 minutes.\nNonvisual cues:\n- Maintain a very low simmer when using stock or water as a substitute; expect a gentle, steady bubbling and aroma development.\nRecovery:\nIf you cannot sustain a 20-minute simmer, proceed with the stock method and adjust later steps to ensure flavor balance.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose: flavor enhancement via stock usage and slow simmer option."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided nonvisual cues (gentle bubbling, aroma) for nonvisual monitoring."
+        }
+      ]
+    },
+    {
+      "source_step_id": "14",
+      "original_instruction": "Pro tip: pork sausages are juiciest and fry up the most golden while beef sausages brown more nicely, but gosh this is tasty with good chicken sausages!!",
+      "final_instruction": "Purpose: Offer guidance on sausage choice to optimize flavor and texture.\nIdentify: types of sausages (pork, beef, chicken).\nActions:\n1) Consider pork sausages for juiciness and golden browning, beef sausages for browning, or use good chicken sausages for a tasty result.\nNonvisual cues:\n- Use prior experience with sausage types to select the best option available for your dish.\nRecovery:\nIf preferred sausages are unavailable, use the best-quality alternative you have and adjust cooking time as needed.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added guidance on sausage choice based on flavor/texture notes."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue via decision guidance without relying on visuals."
+        }
+      ]
+    },
+    {
+      "source_step_id": "15",
+      "original_instruction": "Passata - Pureed pure tomatoes, sometimes labelled \\\\\"tomato puree\\\\\" in the US (here's a photo of Mutti tomato passata sold at Walmart). Widely available in Australian shops these days, alongside pasta sauces. Excellent for making thick, smooth sauces without simmering time to break down tomato chunks. More on tomato passata here.",
+      "final_instruction": "Purpose: Select an appropriate tomato base to achieve a thick, smooth sauce. \nIdentify: passata (tomato puree) as the tomato base.\nActions:\n1) Use passata as the tomato base for the sauce.\nNonvisual cues:\n- Feel for a smooth, thick sauce consistency as it cooks; this ingredient helps avoid long simmer times.\nRecovery:\nIf passata is unavailable, substitute with a different smooth tomato sauce and adjust simmering time accordingly.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose: using passata for sauce texture and speed."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue about sauce consistency guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "16",
+      "original_instruction": "Pan size - If planning to toss with pasta, you will need a very big pan, the one I use is 30cm/12\\\" wide, 7cm / 2.5\\\" deep. Else, put the drained pasta back into the pasta cooking pot and then pour the meatballs + sauce in to toss.",
+      "final_instruction": "Purpose: Ensure the pan capacity supports tossing with pasta or provide an alternative pan-transport method.\nIdentify: a very large pan (approximately 30 cm/12 inches wide, 7 cm/2.5 inches deep) and the pasta pot.\nActions:\n1) If planning to toss with pasta, use a very large pan (30 cm/12 in wide, 7 cm/2.5 in deep).\n2) If not tossing with pasta, transfer the drained pasta back to the pasta cooking pot and then add the meatballs and sauce to toss.\nNonvisual cues:\n- Listen for steady clinking of pasta and sauce movement, and feel for the heft of a large pan when handling.\nRecovery:\nIf a large pan is not available, use the pasta pot to toss with the meatballs and sauce instead.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit pan size guidance for large-toss method."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided nonvisual cues for large-pan handling and alternative method."
+        }
+      ]
+    },
+    {
+      "source_step_id": "17",
+      "original_instruction": "Nutrition per serving assuming 4 servings, meatballs and sauce only. Nutrition for sausages based on the pork British Sausages brand sold at Australian grocery stores. Nutrition: Calories: 371cal | Carbohydrates: 15g | Protein: 28g | Fat: 23g | Saturated Fat: 8g | Polyunsaturated Fat: 4g | Monounsaturated Fat: 15g | Cholesterol: 65mg | Sodium: 1977mg | Potassium: 977mg | Fiber: 3g | Sugar: 8g | Vitamin A: 413IU | Vitamin C: 20mg | Calcium: 96mg | Iron: 4mg",
+      "final_instruction": "Purpose: Present approximate nutrition per serving for the dish as prepared.\nIdentify: the listed nutrition values per serving.\nActions:\n1) State the nutrition per serving for Calories, Carbohydrates, Protein, Fat, and other listed nutrients as given.\nNonvisual cues:\n- None required beyond stated values.\nRecovery:\nIf nutrition data is unavailable, note that the information is not provided and proceed without figures.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicitly presents nutrition per serving per the source data."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added a defined purpose for browning to clarify intended result."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Included nonvisual cues (sizzling sound, aroma, and a tactile firmness cue) to identify progress without visuals."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Introduced explicit heat level (high heat) and a concrete, testable action (browning for 3-4 minutes)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Added a recovery path: continue cooking in small time increments if browning is not complete."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into explicit substeps and an ordered action sequence."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Provided explicit purpose for garlic addition."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Added nonvisual cues (sizzle and aroma) to guide timing and doneness nonvisually."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into identifiable actions and timing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat-level requirement introduced for this step."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No recovery guidance required beyond what's in the step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added a clear purpose (reduce stock) for this action."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Added nonvisual cues (simmering and thickening) to monitor reduction nonvisually."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into a small sequence of actions with timing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat-level detail added beyond high-level simmering."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No recovery guidance beyond normal simmer guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose for completing the sauce with remaining ingredients."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Provided nonvisual cues about sauce coverage and thickness."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into explicit actions and timing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat-level detail introduced."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance limited to general simmer guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for serving the finished dish."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Included nonvisual cues such as aroma and portioning guidance."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Separated serving into distinct actions and a finish check."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No heat-level requirement beyond serving."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No recovery procedure needed for serving."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Made explicit the purpose of heating oil for browning."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Provided nonvisual cues (sizzle and shimmer) and a tactile heat cue."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into clear steps: heat pan, add oil, reach shimmer."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "Explicit heat level provided, but the transformation does not add a new heat setting beyond 'high' present in original."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance is provided if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified the purpose of browning with interior moisture retained."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Added nonvisual cues (sizzle and texture) to judge browning."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Actions broken into adding meatballs and cooking time."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat level detail beyond high heat implied in prior steps."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance covers continuation if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Provided purpose for garlic addition."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Added nonvisual cues (sizzle, aroma) to guide timing."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into explicit actions and timing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat-level specification added."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance provided for over-browning."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose for combining pasta with meatballs and sauce."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues describe coating and non-pooling texture."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-part sequence: add pasta + water, toss, divide."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No additional heat-level instruction beyond 'medium heat' from original."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery described if sauce doesn't coat evenly."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_10",
+      "source_step_id": "10",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: guiding sausage selection based on meat content."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues reference labeling cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two distinct actions described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No heat-level detail added."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance provided for unclear labels."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_11",
+      "source_step_id": "11",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: guidance on scaling quantities."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues about tracking portions with a scale."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into actionable guidance about scaling and proceeding."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No new heat-level instruction."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No recovery procedure required."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_12",
+      "source_step_id": "12",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: uniform cutting for even cooking and shaping."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues (sound/feel) to assess uniformity."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step instruction: cut uniformly; reassurance about self-forming shapes."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No heat-level detail introduced."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance to trim/reshape if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_13",
+      "source_step_id": "13",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: flavor via stock and slow simmer."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues for gentle bubbling and aroma."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-actions sequence including substitution option and simmer time."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat-level detail beyond simmer guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance provided if simmer cannot be maintained."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_14",
+      "source_step_id": "14",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: guidance on sausage choice for flavor/texture."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues for decision guidance."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single-action guidance with decision note; decomposed conceptually."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No explicit heat-level directive added."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance provided if preferred sausage unavailable."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_15",
+      "source_step_id": "15",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: selecting passata to achieve thick, smooth sauce."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue about sauce consistency."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: use passata; guidance on consistency."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No extra heat-level detail."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance for unavailability."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_16",
+      "source_step_id": "16",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added purpose: pan size guidance for tossing with pasta or alternative method."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues for large-pan handling and alternative method."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two pathways clearly separated."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No new heat-level instruction."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery guidance to use pasta pot if large pan unavailable."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_17",
+      "source_step_id": "17",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicitly presents nutrition per serving data as in source."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues needed for nutrition line."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Nutrition is informational; not a procedural subtask."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No execution detail required."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Recovery not applicable to nutrition data."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: all 17 original steps preserved in order and expanded with accessible nonvisual guidance. Each step includes explicit purpose, nonvisual cues, and recovery where appropriate. No steps merged or removed; no new steps introduced."
+}

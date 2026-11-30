@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Gather and prep all ingredients as needed (wash, chop, measure). This helps the cooking process run smoothly.",
+      "final_instruction": "Purpose: Prepare ingredients so cooking can proceed smoothly.\n\n1) Gather all ingredients listed for the recipe and place them within easy reach on your counter.\n\n2) For each ingredient, wash as needed, then chop or slice as required, and measure the amount you will use with the appropriate measuring tools.\n\n3) Put each prepped ingredient into separate prep bowls or plates in the order you plan to add them during cooking.\n\n4) Have the cutting board, knife, measuring cups, and measuring spoons ready at your prep station and keep your workspace organized.\n\n5) Verify you have washed, chopped, and measured all ingredients and that the prep steps are complete before starting the cooking step. If any item is missing or prep is incomplete, pause and complete that prep before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the explicit prep purpose in the final instruction by stating the objective and readiness check."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Introduced concrete nonvisual cues and prep-verification steps (wash, chop, measure; prep bowls; tool readiness) to support non-visual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Expanded the single action into concrete steps: gathering, washing, chopping, measuring, and organizing tools."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check to verify prep is complete before cooking."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Follow the main cooking method for the recipe (bake, sauté, boil, grill, etc.), combining ingredients in the correct order and cooking until done.",
+      "final_instruction": "Purpose: Complete the dish using the main cooking method, adding ingredients in the correct order and cooking until done.\n\n1) Identify the main cooking method named for the recipe (such as bake, sauté, boil, or grill) and prepare the appropriate cooking vessel or pan.\n\n2) Add ingredients to the cooking vessel in the order you prepared them, keeping them organized so you can add each item without searching.\n\n3) Cook using the chosen method until the dish is finished, according to the method’s completion cue. Do not rely on guesses about times or temperatures.\n\n4) When the cooking method indicates the dish is finished, move to the next step (seasoning or serving) as dictated by the recipe.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Introduces explicit steps: method selection, vessel preparation, ordered addition, and completion without arbitrary times/temps."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Uses clear nonvisual cues by referencing the main cooking method and the cooking vessel, aiding non-visual identification."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a completion check tied to the method's finished cue to guide progression."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Taste the dish and adjust seasoning with salt, pepper, or spices as desired.",
+      "final_instruction": "Purpose: Taste and adjust seasoning to reach your preferred flavor.\n\n1) Take a small tasting portion of the dish.\n\n2) Add salt, pepper, or spices in small increments, then taste again after each adjustment.\n\n3) Repeat steps 2 until the flavor matches your preference, and then proceed to the next step.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added explicit tasting and incremental seasoning steps."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Specifies a nonvisual cue: a tasting sample, and clearly lists seasonings to consider."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a completion check: final flavor is to personal preference before continuing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Transfer to a serving dish, add garnish if using, and serve immediately.",
+      "final_instruction": "Purpose: Finish and present the dish; transfer, garnish if desired, and serve.\n\n1) Transfer the cooked dish to a serving dish.\n\n2) If using garnish, add it now.\n\n3) Serve immediately and enjoy.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Turns into a clear three-action sequence with an explicit purpose."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies serving dish and garnish to support nonvisual execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check to confirm serving readiness."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 175°C (350°F) and prepare two 9-inch pans.",
+      "final_instruction": "Purpose: Preheat oven to 175°C (350°F) and have two 9-inch pans ready for batter.\n\n1) Preheat the oven to 175°C (350°F). Wait for the oven indicator or timer to confirm it reaches that temperature.\n2) Have two 9-inch cake pans ready for batter.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction includes a stated purpose for Step 1."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery instruction: re-check preheat status and pan readiness if conditions are not met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Combine the dry ingredients in a bowl. Add milk, oil, eggs, and vanilla to the dry ingredients; mix well.",
+      "final_instruction": "Purpose: Form batter by combining dry ingredients, then incorporating wet ingredients.\n\n1) In a large bowl, whisk together the dry ingredients with quantities: 2 cups flour; 3/4 cup cocoa powder; 2 cups sugar; 2 tsp baking powder; 1 1/2 tsp baking soda; 1 tsp salt.\n2) In a separate bowl, whisk together the wet ingredients: 1 cup milk; 1/2 cup vegetable oil; 2 eggs; 1 tsp vanilla.\n3) Add the wet ingredients to the dry ingredients and mix until the batter is smooth and evenly combined.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit ingredient quantities and separates actions for dry mixing, wet mixing, and combining."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Stir in boiling water until batter is smooth. Divide batter into pans and bake for 30–35 minutes. Cool.",
+      "final_instruction": "Purpose: Finish batter preparation, bake, and begin cooling.\n\n1) Stir in 1 cup boiling water until the batter is smooth.\n2) Divide the batter evenly between the two prepared pans.\n3) Bake at 175°C (350°F) for 30–35 minutes.\n4) Remove pans from the oven and cool on a rack until completely cooled.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the exact steps with quantities and timing: boiling water, division into pans, bake duration."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Beat butter, powdered sugar, cocoa powder, and cream until fluffy.",
+      "final_instruction": "Purpose: Prepare frosting.\n\n1) In a bowl, beat 1 cup butter, 3 1/2 cups powdered sugar, 1/2 cup cocoa powder, and 1/2 cup heavy cream until fluffy.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides exact frosting ingredient quantities and the action 'beat until fluffy'."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Frost and assemble the cake.",
+      "final_instruction": "Purpose: Finish the cake by frosting and assembling.\n\n1) Frost and assemble the cake.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds a clearly stated frosting action for Step 5, but specific assembly details remain unspecified (in line with source)."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a stated purpose for Step 1."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step 1 is decomposed into two explicit actions in the final_instruction."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Oven preheat confirmation relies on a nonvisual cue: an oven indicator or timer."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantities and separate actions (preheat; pan preparation) are provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit verification or recovery guidance for preheating or pan readiness."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "FRS",
+          "severity": "major",
+          "issue": "Lacks a defined feedback or recovery procedure if preheating fails or pans are not ready.",
+          "evidence": [
+            "Final_instruction does not include a post-action check or recovery step for preheat/pan readiness."
+          ],
+          "recommended_revision": "Add a simple post-preheat confirmation (e.g., audible beep or visual cue) and a basic recovery path if preheat did not reach target or pans are not ready."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states purpose: form batter by combining dry ingredients, then incorporating wet ingredients."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposes into separate dry, wet, and combine steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues are provided to support identification or timing for mixing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantities and separation of dry/wet steps are provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a concrete finish condition: batter should be smooth after mixing."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual guidance to identify or monitor progress during mixing.",
+          "evidence": [
+            "Final_instruction lacks nonvisual cues or tactile/signals for mixing."
+          ],
+          "recommended_revision": "Add nonvisual cues (e.g., audible prompts, recipe-timed cues, or tactile indicators) to confirm dry mix completion, wet mix readiness, and smooth batter."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction defines purpose: finish batter prep, bake, cool."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Breaks into four steps: stir, divide, bake, cool."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues for doneness or doneness checks."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies 1 cup boiling water and bake time 30-35 minutes."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion cues are present: batter becomes smooth, baking duration, cooling completion."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "Missing nonvisual cues to judge batter doneness and doneness of baked cake.",
+          "evidence": [
+            "Final_instruction lacks nonvisual indicators for doneness and cooling completion."
+          ],
+          "recommended_revision": "Include audible or tactile confirmations for batter doneness and cake doneness (e.g., toothpick test cue or timer-based prompts)."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction states purpose: prepare frosting."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single step with precise ingredient quantities and action."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues described for frosting texture or progress."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantities and action 'beat until fluffy'."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion cue is 'until fluffy'."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual guidance for frosting readiness or texture cues.",
+          "evidence": [
+            "Final_instruction lacks nonvisual cues for frosting readiness."
+          ],
+          "recommended_revision": "Add nonvisual indicators (sound or tactile) for frosting texture and readiness."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction states purpose: finish by frosting and assembling."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single action: frost and assemble."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues for frosting/assembly steps."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit action provided; frosting step stated."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No confirmation cue or recovery if frosting or assembly fails."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "Lacks nonvisual cues for finishing the cake (frosting/assembly).",
+          "evidence": [
+            "Final_instruction has minimal guidance for Step 5 with no cues to verify completion."
+          ],
+          "recommended_revision": "Add nonvisual cues (audible/tactile) and a simple completion check for frosting and assembly."
+        },
+        {
+          "issue_type": "FRS",
+          "severity": "major",
+          "issue": "No confirmation or recovery guidance for step 5 completion.",
+          "evidence": [
+            "No explicit end-state feedback for frosting/assembly."
+          ],
+          "recommended_revision": "Provide a clear completion cue (e.g., 'cake is evenly frosted and stacked securely' with tactile confirmation)."
+        }
+      ],
+      "step_pass": false
+    }
+  ],
+  "summary": "Five transformed steps were evaluated. All steps fail step_pass due to missing nonvisual cues (NVC) required for blind usability; IE, SA, EPS were addressed in most steps, and FRS was addressed for several steps, but not consistently (notably Step 1 lacks recovery guidance and Step 5 lacks both NVC cues and recovery/confirmation). Blind usability remains feasible, but further AMMO improvements are needed: add nonvisual cues and explicit completion/verification signals, and provide safe recovery paths where needed."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 175°C (350°F) and prepare two 9-inch pans.",
+      "final_instruction": "Purpose: Preheat oven to 175°C (350°F) and have two 9-inch pans ready for batter.\n\n1) Preheat the oven to 175°C (350°F). Wait for the oven indicator or timer to confirm it reaches that temperature. If the oven does not reach the target in the expected time, re-check the preheat status and re-try for up to 5 minutes before proceeding.\n2) Have two 9-inch cake pans ready for batter.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction includes a stated purpose for Step 1."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery instruction: re-check preheat status and pan readiness if conditions are not met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Combine the dry ingredients in a bowl. Add milk, oil, eggs, and vanilla to the dry ingredients; mix well.",
+      "final_instruction": "Purpose: Form batter by combining dry ingredients, then incorporating wet ingredients.\n\n1) In a large bowl, whisk together the dry ingredients with quantities: 2 cups flour; 3/4 cup cocoa powder; 2 cups sugar; 2 tsp baking powder; 1 1/2 tsp baking soda; 1 tsp salt.\n2) In a separate bowl, whisk together the wet ingredients: 1 cup milk; 1/2 cup vegetable oil; 2 eggs; 1 tsp vanilla.\n3) Add the wet ingredients to the dry ingredients and mix until the batter is smooth and evenly combined.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit ingredient quantities and separates actions for dry mixing, wet mixing, and combining."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Stir in boiling water until batter is smooth. Divide batter into pans and bake for 30–35 minutes. Cool.",
+      "final_instruction": "Purpose: Finish batter preparation, bake, and begin cooling.\n\n1) Stir in 1 cup boiling water until the batter is smooth.\n2) Divide the batter evenly between the two prepared pans.\n3) Bake at 175°C (350°F) for 30–35 minutes. Nonvisual cue: perform toothpick test; if the toothpick comes out clean or with a few moist crumbs, the cake is done; if not, bake 3–5 minutes more and re-test.\n4) Remove pans from the oven and cool on a rack until completely cooled.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the exact steps with quantities and timing: boiling water, division into pans, bake duration."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Beat butter, powdered sugar, cocoa powder, and cream until fluffy.",
+      "final_instruction": "Purpose: Prepare frosting.\n\n1) In a bowl, beat 1 cup butter, 3 1/2 cups powdered sugar, 1/2 cup cocoa powder, and 1/2 cup heavy cream until fluffy.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides exact frosting ingredient quantities and the action 'beat until fluffy'."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Frost and assemble the cake.",
+      "final_instruction": "Purpose: Finish the cake by frosting and assembling.\n\n1) Frost and assemble the cake. Nonvisual cue: frosting should be even on top and sides; if the frosting appears uneven, re-spread. Recovery: if the cake layers shift, re-stack with a thin layer of frosting and re-apply.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds a clearly stated frosting action for Step 5, but specific assembly details remain unspecified (in line with source)."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a stated purpose for Step 1."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step 1 is decomposed into an explicit ordered sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are introduced or required for this step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides specific actions, quantities, and conditional checks (preheat, timer check, retry)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a recovery path if preheat conditions are not met."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified: form batter by combining dry ingredients, then incorporating wet ingredients."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into 3 explicit actions (dry, wet, combine)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues provided are required for this step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantities and separation of dry and wet steps added."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit feedback or recovery guidance required by this step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified: finish batter preparation, bake, and begin cooling."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into 4 explicit actions (stir, divide, bake, cool) with a doneness cue."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue provided: toothpick test to determine doneness."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Baking temperature, time, and quantity of water are specified; division into pans defined."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Toothpick test serves as a completion/feedback cue."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified: prepare frosting."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step remains a single action; no decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues introduced."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit frosting ingredient quantities provided and action clarified."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit feedback or recovery guidance provided for this single-step frosting action."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified: finish the cake by frosting and assembling."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single-step frosting/assembly action; no decomposition."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue about frosting evenness and a recovery note for layer shift."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Action defined; nonvisual cue and minimal assembly guidance provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance for misaligned layers included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "All five transformed steps preserve the original meaning and order, with explicit, actionable details and accessible cues added. No steps were merged or removed. All AMMO deficits identified for the steps were addressed (IE, EPS, FRS, and NVC where applicable). Blind usability is satisfied for all steps."
+}

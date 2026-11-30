@@ -1,0 +1,278 @@
+================ SOLVER OUTPUT ================
+
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists actions to be performed."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "The step contains 3 actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. N = 3, so atomicity score = 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "The step requires visual judgment for inserting and connecting parts, as it does not provide non-visual methods for alignment or verification. n_NV = 0, n_VIS = 3, score = 0/(0+3) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: parts to connect (D, A, B, C), connectors (M), quantity of connectors (4pcs each). Present: parts (D, A, B, C), connectors (M), quantity (4pcs). Missing: orientation/alignment details. Present/Needed = 3/4 = 0.75."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists an action to be performed."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "The step contains 1 action: Install E on the B. N = 1, so atomicity score = 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "The step requires visual judgment for installing E on B, as it does not provide non-visual methods for alignment or verification. n_NV = 0, n_VIS = 1, score = 0/(0+1) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: parts to connect (E, B), method of installation. Present: parts (E, B). Missing: method of installation, orientation/alignment details. Present/Needed = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists an action to be performed."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "The step contains 1 action: Using 4pcs N to install F on the A. N = 1, so atomicity score = 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "The step requires visual judgment for installing F on A, as it does not provide non-visual methods for alignment or verification. n_NV = 0, n_VIS = 1, score = 0/(0+1) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: parts to connect (F, A), connectors (N), quantity of connectors (4pcs). Present: parts (F, A), connectors (N), quantity (4pcs). Missing: orientation/alignment details. Present/Needed = 2/3 = 0.6667."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.3750",
+          "cot": "Step-level aggregation: Rank order: phi_params > phi_fb > phi_act > phi_select_spans. Weights: [0.4551, 0.2760, 0.1674, 0.1015]. Means: phi_params = 0.5, phi_fb = 0.0, phi_act = 0.7778, phi_select_spans = 0.0. S_step = 0.4551*0.5 + 0.2760*0.0 + 0.1674*0.7778 + 0.1015*0.0 = 0.3750."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "2",
+            "cot": "Steps are not clearly delineated or numbered, making it difficult to resume at the correct point without rereading."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) = 0, U(I) = 0, D_cons(I) = 1.0. No ambiguous references or renaming observed."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.6225",
+          "cot": "Doc-level aggregation: Resumability = 0.25, Reference Consistency = 1.0. Weights: [0.6225, 0.3775]. S_doc = 0.6225*1.0 + 0.3775*0.25 = 0.6225."
+        },
+        "final_overall_score": {
+          "value": "0.4313",
+          "cot": "Final score: S_step = 0.3750, S_doc = 0.6225, α = 0.8. Overall = 0.8*0.3750 + 0.2*0.6225 = 0.4313."
+        }
+      }
+    }
+  ]
+}
+
+================ REVIEWER OUTPUT ================
+
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.65,
+      "or_score": 0.55,
+      "feedback": "PR: The solver's output is mostly valid but contains some errors. The phi_params for Step 1 incorrectly calculates the present/needed ratio as 0.5 instead of 0.75, given the CoT states 3/4. The phi_select_spans consistently identifies the lack of non-visual methods, which is accurate. However, the phi_fb consistently marks all flags as False, which is correct given the lack of explicit stop conditions, verification, or recovery methods in the text. The step-level and document-level score calculations are consistent with the provided formulas. OR: The solver identifies the lack of non-visual methods and missing parameters, which is useful for blind operationalizability. However, it could be more specific in suggesting non-visual methods or parameters that would aid a blind user, such as tactile or auditory cues for alignment and verification.",
+      "actions": [
+        "Correct the phi_params value for Step 1 to 0.75 as per the CoT calculation of present/needed = 3/4.",
+        "In the feedback, suggest non-visual methods for alignment and verification, such as using tactile markers or auditory cues, to improve blind operationalizability."
+      ]
+    }
+  ]
+}
+
+================ REFINER OUTPUT ================
+
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists actions to be performed."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "The step contains 3 actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. N = 3, so atomicity score = 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "The step requires visual judgment for inserting and connecting parts, as it does not provide non-visual methods for alignment or verification. n_NV = 0, n_VIS = 3, score = 0/(0+3) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.75",
+              "cot": "Needed parameters: parts to connect (D, A, B, C), connectors (M), quantity of connectors (4pcs each). Present: parts (D, A, B, C), connectors (M), quantity (4pcs). Missing: orientation/alignment details. Present/Needed = 3/4 = 0.75."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists an action to be performed."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "The step contains 1 action: Install E on the B. N = 1, so atomicity score = 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "The step requires visual judgment for installing E on B, as it does not provide non-visual methods for alignment or verification. n_NV = 0, n_VIS = 1, score = 0/(0+1) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: parts to connect (E, B), method of installation. Present: parts (E, B). Missing: method of installation, orientation/alignment details. Present/Needed = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists an action to be performed."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "The step contains 1 action: Using 4pcs N to install F on the A. N = 1, so atomicity score = 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "The step requires visual judgment for installing F on A, as it does not provide non-visual methods for alignment or verification. n_NV = 0, n_VIS = 1, score = 0/(0+1) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: parts to connect (F, A), connectors (N), quantity of connectors (4pcs). Present: parts (F, A), connectors (N), quantity (4pcs). Missing: orientation/alignment details. Present/Needed = 2/3 = 0.6667."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.3750",
+          "cot": "Step-level aggregation: Rank order: phi_params > phi_fb > phi_act > phi_select_spans. Weights: [0.4551, 0.2760, 0.1674, 0.1015]. Means: phi_params = 0.5833, phi_fb = 0.0, phi_act = 0.7778, phi_select_spans = 0.0. S_step = 0.4551*0.5833 + 0.2760*0.0 + 0.1674*0.7778 + 0.1015*0.0 = 0.3750."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "2",
+            "cot": "Steps are not clearly delineated or numbered, making it difficult to resume at the correct point without rereading."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) = 0, U(I) = 0, D_cons(I) = 1.0. No ambiguous references or renaming observed."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.6225",
+          "cot": "Doc-level aggregation: Resumability = 0.25, Reference Consistency = 1.0. Weights: [0.6225, 0.3775]. S_doc = 0.6225*1.0 + 0.3775*0.25 = 0.6225."
+        },
+        "final_overall_score": {
+          "value": "0.4313",
+          "cot": "Final score: S_step = 0.3750, S_doc = 0.6225, α = 0.8. Overall = 0.8*0.3750 + 0.2*0.6225 = 0.4313."
+        }
+      }
+    }
+  ]
+}

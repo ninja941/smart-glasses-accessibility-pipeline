@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Mix all the ingredients together until the sugar is dissolved.",
+      "final_instruction": "Purpose: Dissolve the sugar by mixing all ingredients. In a mixing bowl, combine tamarind puree (1 tbsp), fish sauce (2 tbsp), lime juice (2 tbsp), brown sugar or palm sugar (2 tbsp), hot water (1 tbsp), garlic (1 tsp, finely minced), green onion (1 1/2 tbsp, finely minced), eschalots (1 tbsp, finely minced), and red Birds Eye chilli (1/2 to 2 tsp, seeds removed, finely minced, optional); stir until the sugar is dissolved. If any sugar crystals remain, continue stirring until dissolved.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides a single explicit action with precise ingredient quantities and a dissolution criterion (stir until sugar is dissolved)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a dissolution verification cue (continue stirring until dissolved)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Set aside for 30 minutes or longer to let the flavours meld.",
+      "final_instruction": "Purpose: Let the flavours meld. Transfer the mixture to a container and set a timer for 30 minutes (or longer) to let the flavours meld.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction specifies nonvisual cues: container and timer (supporting nonvisual execution)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Substitute with an extra squeeze of lime juice plus a teaspoon of ketchup (thickens and is the right colour, and the lime adds extra sour. This is my secret sub for Pad Thai too. Works so well!)",
+      "final_instruction": "Purpose: Adjust as a substitution to enhance sourness and thickness. Add an extra squeeze of lime juice and 1 teaspoon ketchup to the sauce; this thickens and gives the right colour, and increases sourness.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction uses explicit quantities for lime juice and ketchup (1 teaspoon) and describes their effect."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Eschalots - Also known as French onions, called \\u001cshallots\\u001d in the US. The ones that look like baby onions, they are not as harsh as regular onions, and also finer so good when you want little bits in sauces. Not to be confused with what some people in Australia call \\u001cshallots\\u001c ie the long green onions.",
+      "final_instruction": "Purpose: Informational content only. No action required.\n",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Spiciness - This sauce is often spicy in Thailand but it doesn't mean it has to be! Feel free to skip the chilli. You can also use dried chili flakes. To control the spiciness, start with less and add more to taste.",
+      "final_instruction": "Purpose: Control spiciness. Adjust the spiciness to taste by starting with less chili (fresh or dried flakes) or skipping it, then adding more gradually until the heat matches your preference.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies spice control with explicit guidance (start with less; taste; adjust)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references chili presence (fresh or dried) and taste-based adjustment to support nonvisual execution."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Storage - Keeps for 2 days in the fridge. Not suitable for freezing (fresh flavours lost!).",
+      "final_instruction": "Purpose: Store the sauce safely. Transfer to a fridge-safe container and refrigerate for up to 2 days; do not freeze.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction specifies fridge storage; references 2-day timeframe for nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves exact storage duration and prohibition on freezing."
+        }
+      ]
+    }
+  ]
+}

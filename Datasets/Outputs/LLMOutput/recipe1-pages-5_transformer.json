@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 175°C (350°F) and prepare two 9-inch pans.",
+      "final_instruction": "Purpose: Preheat oven to 175°C (350°F) and have two 9-inch pans ready for batter.\n\n1) Preheat the oven to 175°C (350°F). Wait for the oven indicator or timer to confirm it reaches that temperature. If the oven does not reach the target in the expected time, re-check the preheat status and re-try for up to 5 minutes before proceeding.\n2) Have two 9-inch cake pans ready for batter.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction includes a stated purpose for Step 1."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery instruction: re-check preheat status and pan readiness if conditions are not met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Combine the dry ingredients in a bowl. Add milk, oil, eggs, and vanilla to the dry ingredients; mix well.",
+      "final_instruction": "Purpose: Form batter by combining dry ingredients, then incorporating wet ingredients.\n\n1) In a large bowl, whisk together the dry ingredients with quantities: 2 cups flour; 3/4 cup cocoa powder; 2 cups sugar; 2 tsp baking powder; 1 1/2 tsp baking soda; 1 tsp salt.\n2) In a separate bowl, whisk together the wet ingredients: 1 cup milk; 1/2 cup vegetable oil; 2 eggs; 1 tsp vanilla.\n3) Add the wet ingredients to the dry ingredients and mix until the batter is smooth and evenly combined.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit ingredient quantities and separates actions for dry mixing, wet mixing, and combining."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Stir in boiling water until batter is smooth. Divide batter into pans and bake for 30–35 minutes. Cool.",
+      "final_instruction": "Purpose: Finish batter preparation, bake, and begin cooling.\n\n1) Stir in 1 cup boiling water until the batter is smooth.\n2) Divide the batter evenly between the two prepared pans.\n3) Bake at 175°C (350°F) for 30–35 minutes. Nonvisual cue: perform toothpick test; if the toothpick comes out clean or with a few moist crumbs, the cake is done; if not, bake 3–5 minutes more and re-test.\n4) Remove pans from the oven and cool on a rack until completely cooled.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the exact steps with quantities and timing: boiling water, division into pans, bake duration."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Beat butter, powdered sugar, cocoa powder, and cream until fluffy.",
+      "final_instruction": "Purpose: Prepare frosting.\n\n1) In a bowl, beat 1 cup butter, 3 1/2 cups powdered sugar, 1/2 cup cocoa powder, and 1/2 cup heavy cream until fluffy.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides exact frosting ingredient quantities and the action 'beat until fluffy'."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Frost and assemble the cake.",
+      "final_instruction": "Purpose: Finish the cake by frosting and assembling.\n\n1) Frost and assemble the cake. Nonvisual cue: frosting should be even on top and sides; if the frosting appears uneven, re-spread. Recovery: if the cake layers shift, re-stack with a thin layer of frosting and re-apply.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds a clearly stated frosting action for Step 5, but specific assembly details remain unspecified (in line with source)."
+        }
+      ]
+    }
+  ]
+}

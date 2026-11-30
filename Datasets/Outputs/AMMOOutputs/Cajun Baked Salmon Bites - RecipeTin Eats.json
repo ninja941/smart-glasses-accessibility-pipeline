@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat the oven to 240°C/460°F (220°C fan-forced).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions to preheat the oven; no explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One unit: set oven to 240°C/460°F (with 220°C fan-forced option)."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: oven and its temperature control (NV numeric)."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Target temperature is provided; no explicit completion instruction such as 'wait until the oven signals ready'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check and no recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Crinkled foil trick - Lightly scrunch up foil, then gently unfold it so it stays wrinkled. Lots of little pointy bits = good!. Place on the tray and fold the edges to secure, repeat with another sheet to cover the whole tray. The wrinkles lift the fish slightly, preventing sticking and soggy undersides - clever Japanese fish-cooking trick!",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The wrinkles lift the fish slightly, preventing sticking and soggy undersides."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) Lightly scrunch up foil; (2) gently unfold it so it stays wrinkled; (3) Place on the tray; (4) fold the edges to secure; (5) repeat with another sheet to cover the whole tray."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 2,
+              "cot": "Artifacts: foil sheet(s) and the tray (both NV controls)."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear sequence of actions for forming wrinkled foil, placing on the tray, securing edges, and covering the tray. The step provides specific methods and order; no timing or separate safety notes."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check and no recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Coat salmon - Put the Cajun Spice mix ingredients in a bowl and mix. Add salmon and toss to coat. Spread on the foil (the more spaced out they are, the better they colour).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions to coat salmon; no explicit purpose statement."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Put Cajun Spice mix ingredients in a bowl and mix; (2) Add salmon and toss to coat; (3) Spread coated salmon on the foil."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 4,
+              "cot": "Artifacts: Cajun Spice mix ingredients; bowl; salmon; foil."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Ingredients and method are given, but quantities are missing; no timing or doneness checks."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check and no recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Bake 12 minutes (don't turn). Remove salmon from the tray (so they don't keep cooking) then enjoy!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists baking and removal actions; no explicit purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Bake for 12 minutes (don't turn); (2) Remove salmon from the tray."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 2,
+              "cot": "Artifacts: salmon, tray, timer (for the 12-minute bake)."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Time is specified and a completion condition is given (remove salmon after 12 minutes)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check and no recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered; there are no explicit checkpoint summaries, but the sequence provides a path to resume from."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terminology is consistent across steps: oven, foil, salmon, and tray are named consistently; no step renaming or aliasing occurs."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.75,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.3333,
+            "step_purpose": 0.25,
+            "step_atomicity": 0.5083
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.3333,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4275",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5021",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

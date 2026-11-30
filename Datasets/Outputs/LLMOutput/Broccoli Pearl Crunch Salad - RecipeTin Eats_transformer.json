@@ -1,0 +1,142 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Shake ingredients in a jar.",
+      "final_instruction": "Purpose: Create a combined dressing by emulsifying ingredients in a jar. Ingredients needed for the dressing: red wine vinegar, honey, extra virgin olive oil, Dijon mustard, garlic clove (finely minced), lemon zest (optional), 1/4 tsp salt, 1/8 tsp black pepper. Tools and items: a jar with a tight-fitting lid (Dressing Jar); measuring spoons and a tablespoon; measuring cup if available. \n\n1) Gather the dressing ingredients listed above and place them in the Dressing Jar. \n2) Add all ingredients to the jar: red wine vinegar (2 tablespoons), honey (1 tablespoon), extra virgin olive oil (3 tablespoons), Dijon mustard (1 teaspoon), garlic (1 clove, minced), lemon zest (1 teaspoon, optional), salt (1/4 teaspoon), pepper (1/8 teaspoon). \n3) Secure the lid on the jar. Shake vigorously for about 15 to 30 seconds until the mixture is emulsified and evenly combined. \n4) If the dressing separates after shaking, reseal and shake again for a few more seconds. Set the dressing aside for later use in the recipe.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "The final instruction explicitly states the dressing’s purpose (to emulsify ingredients in a jar)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies the Dressing Jar and lists the specific dressing ingredients and their quantities to support nonvisual selection and execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides explicit quantities, sequence, and a concrete completion cue (emulsified dressing) for the dressing action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a completion check (emulsified) and a recovery step (reseal and shake again) if separation occurs."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Chop broccoli into small pieces - think, spoon scoop-able size. I slice wads of florets into ~1/2cm / 0.2\\\" thick slices, spread out on the board then run the knife through, chopping like you would herbs until you have small pieces no bigger than 1.5cm / 0.6\\\" long, suitable for scooping. Try to make the floret stem parts a bit smaller. (Note 1)",
+      "final_instruction": "Purpose: Produce broccoli pieces small enough to scoop and mix evenly in the salad. Identify items: cutting board, chef’s knife, broccoli head, mixing bowl. \n\n1) Place the broccoli head on the cutting board. \n2) Slice florets into pieces approximately 0.5 cm thick. \n3) Gather the sliced pieces and chop through them to form small chunks no larger than 1.5 cm long. \n4) If any florets are thick on the stem, trim the stem portions to make smaller pieces. Transfer the chopped broccoli to a mixing bowl.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "The final instruction breaks the action into four atomic steps with clear sequencing."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Explicitly identifies the cutting board, knife, and broccoli head as the items involved for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies piece thickness (~0.5 cm) and maximum piece length (1.5 cm) and provides a discrete order of actions."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a concrete acceptance criterion (pieces no bigger than 1.5 cm) and a transfer step to the bowl."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Measure out 4 cups of broccoli and put in a bowl. Scrape in all the scattered little flore t \\\"confetti\\\"! Toss with the vinegar, 1/4 tsp salt and 2 tablespoons of the Dressing. Leave for 30 minutes - softens slightly and takes the raw edge off.",
+      "final_instruction": "Purpose: Marinade the broccoli to soften texture and integrate flavors. Identify items: 4-cup measure, bowl, the dressed broccoli pieces, red wine vinegar, salt, Dressing. \n\n1) In the bowl, measure out 4 cups of broccoli pieces. \n2) Scrape in all the broccoli confetti bits from the chopping (the fine florets and bits). \n3) Add red wine vinegar to the broccoli (as used in the dressing) and 1/4 teaspoon salt. \n4) Add 2 tablespoons of the Dressing to the broccoli. Toss to coat evenly. \n5) Let the broccoli marinate for 30 minutes, allowing it to soften slightly and mellow the raw edge.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "The four actions align with the step’s atomic tasks (measure, prep confetti, season, dress and marinate)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "References to the 4-cup measure, bowl, broccoli pieces, vinegar, salt, and dressing provide cues for item identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains explicit quantities, timing (30 minutes) and sequence."
+        },
+        {
+          "dimension": "FRS",
+          "what remains": "No explicit outcome check is described beyond marinating time; a simple completion cue is marinating for 30 minutes."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bring a large saucepan of water to the boil. Cook the couscous for 5 minutes, adding cranberries for last 30 seconds (they plump!). Drain well, then return to saucepan. Toss with 2 tablespoons of Dressing (while hot), then set aside for 10 minutes to cool and absorb flavour.",
+      "final_instruction": "Purpose: Cook pearl couscous and infuse with cranberries and dressing while hot, then cool to absorb flavour. Identify items: large saucepan, water, pearl couscous, dried cranberries, colander, Dressing, timer. \n\n1) Fill a large saucepan with water and bring to a rolling boil. \n2) Add pearl couscous and cook for 5 minutes. In the last 30 seconds, add the dried cranberries to plump them. \n3) Drain the couscous and cranberries well using a colander, then return the mixture to the saucepan. \n4) While the mixture is still hot, add 2 tablespoons of the Dressing and toss to coat. \n5) Set the couscous aside to cool and absorb flavour for 10 minutes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Breaks into five clear actions with defined order and timing."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Names the large saucepan, water, couscous, cranberries, colander, Dressing as identifiable items."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Quantities and durations are preserved; specific timing is provided for cooking and cooling."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion cue (cool and absorb flavour) and a defined kickoff condition (hot dressing toss)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Heat the olive oil over medium high in a large non-stick pan. Add the salami and cook for about 1 1/2 minutes to give them a head start. Then add the almonds and onion, cook for 2 minutes, then add garlic and cook for another 1 minute until the salmon is golden (it won't crisp though - Note 7) and the onion is softened. Tip it on top of the broccoli, let cool for 10 minutes.",
+      "final_instruction": "Purpose: Prepare a savory topping by sautéing salami, almonds, onion, and garlic to combine flavors before adding to the broccoli. Identify items: olive oil, large non-stick pan, salami, almonds, red onion, garlic, broccoli, (serving dish for assembly). \n\n1) Heat olive oil in the large non-stick pan over medium-high heat. \n2) Add salami and cook about 1 1/2 minutes to start rendering flavor. \n3) Add almonds and onion; cook for 2 minutes, then add garlic and cook 1 minute more until the salami is golden and the onion is softened. \n4) Transfer the salami mixture on top of the broccoli and let it cool for 10 minutes before combining. ",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Defines six distinct actions with clear sequencing and timing."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Names the ingredients and cookware (olive oil, pan, salami, almonds, onion, garlic, broccoli) to aid selection."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies temperatures/timings and a final assembly step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion cue (mixture resting 10 minutes) and a simple outcome check (golden salami and softened onion)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Add couscous, all the remaining Dressing and toss well. Tumble into a serving bowl, sprinkle with parmesan then serve!",
+      "final_instruction": "Purpose: Combine the prepared components with the remaining dressing and finish with parmesan before serving. Identify items: remaining Dressing, parmesan, serving bowl. \n\n1) Add the remaining Dressing to the couscous mixture. \n2) Toss well to distribute dressing evenly. \n3) Tumble the mixture into a serving bowl. \n4) Sprinkle parmesan over the top. \n5) Serve. ",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Cycles through five clear actions with defined order."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies the dressing and parmesan and serving bowl to support nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the exact sequence and the final serving action with quantities preserved (remaining dressing, parmesan)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a completion path (serve) and leaves no unresolved dependent steps."
+        }
+      ]
+    }
+  ]
+}

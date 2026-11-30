@@ -1,0 +1,169 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Mix - For both versions, mix ingredients in a bowl and refrigerate for at least 30 minutes before using to let the flavours meld, if you can.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the purpose: to let the flavours meld by refrigerating."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) mix ingredients in a bowl; (2) refrigerate for at least 30 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: bowl; fridge (refrigeration). VIS: none specified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions 30 minutes refrigerate and mixing, but lacks ingredient quantities."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Use for burgers and wraps, dipping (like fries, crunchy tenders, popcorn chicken), drizzling on salad and rice bowls etc. See list of suggested recipes in post!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal beyond listing uses."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) use the peri-peri sauce for listed uses."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No artifacts specified."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No details on how to use (amounts, timing, compatibility) beyond examples."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance provided."
+            }
+          },
+          "3": {
+            "step_text": "Storage - The Peri Peri Sauce version will keep 5 days in the fridge, the dry spices one will keep for at least a week. Not suitable for freezing.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step conveys an outcome: how long different versions keep."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) store according to version guidance."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: fridge storage duration. VIS: none."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Gives storage durations and not freezing; no specifics about containers."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on verifying spoilage or recovery actions if storage conditions are not met."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear but lack explicit checkpoints or state indicators between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to versions and storage remain consistent throughout."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.3333,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.6667,
+            "step_atomicity": 0.8333
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4127",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4916",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

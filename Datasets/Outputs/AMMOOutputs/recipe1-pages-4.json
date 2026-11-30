@@ -1,0 +1,138 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated; only actions."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk dry ingredients together."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "NV: no nonvisual cues identified; VIS: large bowl identified in text as a visual artifact."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Procedure mentions which ingredients to combine and that they should be whisked until well-combined, but no quantities or timing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "In a separate bowl, whisk together buttermilk, eggs, and vanilla.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated; only actions."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk buttermilk, eggs, and vanilla together."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "NV: separate bowl identified; VIS: separate bowl identified as a visual artifact."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or timing; basic mixing instruction provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance provided."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential but do not specify intermediate batter state; some structure exists but full progress tracking is limited."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to bowls and ingredients remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 1.0
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.2723",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.3913",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

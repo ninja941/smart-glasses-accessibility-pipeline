@@ -1,0 +1,73 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 350 degrees F (175 degrees C). Grease and flour a 9x9 inch pan or line a muffin pan with paper liners.",
+      "final_instruction": "Purpose: Preheat the oven and prepare the baking pan for batter. \n1. Preheat the oven to 350°F (175°C). If your oven has a preheat indicator, wait for it to signal that the oven has reached 350°F; if you have an oven thermometer, verify the reading shows 350°F before proceeding. \n2. Prepare the pan: If using a 9x9 inch pan, grease the pan lightly with fat and flour it to coat all surfaces. If using a muffin pan, line the cups with paper liners. \n\nConfirmation and recovery: Confirm the oven has reached 350°F and the pan is prepared as described before continuing with the recipe. If the oven will not reach 350°F, stop and verify the appliance or try again after addressing the cause. If the pan cannot be prepared as described, stop and complete the required pan preparation before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "The final_instruction begins with a clear purpose statement: \"Purpose: Preheat the oven and prepare the baking pan for batter.\"."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "The final_instruction preserves the two atomic actions from the source as numbered steps: (1) preheat the oven; (2) prepare the pan (grease/flour or liners)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Specified exact temperatures (350°F/175°C) and concrete pan-prep methods (grease and flour or liners), with a clear, ordered sequence and no invented steps.",
+          "},{": "EPS"
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included completion checks (preheat verification) and a recovery path if verification fails (stop and verify appliance; address issues) to guide nonvisual validation."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "The final_instruction begins with a clear purpose statement: 'Purpose: Preheat the oven and prepare the baking pan for batter.'"
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The final_instruction preserves the two atomic actions from the source as numbered steps: (1) preheat the oven; (2) prepare the pan (grease/flour or liners)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Specified exact temperatures (350°F/175°C) and concrete pan-prep methods (grease and flour or liners), with a clear, ordered sequence and no invented steps."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Includes specific operational details: temperature, pan-prep methods, and verification steps including preheat indicator and thermometer checks."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes completion checks and a recovery path if verification fails."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: The final_instruction preserves the original step's meaning, adds accessible nonvisual guidance, and provides explicit verification and recovery guidance; one transformed step aligned with the original source."
+}

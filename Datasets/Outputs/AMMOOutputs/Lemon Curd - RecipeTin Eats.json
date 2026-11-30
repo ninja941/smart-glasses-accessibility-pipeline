@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Rub the sugar and zest together in a small bowl using your fingers to release lemon flavour.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step state: \"to release lemon flavour\" is the explicit purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Rub sugar and lemon zest together in a small bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: tactile action of rubbing with fingers to release flavour."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Details on how to rub and what to release are minimal; no times or precise texture cues."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Whisk lemon sugar and egg yolks together in a small saucepan using a small whisk. Add lemon juice, butter and salt, then mix. Place the saucepan on the stove over medium heat (or medium-low if your stove is strong).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) whisk lemon sugar and egg yolks together; (2) add lemon juice, butter and salt and mix; (3) place saucepan on stove and heat."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "NV: none identified; tools and ingredients are not nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Heats to medium/medium-low; mentions tools and sequence but lacks quantities and timing for each substep."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Whisk every now and then as the butter melts, then whisk constantly once the butter has melted. When you see the first bubble after about 3 to 4 minutes, whisk for 1 minute, then remove from the stove. The mixture should be custard-like; if not, keep cooking.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose statement beyond making a custard."
+            },
+            "action_count": {
+              "value": 6,
+              "cot": "(1) whisk occasionally as butter melts; (2) whisk constantly after melted; (3) watch for first bubble after 3-4 minutes; (4) whisk for 1 minute after bubble; (5) remove from stove; (6) continue cooking if not custard-like."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "NV: none identified; VIS: no nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Provides timing cues (3-4 minutes, 1 minute after bubble) and doneness cue (custard-like) with clear actions."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "Outcome check provided (custard-like) and partial recovery (continue cooking) described."
+            }
+          },
+          "4": {
+            "step_text": "Pour into a small bowl and strain to remove any little egg lumps. Immediately cover with cling wrap touching the surface. Cool on the counter for 30 minutes, then refrigerate for 1 hour before using.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The explicit purpose is to strain lumps from the mixture."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) pour into small bowl; (2) strain; (3) cover with cling wrap touching surface; (4) cool 30 minutes; (5) refrigerate 1 hour."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "NV: none identified; cling wrap and timing are procedural and not nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear steps for processing, cooling, and chilling with specific times."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery guidance beyond waiting times."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with clear actions; some mild ambiguity about desired custard-like texture early steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and tools stay stable across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.75,
+            "feedback_recovery": 0.125,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.5,
+            "step_atomicity": 0.425
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1667,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5842",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.6141",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

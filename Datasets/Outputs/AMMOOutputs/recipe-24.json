@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat oven to 350°F (175°C). Grease a 9x9 inch baking pan, or line with parchment paper.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) preheat the oven to 350°F (175°C); (2) grease the pan or line with parchment paper."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: oven temperature (numeric), 9x9 inch pan, parchment paper option."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Temperature and pan preparation method specified; completion is when oven is preheated and pan is prepared."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check and no recovery guidance if pan prep is incorrect."
+            }
+          },
+          "2": {
+            "step_text": "In a large bowl, mix melted butter and brown sugar until combined. Beat in egg and vanilla.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) mix melted butter and brown sugar; (2) beat in egg and vanilla."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: melted butter, brown sugar, egg, vanilla, large bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Ingredients and method are given, but quantities and times are missing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification and no recovery guidance if mixture is not properly combined."
+            }
+          },
+          "3": {
+            "step_text": "Stir in flour, baking powder, and salt, then fold in chocolate chips.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) stir in flour, baking powder, and salt; (2) fold in chocolate chips."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: flour, baking powder, salt, chocolate chips."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No amounts given; mixing actions specified but uncertain quantities."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if dough texture is off."
+            }
+          },
+          "4": {
+            "step_text": "Spread the dough evenly in the prepared pan and bake for 20-25 minutes, until golden brown. Let cool before slicing.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) spread dough evenly in pan; (2) bake until done."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 1,
+              "cot": "Artifacts: prepared pan; timer (20-25 minutes); visual cue of golden brown."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Bake time provided; completion condition is not fully described beyond color cue."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if not fully baked or dough overcooked."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential; some information on completion is missing but the next step is logically linked."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cott": "References to pan, ingredients, and actions remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.625,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.9167,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.5
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.6667,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4415",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5121",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

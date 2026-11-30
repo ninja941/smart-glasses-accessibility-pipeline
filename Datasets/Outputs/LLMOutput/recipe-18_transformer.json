@@ -1,0 +1,166 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Combine the dry ingredients in a large bowl: all-purpose flour, sugar, baking powder, and salt.",
+      "final_instruction": "Purpose: to combine the dry ingredients for the donut dough.\nItems needed: 2 cups all-purpose flour, 1/4 cup sugar, 2 tsp baking powder, 1/2 tsp salt, large bowl, whisk or spoon.\nActions:\n1) In a large bowl, add 2 cups all-purpose flour, 1/4 cup sugar, 2 tsp baking powder, and 1/2 tsp salt.\n2) Whisk or stir the dry ingredients until they are evenly combined.\nRecovery if needed: if you detect lumps, whisk again until the mixture is uniform.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States a clear purpose for the step: to combine the listed dry ingredients."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Breaks the single step into two atomic actions: (1) add ingredients, (2) whisk until combined."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies ingredients by their names and quantities (flour, sugar, baking powder, salt) and pins them to the bowl as the operational items."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Adds exact quantities for each dry ingredient and the required mixing action (no time)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a basic recovery cue: re-whisk if lumps are present."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Add milk, melted butter, egg, and vanilla extract to the dry ingredients, and mix until a dough forms.",
+      "final_instruction": "Purpose: to form a dough by integrating wet ingredients with the dry mix.\nItems needed: 3/4 cup milk, 1 tablespoon melted butter, 1 large egg, 1 teaspoon vanilla extract, the bowl with the dry mix, spoon or spatula.\nActions:\n1) To the bowl with the dry ingredients, add 3/4 cup milk, 1 tablespoon melted butter, 1 large egg, and 1 teaspoon vanilla extract.\n2) Stir with a spoon or spatula until a dough forms.\nRecovery if needed: if a cohesive dough does not form, stop and verify that all wet ingredients were added.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarifies the intended result: a dough forms by combining wet and dry ingredients."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Employs two atomic actions: adding wet ingredients and mixing until dough forms."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "References identifiable wet-ingredient artifacts (milk, melted butter, egg, vanilla) and the dry mix in the bowl as the action context."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides explicit quantities for all wet ingredients and vanilla extract; uses step-level actions to show the sequence."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a recovery note: verify that all wet ingredients were added if dough does not form."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Roll out the dough to an even thickness.",
+      "final_instruction": "Purpose: to prepare dough for cutting into donut rings with an even thickness.\nItems needed: rolling pin, lightly floured surface, dough from previous steps.\nActions:\n1) Roll the dough on a lightly floured surface until it is evenly thick, ensuring consistent thickness across the sheet.\nRecovery if needed: if the dough tears or sticks, gather scraps and re-roll as needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the goal: roll to an even thickness for dough preparation."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintains a single atomic action but expands guidance to achieve even thickness."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Mentions tactile cues (rolling on a floured surface) and the outcome (even thickness) for nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Adds no specific thickness target (consistent with evidence) but provides an explicit rolling action and check for uniformity."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a recovery note about tearing or sticking scraps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Cut the rolled dough into donut rings.",
+      "final_instruction": "Purpose: to shape the dough into donut rings.\nItems needed: rolled dough, donut cutter (or two circular cutters), kitchen towels or a clean working surface.\nActions:\n1) Cut rolled dough into donut rings using a donut cutter; if only circular cutters are available, cut a large circle and a smaller circle to form a ring. \nRecovery if needed: if pieces are misshapen, re-roll scraps and recut.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarifies the intended outcome: cut dough into donut rings."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "One atomic action is described, with an added conditional method when only circular cutters are available."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies the donut-shaped cutters and the alternative two-round-cut method as nonvisual cues for identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides explicit method for shaping with cutters and handling scraps."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a basic recovery path: re-roll scraps if shapes are misshapen."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Heat oil for frying and fry the donuts until golden.",
+      "final_instruction": "Purpose: to cook the donuts by frying until golden color is reached.\nItems needed: oil for frying, fryer or deep pan, donuts in batches (as produced).\nActions:\n1) Heat oil for frying in a fryer or deep pan.\n2) Fry the donut rings until golden on both sides, removing with a slotted spoon when done.\nRecovery if needed: if donuts are undercooked or overcooked, stop and reassess oil temperature and batch size before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the frying objective: cook the donuts until golden."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two atomic actions: heating oil and frying until golden."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Notes the oil and fryer/pan as nonvisual equipment contexts."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Keeps to the evidence: mentions oil for frying and the golden-done criterion; does not introduce fixed temperatures or times."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a recovery note: reassess oil temp if results are off."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Glaze or dust with powdered sugar after the donuts have cooled.",
+      "final_instruction": "Purpose: to finish the donuts with a glaze or powdered sugar topping after cooling.\nItems needed: powdered sugar or glaze; cooling surface.\nActions:\n1) Let the donuts cool completely, then glaze or dust with powdered sugar (optional).\nRecovery if needed: if the glaze does not set, re-check cooling time and apply again after donuts are fully cooled.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the final outcome: glaze or dust after cooling."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single atomic action retained, with added timing context (cooling) embedded in the action."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies glaze/dusting materials and the cooling condition as nonvisual cues for timing the finish."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves exact finishing action and optional glaze; mentions cooling as a prerequisite."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a simple recovery note: re-apply glaze if it didn’t set after proper cooling."
+        }
+      ]
+    }
+  ]
+}

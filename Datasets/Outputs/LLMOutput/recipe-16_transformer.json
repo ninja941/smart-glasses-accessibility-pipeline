@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Cut the english muffin in half.",
+      "final_instruction": "Purpose: To cut the English muffin in half.\n1. Place the English muffin on a stable cutting surface and cut it in half to form two halves.\nConfirmation and recovery: After the action, verify the muffin is halved. If not halved, stop and reattempt the cut.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for step 1 and described the single action that achieves it."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Rewritten as a single explicit action that identifies the muffin and performs the cut."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a basic confirmation/recovery note indicating what to check after cutting and how to recover if the result is not two halves."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Spread pizza sauce on both halves of english muffin.",
+      "final_instruction": "Purpose: To spread sauce on both halves.\n2. Spread pizza sauce on both halves of english muffin.\nConfirmation and recovery: If any half lacks sauce, apply more sauce to cover its surface.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for step 2 and clarified the action to apply sauce to both halves."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provided a concrete action instruction detailing what to do (spread sauce on both halves)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a post-action cue to verify sauce is present on both halves and a recovery step if it is missing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Put shredded cheese on top of the sauce.",
+      "final_instruction": "Purpose: To place shredded cheese on top of the sauce.\n3. Put shredded cheese on top of the sauce.\nConfirmation and recovery: If cheese is not present on the sauce, reapply.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for step 3."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified the single action that places cheese on the sauced surface."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a simple recovery cue if cheese is missing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Put pepperoni on top of the cheese.",
+      "final_instruction": "Purpose: To place pepperoni on top of the cheese.\n4. Put pepperoni on top of the cheese.\nConfirmation and recovery: If pepperoni isn’t present, add pieces to top.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for step 4."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified the action of placing pepperoni on the cheese."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a basic recovery cue if pepperoni is missing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Put the mini pizzas in the oven at 350 degrees for 10 minutes.",
+      "final_instruction": "Purpose: To bake the assembled mini pizzas.\n5. Put the mini pizzas in the oven at 350 degrees for 10 minutes.\nConfirmation and recovery: After baking, remove and proceed as desired.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for step 5."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved the exact action and parameters while presenting as a clear step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a simple post-bake confirmation and a recovery path if needed."
+        }
+      ]
+    }
+  ]
+}

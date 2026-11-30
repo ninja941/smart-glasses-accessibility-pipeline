@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Sift the dry ingredients in a bowl.",
+      "final_instruction": "Purpose: Prepare the dry ingredients for the batter.\n\nIdentify: Dry ingredients are flour, baking soda, salt and sugar.\n\nActions:\n1. Sift the dry ingredients (flour, baking soda, salt, sugar) into a bowl.\n\nRecovery:\nIf lumps remain after sifting, re-sift until the mixture moves freely.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for step 1 to prepare dry ingredients for the batter."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified exactly which dry ingredients to sift (flour, baking soda, salt, sugar) to guide action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a simple recovery: re-sift if lumps remain."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Make a hole in the middle and add the egg.",
+      "final_instruction": "Purpose: Create a center well and introduce the egg to start batter formation.\n\nIdentify: Wet ingredients include the egg (and later buttermilk) to be combined.\n\nActions:\n2.1 Make a hole in the middle of the dry ingredients in the bowl.\n2.2 Add the egg into the hole.\n\nRecovery:\nIf the egg shell or contents spill, wipe the sides and proceed to whisking in Step 3.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for step 2: to create a well and introduce the egg."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified two concrete actions: making a hole and placing the egg into it."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a basic recovery: wipe up spills and continue to the next step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Then gradually whisk the wet ingredients into the dry ingredients to form a batter.",
+      "final_instruction": "Purpose: Combine wet ingredients with dry ingredients to form a batter.\n\nIdentify: Wet ingredients are the egg and buttermilk.\n\nActions:\n3.1 Gradually whisk the wet ingredients into the dry ingredients to form a batter.\n\nRecovery:\nIf small lumps remain after mixing, proceed to Step 4; the batter may still be workable for pancakes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for step 3: to form batter."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Identified wet ingredients (egg and buttermilk) and described the action of combining wet into dry."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a completion criterion by noting that batter can proceed to next step even with small lumps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Do not beat when mixing as gluten will appear in the flour, which will prevent the pancakes from rising.",
+      "final_instruction": "Purpose: Avoid overmixing to keep pancakes rising.\n\nIdentify: The instruction cautions against beating the batter during mixing.\n\nActions:\n4.1 Do not beat when mixing; use a gentle whisking motion to combine until just combined.\n\nRecovery:\nIf you are unsure whether the batter is just combined, proceed to Step 5; pancakes may still cook.\nNonvisual cues: Listen for a gentle, consistent whisking sound and feel the batter texture; it should be just combined with only minor lumps remaining.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for step 4: avoid overmixing to allow rising."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified the action as gentle whisking and not beating."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "No explicit recovery guidance provided in the source; noted as such."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Fry the mixture in hot griddle pan and serve when it is still hot.",
+      "final_instruction": "Purpose: Cook pancakes on a hot griddle and serve immediately.\n\nIdentify: Use a hot griddle pan for frying; serve pancakes while hot.\n\nActions:\n5.1 Fry the batter on a hot griddle pan until cooked through.\n5.2 Serve the pancakes immediately while hot.\n\nRecovery:\nIf you are unsure whether the pancake is cooked through, continue cooking briefly on the same pan over low heat. Nonvisual cues: Listen for steady, moderate sizzling and a cooked-batter aroma.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for step 5: cooking and serving hot."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified the two actions: frying on a hot griddle and serving hot."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "No explicit recovery guidance provided in the source; noted as such."
+        }
+      ]
+    }
+  ]
+}

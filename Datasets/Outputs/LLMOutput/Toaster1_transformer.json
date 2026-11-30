@@ -1,0 +1,96 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Identify the toaster parts: 1 Crumb tray (Integrated); 2 Toasting lever; 3 STOP button; 4 Reheat function; 5 Browning control; 6 Defrost function.",
+      "final_instruction": "Purpose: Learn to recognize each control and part by touch before operating the toaster. Keep the toaster unplugged for this identification.\n\n1) Crumb tray (1): Turn your attention to the bottom area of the toaster. Feel for a long, shallow rectangular panel with a seam around it and a small pull lip or ridged area near one end. This large, flat piece low on the body is the integrated crumb tray (1).\n\n2) Toasting lever (2): On a side of the toaster, find a small handle that projects outward on a narrow stem with a rounded, slightly flattened outer end. This projecting handle is the toasting lever (2).\n\n3) STOP button (3): In the control area, locate a small horizontal, pill‑shaped push button with rounded left and right ends and a smaller rounded outline on its face. This is the STOP button (3).\n\n4) Reheat function (4): In the same control area, locate the control used for reheating. Its exact shape is not confirmed; treat it as a small built‑in control near the other buttons. When tactile differences are unclear, memorize or mark its position once identified. This is the reheat function (4).\n\n5) Browning control (5): Find the large round control with a circular rim and small tick/indicator marks on or near it. This is the browning control dial (5) used to set toast darkness.\n\n6) Defrost function (6): Find the control associated with defrosting; it is listed as a separate small control in the same cluster as reheat and STOP. The snowflake icon may be visual only, so rely on its memorized location. This is the defrost function (6).\n\nConfirmation and recovery\n- Distinguish large flat tray-at-the-bottom (crumb tray) from small projecting handle (toasting lever) and from small pressable buttons (STOP, reheat, defrost).\n- If reheat and defrost feel similar or cannot be told apart by touch, do not guess during use. Get assistance once to confirm which is which and add a tactile marker for future use.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added tactile locating features for each part: crumb tray as a long shallow rectangle with a seam and pull lip; toasting lever as a projecting handle on a narrow stem; STOP as a small horizontal pill‑shaped button; browning control as a large circular dial; reheat/defrost as small controls in the same cluster with a note that their tactile shapes are not confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified where and how to feel for each component (bottom seam and lip for the tray; side projection for the lever; pill‑shape for STOP; large round rim and ticks for the browning dial), replacing the original list with actionable identification steps."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated the six identifications into six ordered actions so the user can perform them one by one."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided recovery if reheat and defrost are indistinguishable by touch—seek confirmation once and add a tactile marker. Limitation remains: exact shapes and relative positions of reheat/defrost are not confirmed by the source."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Before first use: Put the toaster in a properly ventilated room and select the highest browning setting. Let the toaster complete a few toasting cycles without bread in it. This burns off any dust and prevents unpleasant smells.",
+      "final_instruction": "Purpose: Burn off manufacturing dust and reduce odors before the first use with food.\n\n1) Place the toaster on a heat‑safe, stable surface in a well‑ventilated room. Keep curtains and other items clear of the top openings.\n2) Plug the toaster into a mains outlet. Do not insert any bread.\n3) Locate the browning control, the large round dial with a circular rim (5). Rotate the browning control (5) to an end stop. If the dial has tactile min/max markings, use them to choose MAX. If it does not, obtain assistance once to identify and mark the MAX end, or run the burn‑off cycles at both end stops in separate runs to ensure the MAX end is covered.\n4) Start one empty cycle: locate the small projecting handle on a narrow stem (the toasting lever, 2) and lower it fully to begin. Keep hands away from the slots during heating.\n5) Allow the toaster to complete the cycle. When the cycle ends, the carriage returns to the raised position and heating stops. Repeat steps 4–5 for a few cycles, as stated in the manual, still without bread.\n6) After the last cycle, let the toaster cool. From a safe distance, check that any odor has diminished. If noticeable odor remains, improve ventilation and run one additional empty cycle at the same maximum setting.\n\nRecovery if a cycle will not start\n- Confirm the plug is fully inserted and the outlet is powered. If the lever still will not start a cycle, stop and consult the product support information before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Explained how to set the “highest browning setting” nonvisually by rotating the large round browning control (5) to an end stop, since the numbers may not be tactile."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added explicit, ordered actions to plug in, keep the slots empty, set the dial to maximum, start a cycle by lowering the toasting lever (2), and repeat for a few cycles."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added completion and recovery: the cycle is complete when the carriage returns up and heating stops; if odor persists, ventilate and run one more cycle; if the lever will not start a cycle, check power and stop for support. Remaining limitation: the source does not define how many cycles constitute “a few.”"
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Decomposed the compound instruction into six numbered, executable actions, separating environment setup, setting selection, cycle execution, repetition, and checks."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Toast, reheat, or defrost bread (fig. 3): Follow the steps ①, ②, ③. At step ②, select reheat, defrost (❄), or the desired browning setting. Select a low setting (1-2) for lightly toasted bread. Select a high setting (5-7) for darkly toasted bread. Note: You can stop the toasting process and pop up the bread at any time by pressing the stop button on the toaster.",
+      "final_instruction": "Purpose: Run a toasting cycle and choose between normal browning, reheat, or defrost.\n\n1) Load bread appropriate for your task (fresh for toast or reheat; frozen for defrost) into the slots. Keep hands above the openings.\n2) Make the selection described for step ②. If the reheat and defrost controls are not already labeled or distinguishable by touch from Step 1, default to the browning setting and do not attempt to select reheat or defrost until they are labeled:\n   - Browning setting: Find the large round dial (browning control, 5). Turn it toward a low setting for lighter toast (1–2) or toward a high setting for darker toast (5–7). If numbers are not tactile, use the dial’s ends of travel as references and learn the position you prefer.\n   - Reheat: Locate the reheat control in the control cluster (4). Its exact tactile shape is not confirmed; once identified as a control, activate it according to your model’s control behavior (for example, a button press) to select reheat.\n   - Defrost: Locate the defrost control in the same cluster (6). The snowflake icon may be visual only; once identified as a control, activate it according to your model’s control behavior (for example, a button press) to select defrost.\n   Select only one of these options before starting the cycle.\n3) Start the cycle: Find the small projecting handle on a narrow stem (toasting lever, 2) and lower it fully to begin. Keep hands clear of the slots during operation.\n4) Cancel anytime: Locate the small horizontal pill‑shaped push button (STOP button, 3) and press it to stop the process and pop the bread up.\n5) Completion and handling: The manual does not provide a nonvisual doneness cue. Use consistent timing with your chosen setting to learn your preference. When the cycle ends and the bread is raised, remove it carefully; use tongs if needed. Do not reach inside the slots.\n\nRecovery and labeling\n- If reheat and defrost are not already labeled or distinguishable by touch, cancel with STOP and use the browning setting instead. Arrange assistance later to label these controls for future use.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for each control used at step ② (browning dial as a large round control (5); STOP as a pill‑shaped button (3); reheat/defrost as small controls in the same cluster with a note that their tactile shapes are not confirmed)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Replaced the vague reference to figure‑based steps with an ordered, executable sequence: load bread, choose one function, lower the lever (2) to start, use STOP (3) to cancel, and handle bread safely at the end."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added recovery by advising the STOP button to cancel if the wrong function is selected and suggested adding tactile markers when reheat/defrost are indistinguishable. Noted the remaining limitation that the manual lacks a nonvisual doneness criterion."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated the compound instruction into discrete actions (selection, start, cancel, completion)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Cleaning: Unplug the toaster, wipe the appliance, open or slide out and empty the integrated crumb tray, and never use scouring pads, abrasive cleaning agents or aggressive liquids to clean the appliance.",
+      "final_instruction": "Purpose: Clean the toaster safely after use.\n\n1) Unplug the toaster and allow it to cool completely.\n2) Wipe the exterior surfaces with a soft, slightly damp cloth. Never use scouring pads, abrasive cleaners, or aggressive liquids.\n3) Empty the crumb tray: At the bottom of the toaster, feel for the long, shallow rectangular panel with a surrounding seam and a small pull lip or ridged area—the integrated crumb tray (1). Grip the lip and open or slide the tray out carefully while keeping the toaster level.\n4) Tip crumbs into a bin. If needed, wipe the tray with a dry or lightly damp cloth; avoid soaking the tray or letting liquid enter the toaster.\n5) Close the crumb tray fully in the same direction it opened. Confirm closure by running a fingertip along the seam; the tray should sit flat and not hang open.\n6) Wipe away any loose crumbs around the opening, dry all surfaces, and only then plug the toaster back in if you intend to use it again.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added tactile location cues for finding and operating the integrated crumb tray (1): long shallow rectangle at the bottom with a seam and a small pull lip or ridged area."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified a safe cleaning sequence: cool, wipe with a soft damp cloth, open/slide out the tray, empty and dry it, then close it and confirm it sits flat—preserving the manual’s ban on abrasives."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included checks to confirm the tray is fully closed (feel along the seam; not hanging open) and that all surfaces are dry before reconnecting power. Remaining limitation: the source does not specify whether the tray must sit perfectly flush."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Broke the compound cleaning instruction into six clear, ordered actions covering unplugging, wiping, tray emptying, closing, and final checks."
+        }
+      ]
+    }
+  ]
+}

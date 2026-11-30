@@ -1,0 +1,107 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Mix ingredients together until smooth.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step's purpose phrase from the step is: 'Mix ingredients together until smooth.'"
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) mix ingredients together until smooth."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No artifacts named in the step text."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No specific mixing method, duration, or cues beyond 'until smooth'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "Outcome can be verified by reaching a smooth texture (implied). No recovery guidance if it is not smooth."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 1,
+            "cot": "No guidance on resuming after interruption; the step provides only a single action without checkpoints."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Single step with consistent naming; no cross-step references."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.0,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 1.0,
+            "step_atomicity": 1.0
+          },
+          "doc": {
+            "resumability": 0.0,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3114",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.3775",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.3303",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

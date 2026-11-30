@@ -1,0 +1,386 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat the oven to 180°C/gas mark 4.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists an action only; no explicit high-level purpose is stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) preheat the oven to 180°C/gas mark 4."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies target temperature; completion condition implied but not explicitly verified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Put the eggs and sugar into a large bowl then whisk together until smooth.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the purpose: to combine eggs and sugar until smooth."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add eggs and sugar to bowl; (2) whisk until smooth."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies ingredients and tool; lacks timing or texture criteria beyond 'until smooth'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of smoothness or recovery steps if curdling or lumps occur."
+            }
+          },
+          "3": {
+            "step_text": "Sift the flour and baking powder into the mixture and fold in with a metal spoon.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) sift flour and baking powder into mixture; (2) fold in with a metal spoon."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Names ingredients and method; lacks amounts and specific folding technique."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit doneness check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Stir in the lemon zest.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) stir in the lemon zest."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Does not specify amount or when to stop stirring."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery instructions."
+            }
+          },
+          "5": {
+            "step_text": "Put the butter into a saucepan and melt gently on the hob. Stir the melted butter into the cake mixture.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) melt butter in saucepan; (2) stir melted butter into mixture."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Melt/gentle heat described; no temperatures or times."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of emulsion or recovery steps if separated."
+            }
+          },
+          "6": {
+            "step_text": "Add the mixture to the greased and lined loaf tin.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) transfer mixture to greased loaf tin; (2) ensure tin is greased and lined."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: loaf tin, greasing, lining."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies tin preparation; lacks quantities and lining details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "7": {
+            "step_text": "Bake for one hour.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) bake for one hour."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: timer duration."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Duration provided; no temperature specified within step (assumed from earlier context) and no doneness check."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No doneness check or recovery guidance."
+            }
+          },
+          "8": {
+            "step_text": "Turn out onto a cooling tray.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) turn the cake out onto a cooling tray."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: cooling tray."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No guidance on how to turn out or prevent breaking."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if cake sticks or breaks."
+            }
+          },
+          "9": {
+            "step_text": "Put the lemon juice and sugar into a saucepan and heat gently until the sugar has dissolved.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) put lemon juice into saucepan; (2) add sugar and heat until dissolved."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: lemon juice, sugar, saucepan."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Specifies heating until sugar dissolves; clear completion criterion."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance if sugar does not dissolve or burns."
+            }
+          },
+          "10": {
+            "step_text": "While the cake is still warm, pour on the lemon juice and sugar drizzle.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) pour lemon juice and sugar drizzle over warm cake."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: lemon juice and sugar drizzle."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions warm cake; but lacks temperature guidance and drizzle quantity."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of drizzle amount or outcome checks."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Step sequence is linear with finish actions; lacks explicit checkpoints between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain consistent: ingredients, tools, and prep actions are named coherently."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.55,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.1,
+            "step_atomicity": 0.75
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4465",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5157",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

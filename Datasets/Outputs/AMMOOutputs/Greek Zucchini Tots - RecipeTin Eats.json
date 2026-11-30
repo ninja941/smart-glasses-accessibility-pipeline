@@ -1,0 +1,293 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat oven to 200°C/390°F (180°C fan-forced)",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (preheat) and does not state a high-level goal such as 'prepare the oven for baking'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) preheat the oven to 200°C/390°F."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: oven temperature control (numeric)."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Temperature and configuration are specified; no time specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Sweat zucchini - Grate the zucchini using a standard box grater. Place into a large colander, sprinkle with the salt, toss with your fingers and leave to sweat for 30 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated (e.g., remove moisture)."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) grate zucchini; (2) place in colander and sprinkle salt; (3) leave to sweat for 30 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: zucchini; colander; salt. Nonvisual cues involve touch (grating, handling) and time."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions process and duration; amounts and exact salt quantity are not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Squeeze out liquid - Working a handful at a time, squeeze out the excess water (as much as you can) and place the zucchini in a bowl.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond removing moisture."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) squeeze out excess water; (2) place zucchini in a bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: zucchini; bowl; manual squeezing action (touch)."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Procedure described but quantity of moisture removal is not quantified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Tots batter - Add the Batter ingredients except the feta and mix well to combine. Add the feta and gently stir through.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated (e.g., form tots batter)."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add batter ingredients except feta and mix; (2) add feta and stir."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: batter ingredients, feta; bowl or mixing vessel; stirring action (touch)."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions mixing but does not specify amounts or exact mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Form tots - Dollop heaped tablespoons 2 trays lined with baking paper / parchment paper (I get 29 in total). Then use your fingers to shape them into cylinder \\\"tater-tot / potato gem\\\" shapes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated (e.g., shape tots)."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) dollop batter onto trays; (2) shape into tot shapes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: baking trays; parchment paper; batter scoops/spoons; fingers for shaping."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions dollop and shaping but no exact sizes per tot."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "No explicit outcome verification or recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Bake - Spray generously with oil. Bake for 30 minutes, swapping the trays at around 20 minutes (for extra golden, spray again with oil), or until golden brown and a crunchy crust forms on the surface. The tray on the bottom might need a few extra minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated (e.g., bake until crisp)."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) spray with oil; (2) bake 30 minutes, swap trays at ~20 minutes; (3) continue until golden and crust forms (bottom tray may need extra minutes)."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 1,
+              "cot": "Artifacts: oil spray; timer for 30 minutes; visual cue of golden/brown crust (visual) and tray swapping."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time and doneness are specified, but no exact internal temperatures or doneness criteria beyond visual/crust."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "Doneness check described (crust golden) but no explicit recovery steps if underdone."
+            }
+          },
+          "7": {
+            "step_text": "Serve with Minted Yogurt, lemon wedges and sprinkled with fresh oregano leaves if using.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome: serve with specific accompaniments."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) serve with mint yogurt, lemon wedges, and oregano."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: minted yogurt, lemon wedges, oregano leaves."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Serving accompaniments are specified but no plate layout or portion guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential; some intermediate checks (e.g., moisture removal, batter consistency) are not stated."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Consistent terminology and references to batter, tots, trays, and toppings remain stable."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.1429,
+            "nonvisual_cues": 0.9524,
+            "step_purpose": 0.1429,
+            "step_atomicity": 0.5952
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.6667,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4498",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5181",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

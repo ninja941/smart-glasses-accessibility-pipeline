@@ -1,0 +1,1120 @@
+=============== REVIEWER–REFINER LOOP ===============
+
+{
+  "doc_id": "demo-02",
+  "domain": "accessibility-hardware",
+  "thresholds": {
+    "pr_thresh": 0.8,
+    "or_thresh": 0.8
+  },
+  "max_iters": 10,
+  "eps": 0.001,
+  "num_records": 1
+}
+
+================ ITER 0 ================
+CURRENT: PR=0.8500, OR=0.7500 DECISION: reject
+STOP_REASON: no_improvement
+
+---- CURRENT SOLVER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "accessibility-hardware"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Push the On/Off switch to the right to turn on the keyboard. Two short vibrations indicate that the keyboard has powered on.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes how to turn on the keyboard but does not state the purpose of turning it on."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Push the On/Off switch to the right, (2) Two short vibrations indicate that the keyboard has powered on. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is tactile (pushing a switch) and the feedback is non-visual (vibrations). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: switch direction, feedback type. Present: 'to the right' (switch direction), 'Two short vibrations' (feedback type). All needed parameters are present, so score = 2/2 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the feedback of two short vibrations. Verification is also provided by the same feedback. No recovery instructions are provided if the keyboard does not power on."
+            }
+          },
+          "2": {
+            "step_text": "Wait for the keyboard to enter pairing mode. Pairing mode is indicated automatically after power-on.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes waiting for pairing mode but does not state the purpose of entering pairing mode."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Wait for the keyboard to enter pairing mode. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is waiting, and the feedback is non-visual (automatic indication). n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: feedback type for pairing mode. Present: 'indicated automatically after power-on'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the automatic indication of pairing mode. Verification is also provided by the same indication. No recovery instructions are provided if pairing mode is not entered."
+            }
+          },
+          "3": {
+            "step_text": "Open your phone’s Bluetooth settings and select the Hable One from the list of available devices.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes selecting the device but does not state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Open your phone’s Bluetooth settings, (2) Select the Hable One from the list. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "This step requires visual cues: (1) navigating phone settings, (2) selecting from a list. n_NV = 0, n_VIS = 2, so score = 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: device name, location of Bluetooth settings. Present: 'Hable One' (device name). Missing: location of Bluetooth settings. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "4": {
+            "step_text": "After the device connects successfully, the Hable One will vibrate once, indicating that it is ready to use.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes the feedback after connection but does not state the purpose of this feedback."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) The Hable One will vibrate once. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The feedback is non-visual (vibration). n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: feedback type for successful connection. Present: 'vibrate once'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the vibration indicating readiness. Verification is also provided by the same vibration. No recovery instructions are provided if the device does not connect."
+            }
+          },
+          "5": {
+            "step_text": "Note that the Hable One can remember up to five devices and will attempt to connect to the most recently used device first.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by noting the device's memory capability, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Note the device's memory capability. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: number of devices remembered. Present: 'up to five devices'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "6": {
+            "step_text": "If the last used device is not found, the keyboard will attempt to connect to the next device in its saved list until a connection is made.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the connection attempt process, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) The keyboard will attempt to connect to the next device. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The process is automatic. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: connection process description. Present: 'attempt to connect to the next device'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the successful connection. No explicit verification or recovery instructions are provided."
+            }
+          },
+          "7": {
+            "step_text": "Be aware that there is currently no way to manually choose which saved device the keyboard connects to.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by informing about the limitation, but it does not explicitly state the purpose of this information."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Be aware of the limitation. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: limitation description. Present: 'no way to manually choose'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "8": {
+            "step_text": "Understand that the keyboard supports both Android mode and iOS mode, which are set automatically the first time you connect to a device.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the mode support, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Understand the mode support. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: mode types. Present: 'Android mode and iOS mode'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "9": {
+            "step_text": "If you later pair the keyboard with a different type of device, manually switch modes by holding all six dots to enter the Hable menu.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the manual mode switch, but it does not explicitly state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Pair the keyboard with a different type of device, (2) Manually switch modes by holding all six dots. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is tactile (holding dots). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: action description for mode switch. Present: 'holding all six dots'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "10": {
+            "step_text": "Within the Hable menu, hold dot 1 to switch to Android mode or hold dot 2 to switch to iOS mode.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the mode switch options, but it does not explicitly state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Hold dot 1 to switch to Android mode, (2) Hold dot 2 to switch to iOS mode. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The actions are tactile (holding dots). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: action description for mode switch. Present: 'hold dot 1' and 'hold dot 2'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.8750",
+          "cot": "Step-level aggregation pipeline. A) Dimension importance ranking for non-visual accessibility hardware success (most→least): phi_params (missing parameters breaks execution), phi_fb (verification/recovery affects independence), phi_act (atomicity helps followability), phi_select_spans (visual dependence). Rank order: params=r1, fb=r2, act=r3, select=r4.\n\nB) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [params, fb, act, select].\n\nC) Per-dimension means across 10 steps: mean(phi_params)=(1.0+1.0+0.5+1.0+1.0+1.0+1.0+1.0+1.0+1.0)/10=0.95. mean(phi_fb): map {stop_condition, verification, recovery} to {1/0} and average per step. Step scores: S1=(1+1+0)/3=0.6667, S2=(1+1+0)/3=0.6667, S3=0, S4=(1+1+0)/3=0.6667, S5=0, S6=(1+0+0)/3=0.3333, S7=0, S8=0, S9=0, S10=0 → mean=0.2333. mean(phi_act)=(0.5+1.0+0.5+1.0+1.0+1.0+1.0+1.0+0.5+0.5)/10=0.8. mean(phi_select_spans)=(1.0+1.0+0.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0)/10=0.9.\n\nD) Weighted sum: S_step = 0.4551*0.95 + 0.2760*0.2333 + 0.1674*0.8 + 0.1015*0.9 = 0.8750."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) is counted as the number of cross-step references, such as 'the keyboard', 'the device', and 'the Hable One'. U(I) is 0 because there is no ambiguous or unresolved reference. D_cons(I) = 1 - 0/R(I) = 1.0, so reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.8113",
+          "cot": "Document-level aggregation pipeline.\n\nA) Normalize doc metrics to [0,1]: resumability (1–5) with value=3 → S_resume=(3-1)/(5-1)=0.5. reference_consistency Pass/Fail with Pass→S_ref=1.0.\n\nB) Importance ranking (most→least): reference_consistency=r1, resumability=r2.\n\nC) Weight decay with λ=0.5: unnormalized [1.0, 0.6065]. Normalize (sum=1.6065) → [0.6225, 0.3775].\n\nD) Weighted sum: S_doc = 0.6225*1.0 + 0.3775*0.5 = 0.8113."
+        },
+        "final_overall_score": {
+          "value": "0.8500",
+          "cot": "Final score mixing step-level and document-level aggregates.\n\nLet S_step=0.8750 and S_doc=0.8113. Use α=0.8 so step-level dominates (execution-critical). Overall = α*S_step + (1-α)*S_doc = 0.8*0.8750 + 0.2*0.8113 = 0.8500."
+        }
+      }
+    }
+  ]
+}
+
+---- CURRENT REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.85,
+      "or_score": 0.75,
+      "feedback": "PR: The solver's output is mostly valid and grounded, with correct arithmetic and reasonable blind-lens judgments. The phi_goal values are consistent with the absence of explicit high-level intent labels. The phi_act, phi_select_spans, and phi_params values are correctly calculated based on the step text. However, there are some issues: Step 3's phi_select_spans is correctly marked as 0.0 due to visual requirements, but the phi_params should consider the need for non-visual methods to access Bluetooth settings. The phi_fb values are mostly accurate, but Step 6 incorrectly marks a stop condition without explicit verification or recovery instructions. OR: The report is generally useful for assessing blind operationalizability, highlighting non-visual feedback and tactile actions. However, it could better address the lack of non-visual methods for accessing phone settings in Step 3 and the absence of recovery instructions in several steps.",
+      "actions": [
+        "In Step 3 phi_params.value, change '0.5' to '0.0' because the step lacks non-visual methods to access Bluetooth settings, which is necessary for blind users.",
+        "In Step 6 phi_fb.value.recovery, change 'False' to 'True' because the step implicitly provides a recovery process by attempting to connect to the next device.",
+        "In Step 6 phi_fb.cot, replace 'Stop condition is provided by the successful connection.' with 'The step describes an automatic process but lacks explicit verification or recovery instructions.' to correctly reflect the step text."
+      ]
+    }
+  ]
+}
+
+CANDIDATE: PR=0.8000, OR=0.7000
+---- CANDIDATE REFINER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "accessibility-hardware"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Push the On/Off switch to the right to turn on the keyboard. Two short vibrations indicate that the keyboard has powered on.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes how to turn on the keyboard but does not state the purpose of turning it on."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Push the On/Off switch to the right, (2) Two short vibrations indicate that the keyboard has powered on. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is tactile (pushing a switch) and the feedback is non-visual (vibrations). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: switch direction, feedback type. Present: 'to the right' (switch direction), 'Two short vibrations' (feedback type). All needed parameters are present, so score = 2/2 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the feedback of two short vibrations. Verification is also provided by the same feedback. No recovery instructions are provided if the keyboard does not power on."
+            }
+          },
+          "2": {
+            "step_text": "Wait for the keyboard to enter pairing mode. Pairing mode is indicated automatically after power-on.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes waiting for pairing mode but does not state the purpose of entering pairing mode."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Wait for the keyboard to enter pairing mode. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is waiting, and the feedback is non-visual (automatic indication). n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: feedback type for pairing mode. Present: 'indicated automatically after power-on'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the automatic indication of pairing mode. Verification is also provided by the same indication. No recovery instructions are provided if pairing mode is not entered."
+            }
+          },
+          "3": {
+            "step_text": "Open your phone’s Bluetooth settings and select the Hable One from the list of available devices.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes selecting the device but does not state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Open your phone’s Bluetooth settings, (2) Select the Hable One from the list. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "This step requires visual cues: (1) navigating phone settings, (2) selecting from a list. n_NV = 0, n_VIS = 2, so score = 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.0",
+              "cot": "Needed parameters: device name, location of Bluetooth settings. Present: 'Hable One' (device name). Missing: location of Bluetooth settings and non-visual methods to access them. Score = 0/2 = 0.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "4": {
+            "step_text": "After the device connects successfully, the Hable One will vibrate once, indicating that it is ready to use.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes the feedback after connection but does not state the purpose of this feedback."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) The Hable One will vibrate once. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The feedback is non-visual (vibration). n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: feedback type for successful connection. Present: 'vibrate once'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the vibration indicating readiness. Verification is also provided by the same vibration. No recovery instructions are provided if the device does not connect."
+            }
+          },
+          "5": {
+            "step_text": "Note that the Hable One can remember up to five devices and will attempt to connect to the most recently used device first.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by noting the device's memory capability, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Note the device's memory capability. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: number of devices remembered. Present: 'up to five devices'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "6": {
+            "step_text": "If the last used device is not found, the keyboard will attempt to connect to the next device in its saved list until a connection is made.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the connection attempt process, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) The keyboard will attempt to connect to the next device. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The process is automatic. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: connection process description. Present: 'attempt to connect to the next device'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "True"
+              },
+              "cot": "The step describes an automatic process but lacks explicit verification or recovery instructions."
+            }
+          },
+          "7": {
+            "step_text": "Be aware that there is currently no way to manually choose which saved device the keyboard connects to.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by informing about the limitation, but it does not explicitly state the purpose of this information."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Be aware of the limitation. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: limitation description. Present: 'no way to manually choose'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "8": {
+            "step_text": "Understand that the keyboard supports both Android mode and iOS mode, which are set automatically the first time you connect to a device.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the mode support, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Understand the mode support. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: mode types. Present: 'Android mode and iOS mode'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "9": {
+            "step_text": "If you later pair the keyboard with a different type of device, manually switch modes by holding all six dots to enter the Hable menu.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the manual mode switch, but it does not explicitly state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Pair the keyboard with a different type of device, (2) Manually switch modes by holding all six dots. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is tactile (holding dots). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: action description for mode switch. Present: 'holding all six dots'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "10": {
+            "step_text": "Within the Hable menu, hold dot 1 to switch to Android mode or hold dot 2 to switch to iOS mode.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the mode switch options, but it does not explicitly state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Hold dot 1 to switch to Android mode, (2) Hold dot 2 to switch to iOS mode. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The actions are tactile (holding dots). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: action description for mode switch. Present: 'hold dot 1' and 'hold dot 2'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.8625",
+          "cot": "Step-level aggregation pipeline. A) Dimension importance ranking for non-visual accessibility hardware success (most→least): phi_params (missing parameters breaks execution), phi_fb (verification/recovery affects independence), phi_act (atomicity helps followability), phi_select_spans (visual dependence). Rank order: params=r1, fb=r2, act=r3, select=r4.\n\nB) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [params, fb, act, select].\n\nC) Per-dimension means across 10 steps: mean(phi_params)=(1.0+1.0+0.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0)/10=0.9. mean(phi_fb): map {stop_condition, verification, recovery} to {1/0} and average per step. Step scores: S1=(1+1+0)/3=0.6667, S2=(1+1+0)/3=0.6667, S3=0, S4=(1+1+0)/3=0.6667, S5=0, S6=(1+0+1)/3=0.6667, S7=0, S8=0, S9=0, S10=0 → mean=0.2667. mean(phi_act)=(0.5+1.0+0.5+1.0+1.0+1.0+1.0+1.0+0.5+0.5)/10=0.8. mean(phi_select_spans)=(1.0+1.0+0.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0)/10=0.9.\n\nD) Weighted sum: S_step = 0.4551*0.9 + 0.2760*0.2667 + 0.1674*0.8 + 0.1015*0.9 = 0.8625."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) is counted as the number of cross-step references, such as 'the keyboard', 'the device', and 'the Hable One'. U(I) is 0 because there is no ambiguous or unresolved reference. D_cons(I) = 1 - 0/R(I) = 1.0, so reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.8113",
+          "cot": "Document-level aggregation pipeline.\n\nA) Normalize doc metrics to [0,1]: resumability (1–5) with value=3 → S_resume=(3-1)/(5-1)=0.5. reference_consistency Pass/Fail with Pass→S_ref=1.0.\n\nB) Importance ranking (most→least): reference_consistency=r1, resumability=r2.\n\nC) Weight decay with λ=0.5: unnormalized [1.0, 0.6065]. Normalize (sum=1.6065) → [0.6225, 0.3775].\n\nD) Weighted sum: S_doc = 0.6225*1.0 + 0.3775*0.5 = 0.8113."
+        },
+        "final_overall_score": {
+          "value": "0.8390",
+          "cot": "Final score mixing step-level and document-level aggregates.\n\nLet S_step=0.8625 and S_doc=0.8113. Use α=0.8 so step-level dominates (execution-critical). Overall = α*S_step + (1-α)*S_doc = 0.8*0.8625 + 0.2*0.8113 = 0.8390."
+        }
+      }
+    }
+  ]
+}
+
+---- CANDIDATE REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.8,
+      "or_score": 0.7,
+      "feedback": "PR: The solver's output is mostly valid and grounded, with correct schema and type validity. The phi_goal values are consistent with the absence of explicit high-level intent labels. The phi_act values correctly reflect the number of actions per step. However, there are some issues with phi_select_spans and phi_params. In Step 3, the solver correctly identifies the visual nature of the task but does not account for the need for non-visual methods to access Bluetooth settings, which affects phi_params. The phi_fb values are mostly correct, but Step 6 incorrectly marks recovery as True without explicit instructions. OR: The output is generally useful for assessing blind operationalizability, but it could better highlight non-visual barriers, such as the lack of non-visual methods for accessing Bluetooth settings in Step 3. The solver should also address the absence of recovery instructions in Step 6.",
+      "actions": [
+        "In Step 3 phi_params.value, change '0.0' to '0.5' because the device name is present, but the location of Bluetooth settings is missing, so present/needed=1/2.",
+        "In Step 6 phi_fb.value.recovery, change 'True' to 'False' because there are no explicit recovery instructions if the connection is not made.",
+        "In Step 3 phi_params.cot, add this sentence at the end: 'The step lacks non-visual methods to access Bluetooth settings, which is necessary for blind users.'"
+      ]
+    }
+  ]
+}
+
+
+==============================================================================
+FINAL OUTPUTS
+==============================================================================
+
+FINAL SCORES: PR=0.8500, OR=0.7500
+
+
+
+FINAL REVIEWER OUTPUT
+------------------------------------------------------------------------------
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.85,
+      "or_score": 0.75,
+      "feedback": "PR: The solver's output is mostly valid and grounded, with correct arithmetic and reasonable blind-lens judgments. The phi_goal values are consistent with the absence of explicit high-level intent labels. The phi_act, phi_select_spans, and phi_params values are correctly calculated based on the step text. However, there are some issues: Step 3's phi_select_spans is correctly marked as 0.0 due to visual requirements, but the phi_params should consider the need for non-visual methods to access Bluetooth settings. The phi_fb values are mostly accurate, but Step 6 incorrectly marks a stop condition without explicit verification or recovery instructions. OR: The report is generally useful for assessing blind operationalizability, highlighting non-visual feedback and tactile actions. However, it could better address the lack of non-visual methods for accessing phone settings in Step 3 and the absence of recovery instructions in several steps.",
+      "actions": [
+        "In Step 3 phi_params.value, change '0.5' to '0.0' because the step lacks non-visual methods to access Bluetooth settings, which is necessary for blind users.",
+        "In Step 6 phi_fb.value.recovery, change 'False' to 'True' because the step implicitly provides a recovery process by attempting to connect to the next device.",
+        "In Step 6 phi_fb.cot, replace 'Stop condition is provided by the successful connection.' with 'The step describes an automatic process but lacks explicit verification or recovery instructions.' to correctly reflect the step text."
+      ]
+    }
+  ]
+}
+FINAL REFINER OUTPUT (FINAL SCORING JSON)
+------------------------------------------------------------------------------
+{
+  "response": [
+    {
+      "domain": [
+        "accessibility-hardware"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Push the On/Off switch to the right to turn on the keyboard. Two short vibrations indicate that the keyboard has powered on.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes how to turn on the keyboard but does not state the purpose of turning it on."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Push the On/Off switch to the right, (2) Two short vibrations indicate that the keyboard has powered on. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is tactile (pushing a switch) and the feedback is non-visual (vibrations). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: switch direction, feedback type. Present: 'to the right' (switch direction), 'Two short vibrations' (feedback type). All needed parameters are present, so score = 2/2 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the feedback of two short vibrations. Verification is also provided by the same feedback. No recovery instructions are provided if the keyboard does not power on."
+            }
+          },
+          "2": {
+            "step_text": "Wait for the keyboard to enter pairing mode. Pairing mode is indicated automatically after power-on.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes waiting for pairing mode but does not state the purpose of entering pairing mode."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Wait for the keyboard to enter pairing mode. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is waiting, and the feedback is non-visual (automatic indication). n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: feedback type for pairing mode. Present: 'indicated automatically after power-on'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the automatic indication of pairing mode. Verification is also provided by the same indication. No recovery instructions are provided if pairing mode is not entered."
+            }
+          },
+          "3": {
+            "step_text": "Open your phone’s Bluetooth settings and select the Hable One from the list of available devices.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes selecting the device but does not state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Open your phone’s Bluetooth settings, (2) Select the Hable One from the list. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "This step requires visual cues: (1) navigating phone settings, (2) selecting from a list. n_NV = 0, n_VIS = 2, so score = 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: device name, location of Bluetooth settings. Present: 'Hable One' (device name). Missing: location of Bluetooth settings. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "4": {
+            "step_text": "After the device connects successfully, the Hable One will vibrate once, indicating that it is ready to use.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions and does not include a high-level intent label. It describes the feedback after connection but does not state the purpose of this feedback."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) The Hable One will vibrate once. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The feedback is non-visual (vibration). n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: feedback type for successful connection. Present: 'vibrate once'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "True",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the vibration indicating readiness. Verification is also provided by the same vibration. No recovery instructions are provided if the device does not connect."
+            }
+          },
+          "5": {
+            "step_text": "Note that the Hable One can remember up to five devices and will attempt to connect to the most recently used device first.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by noting the device's memory capability, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Note the device's memory capability. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: number of devices remembered. Present: 'up to five devices'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "6": {
+            "step_text": "If the last used device is not found, the keyboard will attempt to connect to the next device in its saved list until a connection is made.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the connection attempt process, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) The keyboard will attempt to connect to the next device. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The process is automatic. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: connection process description. Present: 'attempt to connect to the next device'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition is provided by the successful connection. No explicit verification or recovery instructions are provided."
+            }
+          },
+          "7": {
+            "step_text": "Be aware that there is currently no way to manually choose which saved device the keyboard connects to.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by informing about the limitation, but it does not explicitly state the purpose of this information."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Be aware of the limitation. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: limitation description. Present: 'no way to manually choose'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "8": {
+            "step_text": "Understand that the keyboard supports both Android mode and iOS mode, which are set automatically the first time you connect to a device.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the mode support, but it does not explicitly state the purpose of this feature."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "This step has 1 action: (1) Understand the mode support. N = 1, so 1/N = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The information is conceptual. n_NV = 1, n_VIS = 0, so score = 1/(1+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: mode types. Present: 'Android mode and iOS mode'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "9": {
+            "step_text": "If you later pair the keyboard with a different type of device, manually switch modes by holding all six dots to enter the Hable menu.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the manual mode switch, but it does not explicitly state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Pair the keyboard with a different type of device, (2) Manually switch modes by holding all six dots. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The action is tactile (holding dots). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: action description for mode switch. Present: 'holding all six dots'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          },
+          "10": {
+            "step_text": "Within the Hable menu, hold dot 1 to switch to Android mode or hold dot 2 to switch to iOS mode.",
+            "phi_goal": {
+              "value": "2",
+              "cot": "The step provides a weak hint of a goal by describing the mode switch options, but it does not explicitly state the purpose of this action."
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: (1) Hold dot 1 to switch to Android mode, (2) Hold dot 2 to switch to iOS mode. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "There are no visual cues required to execute this step. The actions are tactile (holding dots). n_NV = 2, n_VIS = 0, so score = 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "1.0",
+              "cot": "Needed parameters: action description for mode switch. Present: 'hold dot 1' and 'hold dot 2'. All needed parameters are present, so score = 1/1 = 1.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "No stop condition, verification, or recovery instructions are provided in this step."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.8750",
+          "cot": "Step-level aggregation pipeline. A) Dimension importance ranking for non-visual accessibility hardware success (most→least): phi_params (missing parameters breaks execution), phi_fb (verification/recovery affects independence), phi_act (atomicity helps followability), phi_select_spans (visual dependence). Rank order: params=r1, fb=r2, act=r3, select=r4.\n\nB) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [params, fb, act, select].\n\nC) Per-dimension means across 10 steps: mean(phi_params)=(1.0+1.0+0.5+1.0+1.0+1.0+1.0+1.0+1.0+1.0)/10=0.95. mean(phi_fb): map {stop_condition, verification, recovery} to {1/0} and average per step. Step scores: S1=(1+1+0)/3=0.6667, S2=(1+1+0)/3=0.6667, S3=0, S4=(1+1+0)/3=0.6667, S5=0, S6=(1+0+0)/3=0.3333, S7=0, S8=0, S9=0, S10=0 → mean=0.2333. mean(phi_act)=(0.5+1.0+0.5+1.0+1.0+1.0+1.0+1.0+0.5+0.5)/10=0.8. mean(phi_select_spans)=(1.0+1.0+0.0+1.0+1.0+1.0+1.0+1.0+1.0+1.0)/10=0.9.\n\nD) Weighted sum: S_step = 0.4551*0.95 + 0.2760*0.2333 + 0.1674*0.8 + 0.1015*0.9 = 0.8750."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) is counted as the number of cross-step references, such as 'the keyboard', 'the device', and 'the Hable One'. U(I) is 0 because there is no ambiguous or unresolved reference. D_cons(I) = 1 - 0/R(I) = 1.0, so reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.8113",
+          "cot": "Document-level aggregation pipeline.\n\nA) Normalize doc metrics to [0,1]: resumability (1–5) with value=3 → S_resume=(3-1)/(5-1)=0.5. reference_consistency Pass/Fail with Pass→S_ref=1.0.\n\nB) Importance ranking (most→least): reference_consistency=r1, resumability=r2.\n\nC) Weight decay with λ=0.5: unnormalized [1.0, 0.6065]. Normalize (sum=1.6065) → [0.6225, 0.3775].\n\nD) Weighted sum: S_doc = 0.6225*1.0 + 0.3775*0.5 = 0.8113."
+        },
+        "final_overall_score": {
+          "value": "0.8500",
+          "cot": "Final score mixing step-level and document-level aggregates.\n\nLet S_step=0.8750 and S_doc=0.8113. Use α=0.8 so step-level dominates (execution-critical). Overall = α*S_step + (1-α)*S_doc = 0.8*0.8750 + 0.2*0.8113 = 0.8500."
+        }
+      }
+    }
+  ]
+}

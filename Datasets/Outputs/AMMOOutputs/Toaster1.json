@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Identify the toaster parts: 1 Crumb tray (Integrated); 2 Toasting lever; 3 STOP button; 4 Reheat function; 5 Browning control; 6 Defrost function.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Purpose stated: \"Identify the toaster parts\"."
+            },
+            "action_count": {
+              "value": 6,
+              "cot": "Six independently executable identifications: (1) crumb tray, (2) toasting lever, (3) STOP button, (4) reheat function control, (5) browning control, (6) defrost function control."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 6,
+              "cot": "Required artifacts to identify: crumb tray (VIS), toasting lever (VIS), STOP button (VIS), reheat function control (VIS), browning control (VIS), defrost function control (VIS). No nonvisual locations, tactile features, or alternative cues provided."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No instructions on how to locate these parts nonvisually (no locations, tactile features, or operation context)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No method to verify correct identification of each part and no recovery guidance if a part cannot be found."
+            }
+          },
+          "2": {
+            "step_text": "Before first use: Put the toaster in a properly ventilated room and select the highest browning setting. Let the toaster complete a few toasting cycles without bread in it. This burns off any dust and prevents unpleasant smells.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Purpose stated: \"This burns off any dust and prevents unpleasant smells.\""
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Place toaster in a properly ventilated room; (2) select the highest browning setting; (3) run a few toasting cycles without bread."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Artifacts to identify: browning control at the highest setting (VIS, relies on reading/max position; no tactile or audible cue described)."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Gives environment, setting, and to run cycles without bread, but lacks how to start a cycle nonvisually, what constitutes \"a few\" cycles, and how to set the dial tactually."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual check that dust/smell are gone or that cycles are complete, and no recovery if odor persists."
+            }
+          },
+          "3": {
+            "step_text": "Toast, reheat, or defrost bread (fig. 3): Follow the steps ①, ②, ③. At step ②, select reheat, defrost (❄), or the desired browning setting. Select a low setting (1-2) for lightly toasted bread. Select a high setting (5-7) for darkly toasted bread. Note: You can stop the toasting process and pop up the bread at any time by pressing the stop button on the toaster.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Purpose stated: \"Toast, reheat, or defrost bread\"."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Follow step ①; (2) follow step ② (which includes selecting reheat/defrost/browning); (3) follow step ③; (4) optionally press STOP to halt toasting."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 6,
+              "cot": "VIS: fig. 3 (diagram), steps ①–③ (visual numbering), reheat function control, defrost function symbol (snowflake), browning control with numeric settings (1–7), STOP button. No nonvisual identifiers are provided."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Core procedure is missing (relies on fig. 3 and unspecified steps ①–③). Control selection depends on visual symbols/numbers; no nonvisual methods given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual method to judge doneness or correct setting; the stop button is a control, not an outcome check, and no recovery steps are provided."
+            }
+          },
+          "4": {
+            "step_text": "Cleaning: Unplug the toaster, wipe the appliance, open or slide out and empty the integrated crumb tray, and never use scouring pads, abrasive cleaning agents or aggressive liquids to clean the appliance.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Purpose stated: \"Cleaning:\""
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Unplug the toaster; (2) wipe the appliance; (3) open or slide out the integrated crumb tray; (4) empty the crumb tray."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 2,
+              "cot": "VIS: appliance body to wipe; integrated crumb tray. No nonvisual identifiers are provided for their location or mechanism. The instruction does not name the power plug/socket."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Includes electrical safety and cautions against abrasives, but lacks how to locate/open the crumb tray nonvisually and what tool/cloth to use for wiping."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No check for cleanliness or that the crumb tray is fully emptied/reseated, and no recovery if residue remains."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Broad structure exists (identify parts; before first use; operate; clean). However, missing/implicit sub-steps (e.g., \"fig. 3\" steps ①–③, unspecified cycle count) make it hard to determine exact state after interruption."
+          },
+          "reference_consistency": {
+            "value": 2,
+            "cot": "Part/control names are mostly consistent across steps (STOP button, browning control/setting, crumb tray). But references to \"fig. 3\" and steps ①–③ are unresolved, introducing ambiguity."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.25,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.0,
+            "step_purpose": 1.0,
+            "step_atomicity": 0.25
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 0.5
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.1667,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.2173",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.5000",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.2981",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

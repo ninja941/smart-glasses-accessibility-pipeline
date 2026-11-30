@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Melt butter with the salt on medium heat.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (melt butter; salt; medium heat) and never states a high-level purpose such as 'melt butter with salt for sauce'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One independent unit: (1) melt butter with salt on medium heat."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described; only ingredients and method are listed."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details are specified (action and target), but missing quantities and timing; The required end state: butter melted; The method: 'on medium heat'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Sauté garlic and red chilli until the garlic is very light golden.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; only action and endpoint."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) sauté garlic and red chilli until golden."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "No explicit nonvisual cues described; visual endpoint 'very light golden' is provided."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details missing (oil/pan/heat level not specified); endpoint is given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit nonvisual outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Remove from heat. Let it cool for at least 5 minutes. Stir in the parsley, oregano and vinegar just before serving.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose; sequence described."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) remove from heat; (2) let it cool for at least 5 minutes; (3) stir in parsley, oregano, vinegar just before serving."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details present (order and timing) but lacks specifics like how to stir or what to do if not cooled."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "Outcome check is cooling; but no explicit recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Spoon over steak, roast beef slices, vegetables (cooked), other cooked proteins (fish, chicken, prawns/shrimp, pork).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose; the action is to spoon over the listed foods."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) spoon over the listed foods."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Very little detail; amount, method, distribution specifics missing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Let the garlic butter sit for a while (even overnight). Melt to liquify before stirring in the parsley and oregano.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) let garlic butter sit for a while (even overnight); (2) melt to liquify before stirring in parsley and oregano."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues described; timer for overnight isn't a physical cue."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details (sit time, liquify) but lacks precise times and temperatures."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "Outcome check is liquify; no explicit recovery steps."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered with a linear progression, but there are no explicit checkpoints or state summaries between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Names stay stable across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.4,
+            "feedback_recovery": 0.1,
+            "nonvisual_cues": 0.8,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.7667
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.5
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3681",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4597",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Grease a 20cm/8\" square pan with butter. Line the pan with baking paper (parchment paper) with overhang to make it easier to lift out later.",
+      "final_instruction": "Purpose: Prepare the pan for the rocky road by greasing and lining so the finished slab can be removed easily.\n\nActions:\n1) Grease the 20 cm (8 inch) square pan with butter.\n2) Line the pan with baking paper (parchment paper), leaving an overhang to lift out later.\n\nConfirmation and recovery:\n- Check that the parchment lies flat and provides an overhang for lifting.\n- If the parchment lifts, tears or wrinkles, reline the pan with fresh parchment.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states the purpose of this step (pan preparation for removal)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves two atomic actions (grease; line) in clear, ordered steps."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction identifies the labeled items with features: a 20 cm square pan and parchment paper, aiding nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides concrete, ordered actions with specific item identifiers and a simple check."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a basic recovery path and a confirmation check for proper lining."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Set aside 8 or so of the nicest glacé cherries. Finely chop about 1 tablespoon of the pistachios.",
+      "final_instruction": "Purpose: Reserve toppings for topping and prep add-ins.\n\nActions:\n1) Set aside about 8 glacé cherries.\n2) Finely chop about 1 tablespoon pistachios.\n\nConfirmation and recovery:\n- Ensure cherries are set aside and pistachios are finely chopped.\n- If pistachios are not finely chopped, continue chopping.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit purpose for the step (reserve toppings and prep add-ins)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves two atomic actions as in the source (set aside cherries; chop pistachios)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references identifiable ingredients by name (glacé cherries and pistachios) to aid nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction uses precise, separable actions with quantities sourced from the original."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery guidance is provided if pistachios are not finely chopped and require further processing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Place chocolate and oil in a heatproof bowl. Microwave in 30 second increments, stirring in between, until melted and smooth.",
+      "final_instruction": "Purpose: Melt the chocolate with oil until smooth.\n\nActions:\n1) Place chocolate and 2 tablespoons grapeseed oil in a heatproof bowl.\n2) Microwave in 30-second increments, stirring between intervals, until melted and smooth.\n\nConfirmation and recovery:\n- Confirm the mixture is melted and smooth before proceeding.\n- If not melted after the increments, continue microwaving in 30-second bursts, stirring between each, until smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction states an explicit purpose for this action (melting with oil to smooth texture)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves the two atomic actions (combine ingredients; microwave with stirring) in sequence."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction identifies the items clearly (chocolate, grapeseed oil, heatproof bowl) to aid nonvisual recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the method (30-second increments with stirring) and the exact items used."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction adds a completion check and a defined recovery path when melting is incomplete."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Stir the Add-ins into the melted chocolate. Pour the chocolate mixture into the pan and spread it evenly.",
+      "final_instruction": "Purpose: Combine add-ins with melted chocolate and spread into pan.\n\nActions:\n1) Stir the glacé cherries and pistachios into the melted chocolate until evenly distributed.\n2) Pour the chocolate mixture into the prepared pan and spread it evenly across the base.\n\nConfirmation and recovery:\n- Ensure the top surface is even.\n- If uneven, use a spatula to level the surface.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the purpose as combining add-ins and forming an even layer in the pan."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction maintains two atomic actions with clear sequencing."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references identifiable items (add-ins, melted chocolate, pan) to aid nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides explicit actions and an explicit surface-evening expectation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery guidance addresses uneven surface by prompting leveling with a spatula."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Top the surface with the reserved glacé cherries. Sprinkle chopped pistachios over the top.",
+      "final_instruction": "Purpose: Add decorative and flavor toppings to the surface.\n\nActions:\n1) Top the surface with the reserved glacé cherries.\n2) Sprinkle chopped pistachios over the top.\n\nConfirmation and recovery:\n- Confirm toppings are visible and evenly placed.\n- If distribution is uneven, adjust with clean fingers or a spatula.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction states the purpose as decorating and flavor enhancement."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves two explicit actions in order."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references toppings by name to aid nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides discrete, actionable topping steps with clear outcomes."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery guidance covers uneven topping distribution with a simple adjustment instruction."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Refrigerate the pan for 3 hours or until firm. Lift out of the pan using the paper overhang.",
+      "final_instruction": "Purpose: Chill until firm and enable removal from the pan.\n\nActions:\n1) Refrigerate the pan for 3 hours or until firm.\n2) Lift the slab out of the pan using the parchment overhang.\n\nConfirmation and recovery:\n- The slab should be firm and release cleanly when lifted by the overhang.\n- If not firm after 3 hours, continue chilling until firm and then attempt removal again.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states the purpose of chilling and removal."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction retains the two atomic actions: refrigerate and lift out using the overhang."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references nonvisual cues: parchment overhang and a firm state to guide nonvisual users."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves the exact time and removal method from the source and makes them actionable."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery guidance is included for a scenario where the slab is not firm after the stated time."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "The final_instruction states the purpose of pan preparation (to enable easy removal of the finished slab)."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two atomic actions preserved and ordered: grease pan; line with parchment."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identifiable items are named (20 cm square pan; parchment paper) to aid nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides concrete steps with specific item identifiers and a simple check."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a recovery path and confirmation for proper lining."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction adds explicit purpose for the step (reserve toppings and prep add-ins)."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two atomic actions preserved (set aside cherries; chop pistachios)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Ingredients named (glacé cherries; pistachios) for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Actions are precise and quantities match original (8 cherries; ~1 tablespoon pistachios)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance provided if pistachios are not finely chopped."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit melting purpose (melt chocolate with oil to a smooth texture)."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two atomic actions: place ingredients; microwave with stirring."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Items named (chocolate, grapeseed oil, heatproof bowl) for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Method specified: 30-second increments, stirring, until smooth, with oil included."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion check and recovery path when not melted."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarifies combining add-ins with melted chocolate and spreading in pan."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two atomic actions in order: stir add-ins; pour and spread."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Items named (add-ins, melted chocolate, pan) for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit actions with surface-evening expectation."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance: leveling surface if uneven."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: decorative/top flavor toppings."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions in order: top cherries; sprinkle pistachios."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Toppings named (glacé cherries; chopped pistachios) for nonvisual ID."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Discrete topping steps with clear outcome (even distribution)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance: adjust uneven topping with fingers or spatula."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: chill until firm and enable removal."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two atomic actions: refrigerate; lift out using parchment overhang."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: parchment overhang and firm state."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Times and removal method from source preserved; actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance: continue chilling if not firm."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: all six steps preserved meaning and were made accessible for blind users. No critical issues; all AMMO deficits addressed."
+}

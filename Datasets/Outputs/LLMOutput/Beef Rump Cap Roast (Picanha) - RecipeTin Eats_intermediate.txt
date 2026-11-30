@@ -1,0 +1,696 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Score fat (cut right in), rub meat with 2 tsp salt, and 3 tsp on fat cap. Roast on rack at 140°C/285°F (120°C fan) until the internal temperature is 48°C / 118°F (~70 minutes - 1 1/2 hrs). Rest 30 minutes, brown fat cap quickly under very hot oven grill/broiler (3 min max). Serve immediately!",
+      "final_instruction": "Purpose: roast the rump cap with salt to a 48°C/118°F internal temperature, rest, brown the fat cap, and serve immediately. Identify the beef rump cap on a rack set over a tray (the beef cut with a thick fat cap). Use a sharp knife to score the fat cap as described and prepare the rack and tray before roasting.\n\nActions:\n1) Score the fat cap with shallow cuts in a diamond pattern, about 2.5 cm apart, ensuring you cut into fat but not into the meat.\n2) Rub the meat surface with 2 tsp salt.\n3) Rub the fat cap with 3 tsp salt.\n4) Place the beef on a rack set on a tray.\n5) If using, insert an oven-safe meat thermometer into the thickest part of the beef.\n6) Roast in the oven at 140°C/285°F until the internal temperature reaches 48°C/118°F (approximately 70 minutes to 1 1/2 hours).\n7) Remove from the oven and rest for 30 minutes.\n8) During the last minutes of resting (or immediately after), preheat the oven grill/broiler to very high and brown the fat cap quickly for up to 3 minutes.\n9) Serve immediately.\n\nConfirmation and recovery:\n- Verify the internal temperature reached 48°C/118°F before resting. If using a thermometer and the target is not reached within the expected time, continue roasting until the target temperature is achieved before resting and browning.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction begins with a concise purpose statement describing the intended outcome of Step 1 (roast to 48°C/118°F, rest, brown fat cap, and serve)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "The procedure is broken into clearly numbered actions (1–9), each representing a single executable step."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues are introduced via identification cues (rump cap on a rack over a tray) and explicit references to the fat cap and meat to help nonvisual users identify components and targets."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Temperatures, timings and completion criteria from the source are preserved verbatim where provided (140°C, 48°C/118°F, 30 min rest, 3 min browning)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a clear post-heat confirmation (internal temp 48°C/118°F) but explicitly notes the verification check; lacks explicit contingency recovery guidance if the target isn't reached."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Preheat the oven to 140°C/285°F (120°C fan-forced).",
+      "final_instruction": "Purpose: have the oven at the target roasting temperature before the beef begins cooking. Identify the oven and its temperature setting.\n\nActions:\n1) Set the oven to 140°C/285°F. If your oven has a fan-forced setting, select 120°C (fan-forced) as indicated.\n\nConfirmation and recovery:\n- Confirm the oven is at 140°C/285°F (or 120°C fan-forced) before proceeding to the roasting actions in Step 1 or Step 7. If the oven cannot reach the temperature, wait and recheck, then retry setting the temperature.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Adds a clear purpose for Step 2 (preheating to the target roasting temperature)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single, atomic action: preheat oven to the specified temperature."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: oven indicating it has reached the target temperature is acknowledged as the cue."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves explicit temperature values and the fan-forced nuance."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a completion check (oven reaches target temperature) but no recovery steps beyond retrying the setting."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Pat excess moisture off the surface of the rump cap with paper towels.",
+      "final_instruction": "Purpose: prepare the rump cap for even cooking by removing surface moisture.\n\nActions:\n1) Lay the rump cap on a clean surface or board.\n2) Pat the entire surface dry with paper towels until visibly dry and free of surface moisture.\n3) Move to the next step when dry.\n\nConfirmation and recovery:\n- Check that the surface feels dry to the touch and appears free of visible moisture before proceeding. If still damp in any area, pat again until dry.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Provides a clear purpose and a concrete drying action."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action sequence: pat dry; verify dryness; proceed."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: description of dryness helps nonvisual identification of finish."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the explicit action of patting moisture until dry."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery described as re-patting until completely dry."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Score the fat cap with 2.5cm / 1\\\\\" diamonds - cut well into the fat but don't cut into the meat. (But not a disaster if you do, unlike pork crackling!)",
+      "final_instruction": "Purpose: create scoring on the fat cap to aid rendering and flavor development. Identify the fat cap with its texture and the location to score.\n\nActions:\n1) Score the fat cap with diamonds about 2.5 cm (1 inch) apart, cutting well into fat but stopping before the meat.\n2) Avoid penetrating the meat; stop scoring once you reach the fat-meat boundary.\n\nConfirmation and recovery:\n- Verify scoring pattern is visible on the fat cap and there is no scoring into the meat. If you have inadvertently cut into the meat, continue with the next steps but note the deviation.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose and precise scoring pattern are stated."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Atomic action: single actionable step to score fat cap, not multiple divergent actions."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual description of fat cap and scoring pattern helps identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Exact metric (2.5 cm / 1 inch) and boundary condition (not cutting into meat) preserved."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Verification checks for correct scoring; no recovery beyond warning about potential overpenetration."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Rub salt - Rub the meat surface with 2 teaspoons of the salt and half the pepper (ie underside and sides). Then rub the remaining 3 teaspoons of salt and pepper into the fat cap.",
+      "final_instruction": "Purpose: distribute salt and pepper for seasoning across meat and fat cap.\n\nActions:\n1) Rub the meat surface with 2 tsp salt and half the pepper on the underside and sides.\n2) Rub the remaining 3 tsp salt and pepper into the fat cap.\n\nConfirmation and recovery:\n- Confirm even distribution of salt and pepper between the meat surface and the fat cap before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose of seasoning is described."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two distinct, atomic actions are presented."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues ailed by talking through surface areas (meat vs fat cap) for identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specific quantities and distribution across surfaces are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a confirmation that salt/pepper are evenly distributed; no recovery guidance beyond that."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Place the beef on a rack set on a tray. Insert an oven-safe meat thermometer into the middle of the thickest part of the beef, if using.",
+      "final_instruction": "Purpose: position the beef for roasting and enable internal temperature monitoring.\n\nActions:\n1) Place beef on a rack set on a tray.\n2) If using, insert an oven-safe meat thermometer into the thickest part of the beef.\n\nConfirmation and recovery:\n- Confirm the beef is resting securely on the rack and the thermometer (if used) is properly inserted below the surface of the thickest part.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clear purpose of roasting setup and temperature monitoring."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two discrete actions are defined."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: specifies rack, tray, and thermometer as identifiable features."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the conditional thermometer use and placement location."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery not specified beyond basic verification; aligns with source."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Roast until the internal temperature is 48°C / 118°F, between 70 to 90 minutes (it varies! Note 3)",
+      "final_instruction": "Purpose: achieve a target internal temperature for roast beef.\n\nActions:\n1) Roast until the internal temperature reaches 48°C/118°F.\n2) Expect a range of 70–90 minutes due to variation in thickness and fat cap.\n\nConfirmation and recovery:\n- Check the thermometer reading at the end of the stated window. If the target temperature is not yet reached, continue roasting until 48°C/118°F is achieved before resting.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit objective: reach 48°C/118°F."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Atomic action: single roasting action to reach target temperature."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: temperature reading provides the cue to proceed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains exact temperature and acknowledges time variability."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check ( thermometer at target ); notes variability but does not provide separate recovery steps beyond continuing roasting."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Remove from the oven and leave on the counter for 30 - 40 minutes to rest (do not cover). The internal temperature will climb to 56°C / 132.8°F which is perfect medium rare. (Note 4 for other doneness)",
+      "final_instruction": "Purpose: rest the roast so carryover heat elevates internal temperature to a desirable doneness and allows juices to redistribute.\n\nActions:\n1) Remove the beef from the oven.\n2) Rest on the counter for 30–40 minutes without covering.\n\nConfirmation and recovery:\n- After resting, the beef should reach about 56°C/133°F internal temperature for medium rare. If not, allow additional rest time in 5-minute increments and re-check temperature before proceeding to browning.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose: resting to reach target doneness via carryover heat."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Atomic action: two clear rest actions (remove, rest)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: reference to internal temperature target after resting."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the specified rest duration range and expected temperature rise."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery guidance provided via optional extended rest if temperature target is not yet reached."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Halfway through the resting time, preheat the oven grill / broiler as high as it will go. Arrange the shelf so the surface of the fat cap will be 12cm / 5\\\\\" from the heat element.",
+      "final_instruction": "Purpose: prepare the fat cap for finish browning during the latter part of resting.\n\nActions:\n1) About halfway through the 30–40 minute rest, preheat the grill/broiler to the highest setting.\n2) Place the rack so the fat-cap surface is 12 cm (5 inches) from the heat element.\n\nConfirmation and recovery:\n- Confirm the fat cap is positioned at the specified distance from heat and the grill/broiler is at maximum heat before proceeding to browning.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Purpose includes preparing browning step during rest."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two atomic actions are clearly separated."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues reference the fat cap and heat element distance for identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Distance to heat element is specified; heat level is described as high."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery: verifies distance and heat level; no additional recovery steps beyond setup."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "Grill rump cap for 2 - 3 minutes until the fat cap is golden and a bit crisp. Keep a close eye on it, it can burn quickly, and remove after 3 minutes even if not golden enough else you risk a band of overcooked beef.",
+      "final_instruction": "Purpose: finish the crust by direct-heat browning of the fat cap.\n\nActions:\n1) Grill the rump cap for 2–3 minutes.\n2) Watch closely and remove after 3 minutes, even if the fat cap is not fully golden, to avoid overcooking the beef.\n\nConfirmation and recovery:\n- Confirm fat cap has a golden, crisp edge. If undercooked after 3 minutes, you may choose to extend very briefly only if you are comfortable with the risk, otherwise stop at 3 minutes as directed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Purpose framed as finishing the browning step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Atomic action: two-step browning action (grill and removal)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue references to appearance (golden/crisp) to guide user."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit timing (2–3 minutes) and end condition (golden and crisp) preserved."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery: notes potential extension, but cautions about risk; no deep remediation beyond timing guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "11",
+      "original_instruction": "The beef is ready to serve - there is no need to rest again.",
+      "final_instruction": "Purpose: serve the beef after browning without further resting.\n\nActions:\n1) Cut or slice the beef as desired and serve immediately.\n\nConfirmation and recovery:\n- Confirm the beef is ready to serve and that no additional rest is required before plating.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose: serving readiness after browning."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Atomic action: single serving action."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: serving readiness statement supports nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the instruction that no further rest is needed."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery: straightforward completion with confirmation that no rest is required."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "The final instruction includes a purpose that states the intended outcome of roasting to 48C/118F and subsequent steps such as resting, browning, and serving."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The step is broken into an ordered sequence of executable actions (1 through 9)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues are provided by identifying the rump cap on a rack over a tray and calling out fat cap and meat as distinct targets."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Key temperatures and times are preserved and clearly specified (140C, 48C, 30 min rest, 3 min browning)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a concrete temperature verification and a recovery path if the target is not reached before resting and browning."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Provides a clear purpose for preheating to the roasting temperature."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single atomic action to set the oven temperature is described."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Mentions a nonvisual cue: the oven reaching the target temperature is the cue."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Exact temperatures and fan-forced nuance from the original are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion check is provided with a retry/recovery note if the temperature cannot be reached."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clear purpose and concrete drying action are stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "A straightforward sequence of actions patting dry and ensuring dryness is presented."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues describe dryness as the finish to look for."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specific action of patting until dry is preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance to re-pat if still damp is included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose and pattern for scoring fat cap are stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Atomic action to score fat cap with diamonds is provided."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues identify the fat cap and the scoring pattern."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Exact scoring distance and boundary (do not cut into meat) are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Verification that scoring is on fat cap and not in meat, with note about deviation if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose of even distribution of salt and pepper is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two atomic actions clearly separated for meat and fat cap surfaces."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues reference meat surface and fat cap for identification."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specific quantities and distribution across surfaces are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation that salt and pepper are evenly distributed is included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clear purpose of roasting setup and temperature monitoring is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions placed: place on rack and insert thermometer if using."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues identify rack, tray, and thermometer as identifiable items."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Conditional thermometer use and placement location are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Basic confirmation that the beef is on the rack and thermometer is inserted if used."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit objective to reach 48C/118F is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Atomic action: roast until target temperature is reached."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue via thermometer reading guides progression."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Time window 70–90 minutes is retained to acknowledge variability."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion check is provided by reaching the target temperature; variation noted."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose of resting to allow carryover temp rise is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: remove from oven and rest without covering."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue refers to the internal temperature target after resting."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Rest duration 30–40 minutes and resulting temperature rise are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Optional extended rest guidance is provided if the target is not reached."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to prepare for browning during rest is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: preheat grill and position rack at distance from heat."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues specify fat cap and heat element distance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Distance from heat and high heat level are preserved."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Verification of distance and heat level is provided; setup recovery is limited but present."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-10",
+      "source_step_id": "10",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to finish the crust via direct-heat browning is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Atomic action: grill for 2–3 minutes and remove after 3 minutes."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues describe golden and crisp appearance as a finish cue."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Exact timing and end condition are preserved with cautions."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery notes the option to extend briefly with risk, otherwise stop at 3 minutes."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-11",
+      "source_step_id": "11",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to serve and immediate plating is stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Atomic action: cut or slice and serve."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue confirms serving readiness after browning."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "States that no further rest is needed before plating."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Clear completion that serving is ready without additional rest."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted. All 11 original steps were preserved in order with atomic, clearly actionable items and accessible nonvisual guidance. Temperatures and timings are retained, confirmation and basic recovery guidance are provided, and no source steps were merged or removed."
+}

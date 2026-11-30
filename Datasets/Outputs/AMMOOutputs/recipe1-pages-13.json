@@ -1,0 +1,169 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Cut the turkey into 1/2-inch pieces. Chop enough of the onion to measure 1/4 cup. Wrap any remaining onion with plastic wrap and refrigerate. Cut the tomatoes into slices.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (cut, chop, wrap/refrigerate, cut) and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) cut turkey into 1/2-inch pieces; (2) chop onion to 1/4 cup; (3) wrap remaining onion and refrigerate; (4) cut tomatoes into slices."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts are named but no explicit nonvisual cues are provided in the step text."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Specific sizes and actions are given, with no missing procedural details for this step."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance is provided."
+            }
+          },
+          "2": {
+            "step_text": "Make the salad kit as directed on the bag, adding the turkey and onion.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose such as 'prepare salad filling' is stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) prepare salad kit as directed on the bag; (2) add turkey and onion."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues are provided in the bag directions for identifying kit components."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Directions refer to the bag, presence of turkey and onion; lacks details on quantities and final texture."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of outcome or recovery guidance is provided."
+            }
+          },
+          "3": {
+            "step_text": "Spoon salad mixture evenly down center of each tortilla to within 2 inches of bottom. Top with tomatoes. Fold up the bottom of the tortilla, then fold over the sides. Secure each with a toothpick if necessary.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose such as 'assemble wraps' is stated."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) spoon salad mixture down center of each tortilla to within 2 inches of bottom; (2) top with tomatoes; (3) fold up bottom; (4) fold over sides; (5) secure with toothpick if necessary."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues described for identifying the listed artifacts in this step."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear steps, order, and completion signals (folded shape; optional toothpick) are provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery guidance is provided."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential but there are no explicit checkpoints indicating current batter/pan states or next actions after interruption."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to turkey, onion, tomatoes, tortillas, and salad kit remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.8333,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.3167
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5333",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5777",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

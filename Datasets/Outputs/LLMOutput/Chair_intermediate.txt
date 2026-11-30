@@ -1,0 +1,1212 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Insert and push each wheel into the base.",
+      "final_instruction": "Purpose: Create a stable rolling base.\n\n1) Identify the large five‑spoke, star‑shaped base with a raised center hub (Wheel Base, 5). Lay it flat on a stable surface with the raised center hub facing up.\n2) Identify one of the five small double‑wheel casters with a short straight stem on top (Wheels, 6). There are five wheels total.\n3) Trace each spoke of the star base to its rounded outer tip. At or near each tip, confirm there is a round receiving opening or socket by touch before inserting anything. Do not proceed at a tip where you cannot confirm an opening.\n4) For each of the five wheels: hold the rounded wheel body (not the short stem), align the stem straight into a confirmed socket, and press straight down until the stem bottoms out or cannot go farther under firm hand pressure.\n5) Confirmation: Tug each wheel gently outward; it should feel retained. Set the base on its wheels and press lightly around the rim; it should sit level with no wheel loose.\n6) Recovery: If a wheel will not start, re‑confirm you are at a socket on a spoke tip, square the stem so it is perpendicular to the base, and press again. If it still will not seat or a socket cannot be located, stop and obtain visual confirmation of the socket locations to avoid damage. Do not hammer or force the stem.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the step purpose: “Create a stable rolling base.”"
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for both items: a five‑spoke base with a raised hub (Wheel Base, 5) and small casters with short stems (Wheels, 6), plus where to feel for sockets at spoke tips."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified orientation (hub up), quantity (five wheels), where to insert (confirmed sockets at spoke tips), and the motion (press straight until the stem bottoms out)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added checks (gentle tug on each wheel and level sit of the base) and safe recovery (re‑confirm socket, square the stem, avoid forcing)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Remove the red protective cap on the top of the base if present. Insert the hydraulic lift cylinder into the center of the base.",
+      "final_instruction": "Purpose: Prepare the base to accept the lift post and seat assembly.\n\n1) With the star‑shaped base set flat and the raised center hub facing up (Wheel Base, 5), feel at the center for any loose protective cap or plug covering the opening. If present, lift it straight off and set it aside.\n2) Identify the long smooth round post with stepped diameters (Hydraulic Lift Cylinder, 10). Hold it near the middle for control.\n3) Lower one end of the cylinder straight into the center opening of the hub on the base until it seats and stands upright. Keep fingers clear of the gap between the cylinder and hub while lowering.\n4) Confirmation: When lightly wiggled side‑to‑side, the cylinder should feel centered in the hub and should not lift out easily under its own weight.\n5) Recovery: If the cylinder will not enter, re‑check that the central opening is clear of any cap or debris and that you are lowering straight down. If it still resists or rocks excessively after insertion, stop and seek visual confirmation to avoid damaging the hub or cylinder.\nNote: The instructions later refer to inserting the “top” of the cylinder into the control unit. This step does not specify which end is the “top” by touch; if you need to verify that orientation now, obtain confirmation before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: preparing the base to accept the lift and seat assembly."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Gave tactile identifiers for the base’s central hub/cap and the long stepped cylinder (Hydraulic Lift Cylinder, 10)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified base orientation (hub up), cap removal by touch if present, straight‑down insertion into the center opening, and finger‑safety during lowering. Also noted the unresolved top‑end orientation explicitly."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided nonvisual checks (centered feel, not lifting out easily) and recovery actions (clear cap/debris, straighten insertion, seek confirmation if resistance persists)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Place the telescoping cover over the hydraulic lift cylinder.",
+      "final_instruction": "Purpose: Shroud the lift cylinder.\n\n1) Identify the short hollow cylindrical sleeve with a wide open rim (Telescoping Cover, 11).\n2) Locate the upright cylinder already seated in the base (Hydraulic Lift Cylinder, 10).\n3) Hold the cover by its side wall, center its hollow opening over the cylinder, and lower it straight down so the cover surrounds the cylinder. Do not force it; it should slide freely.\n4) Confirmation: The cover should rest around the cylinder and move freely up and down a small amount without binding.\n5) Recovery: If the cover snags, lift it back off, check that nothing is caught between the cover and the cylinder, and try again with the cover kept vertical.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: shrouding the lift cylinder."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for the telescoping cover as a hollow sleeve (Telescoping Cover, 11) and referenced the already‑installed cylinder by touch."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the alignment (center hollow over cylinder) and motion (lower straight down, do not force)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a nonvisual confirmation (free sliding without binding) and recovery guidance if it snags."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Remove the pre-assembled bolts and washer from the seat back with the hex wrench.",
+      "final_instruction": "Purpose: Free the backrest’s mounting points and collect the hardware for re‑use.\n\n1) Identify the tall back panel with a rounded top and long side wings (Backrest, 1). Place it face down on a clean, padded surface to protect upholstery and expose the side attachment areas.\n2) Identify the small L‑shaped driver (Hex Wrench, 12). Seat its working end fully into each bolt’s hex socket before turning.\n3) Along the left and right side attachment areas of the backrest, remove the pre‑assembled bolts and their washers with the hex wrench. Keep all removed bolts and washers together in a small container for the next step.\n4) Confirmation: By touch, each side attachment area should present open threaded holes with no bolts remaining.\n5) Recovery: If a bolt is hard to turn, re‑seat the hex wrench fully, use the longer arm for more leverage, and apply steady pressure. If it still will not move, stop to avoid stripping the socket and obtain assistance.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: freeing mounting points and saving hardware for re‑use."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification of the backrest (Backrest, 1) and the hex wrench (Hex Wrench, 12), and where to feel for the side attachment areas."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified protecting the surface, fully seating the wrench in the socket, removing bolts from both sides, and storing hardware for re‑use."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a tactile check (open threaded holes) and recovery guidance for stuck bolts without inventing tools or torque."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Remove the protective foam covers from the brackets of the seat base. Position the backrest carefully between the brackets. Insert all 4 bolts (2 on each side) and bring to a loose fit with the hex wrench. Tighten each bolt simultaneously until all are snug.",
+      "final_instruction": "Purpose: Attach the backrest to the seat base securely and evenly.\n\n1) Identify the wide padded seat with two upright rear brackets (Seat Base, 2). At the rear brackets, remove and discard any foam covers by pulling them straight off.\n2) Identify the tall back panel with the long side wings (Backrest, 1). Lift and position the backrest between the two rear brackets on the seat base, aligning the side mounting holes in the backrest with the bracket holes. Support the backrest so it stays centered while you start hardware.\n3) Retrieve the four bolts and washers removed in earlier steps. Start all four bolts—two on each side—by hand through the brackets into the backrest to avoid cross‑threading. Then use the hex wrench (Hex Wrench, 12) to bring each bolt to a loose fit; do not tighten fully yet.\n4) Tighten the four bolts in an alternating pattern (a few turns per bolt, switching sides) until all are snug and the backrest remains centered.\n5) Confirmation: The backrest should not shift when pushed from side to side, and both bracket interfaces should feel flush without gaps.\n6) Recovery: If a bolt will not start by hand, back it out, realign the backrest so the holes are matched, and try again. If the backrest will not stay centered while tightening, loosen slightly, re‑center by touch at both brackets, and re‑tighten evenly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: attaching the backrest securely and evenly."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated the compound instruction into ordered actions: uncover brackets, position backrest, start all 4 bolts loosely, then tighten in an alternating pattern."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the seat base by its upright rear brackets (Seat Base, 2) and the backrest by its tall panel with side wings (Backrest, 1), plus where the mounting holes are felt."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified quantity (four bolts, two per side), start‑by‑hand to avoid cross‑threading, and alternating tightening to keep the backrest centered."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided tactile confirmation (no side play, flush bracket interfaces) and recovery steps for misalignment or bolts that won’t start."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Install the side covers and tighten the bolts to secure them in place. (Place the cover designated \u001cR\u001d on the side of the chair with the lever.)",
+      "final_instruction": "Purpose: Cover the exposed side mechanism and secure the trim pieces.\n\nPrecondition to resolve: The instruction relies on an “R” designation to identify the right‑side cover. If this marking is not tactilely identifiable, obtain visual confirmation or accessible labeling before proceeding so the covers are not swapped.\n\n1) Identify the pair of long, thin mirrored trim pieces, each with one mounting hole near one end, plus two short bolts (Side Covers & Bolts, 7).\n2) Identify the chair side with the tactile lever on the mechanism; this is the lever side to receive the “R” cover.\n3) Place the confirmed right‑side cover on the lever side, aligning its single mounting hole with the threaded hole on the mechanism. Start its bolt by hand through the cover into the thread.\n4) Place the remaining cover on the opposite side in the same way and start its bolt by hand.\n5) Tighten both cover bolts until seated and secure. The bolt‑head drive type is not specified; confirm the correct driver by feel before tightening to avoid damage. Keep fingers clear of lever travel while tightening.\n6) Confirmation: Each cover should sit flush against the side mechanism and should not rock or shift when pressed.\n7) Recovery: If a bolt will not start by hand, re‑align the cover so the hole is centered over the thread, then try again. If you cannot confirm which cover is “R,” pause installation until identification is verified.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the side covers by their mirrored shapes and single mounting holes (Side Covers & Bolts, 7) and used the tactile lever as a landmark for the lever side. Noted that the “R” marking may not be tactile and must be confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified starting bolts by hand through the cover hole into the threaded hole, then tightening to seated; also warned to verify the correct driver type by touch since it’s unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a flush/doesn’t‑rock confirmation and recovery for misalignment or inability to identify the ‘R’ cover."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: to cover the side mechanism and secure the trim."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Rest the chair on the seat back. Remove the 4 pre-mounted bolts and washers from the underside.",
+      "final_instruction": "Purpose: Expose and free the underside mounting points for the control unit.\n\n1) Identify the chair assembly by its tall back panel (Backrest, 1) and the wide padded seat with armrests (Seat Base, 2). Place a protective blanket on the floor.\n2) With control of the weight, carefully tip the chair so it rests on the backrest on the protected surface. Keep fingers away from gaps under the seat.\n3) On the underside of the seat, locate the four pre‑mounted bolts with their washers. Remove all four and keep the bolts and washers together for re‑use.\n4) Confirmation: Feel for four open mounting holes on the underside where the bolts were removed; nothing should remain threaded in those locations.\n5) Recovery: The tool type for these bolts is not specified. Before turning, confirm the head style by touch and seat the appropriate driver fully. If a bolt will not turn, stop to avoid stripping and obtain assistance.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explained the purpose: to free the underside mounting points."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Described tactile identification of the chair orientation using the backrest and seat base, and where to find the four pre‑mounted bolts underneath."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added protective setup, safe tipping, collecting hardware for re‑use, and an explicit note to confirm the correct driver since the head type is unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a tactile confirmation (four open holes) and a recovery note for stuck bolts without inventing tools."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Align the multi-tilt control unit with the holes on the underside of the chair, making sure the \u001cfront\u001d arrow is pointing towards the front of the chair. Insert the bolts and washers and tighten all bolts simultaneously.",
+      "final_instruction": "Purpose: Attach the control unit to the underside of the seat in the correct orientation.\n\nPrecondition to resolve: The orientation cue is a printed “front” arrow that may not be tactile. If you cannot verify this arrow by touch, obtain visual confirmation of the front direction before tightening to avoid installing the unit backward. The seat’s front is the side opposite the rear backrest brackets.\n\n1) Identify the under‑seat mechanism with a flat mounting plate, four corner tabs/holes, and a raised central round socket for the lift post (Multi‑Tilt Control Unit, 8).\n2) With the chair still resting on the backrest (from Step 7) and the seat underside exposed (Seat Base, 2), align the four mounting holes in the control unit’s tabs with the four holes in the seat underside.\n3) While maintaining the confirmed front orientation, insert the four bolts with their washers through the control unit tabs into the seat underside. Start all four bolts by hand to avoid cross‑threading.\n4) Tighten the four bolts evenly in an alternating pattern (a few turns per bolt, switching corners) until the plate sits flat and all bolts are snug.\n5) Confirmation: Run your fingers around the plate edge; it should feel flush against the seat underside, and the side levers should move freely without rubbing the seat.\n6) Recovery: If a bolt will not start, back it out, re‑align the holes, and try again. If front orientation cannot be confirmed nonvisually, pause and obtain confirmation before tightening.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Tactilely identified the control unit by its mounting plate, corner tabs, and central round socket (Multi‑Tilt Control Unit, 8) and clarified the seat’s front relative to the rear brackets; acknowledged the printed arrow may not be tactile and must be confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified hole‑to‑hole alignment, starting all four bolts by hand, and tightening in an alternating pattern until the plate sits flat."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added tactile confirmation (plate flush, levers move freely) and recovery for misalignment or unresolved front orientation."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: correct‑orientation attachment of the control unit to the seat underside."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Insert top of the hydraulic lift cylinder into the mounting hole on the control unit, then place the chair upright.",
+      "final_instruction": "Purpose: Join the seat assembly to the lift and set the chair upright.\n\n1) Identify the upright round socket at the center of the mounted control unit (Multi‑Tilt Control Unit, 8). Keep fingers clear of the socket rim.\n2) Identify the lift post already installed in the base (Hydraulic Lift Cylinder, 10). Guide the top end straight into the control unit’s central socket and press down until it stops. Do not place fingers between the socket and the post while seating.\n3) Confirmation: The post should feel captured in the socket; if you tip the seat slightly, the post should not slip out easily.\n4) Carefully rotate and lift the chair to an upright position, controlling the weight by holding the seat at both sides.\n5) Recovery: If the post does not stay engaged, lift the seat back down, re‑seat the post straight into the socket, and try again. If it still will not hold, obtain assistance to inspect the fit before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: to join the seat to the lift and set the chair upright."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the tactile features to use: the control unit’s central socket (Multi‑Tilt Control Unit, 8) and the top of the lift post (Hydraulic Lift Cylinder, 10)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified keeping fingers clear, inserting the post straight into the central socket, and then setting the chair upright with controlled handling."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a nonvisual engagement check (post feels captured and does not slip out easily) and recovery steps if it does not stay engaged."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose was added and matches the source intent of installing all wheels into the base."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "The source contains a single action; no decomposition was required."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Clear tactile identifiers for the wheel base and wheels, plus where to feel for sockets at spoke tips."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Orientation (hub up), quantity (five), where to insert, and how to press were specified."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Nonvisual confirmation via tug test and level sit; recovery guidance provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose of preparing the base to accept the lift and seat was added."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Two ordered actions were already clear; no decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual identification of the center hub/cap and the hydraulic lift cylinder with tactile cues."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clarified base orientation, cap removal by touch, straight-down insertion, and finger safety."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provided tactile checks (centered feel, not lifting under its own weight) and recovery if insertion resists."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added the step purpose to shroud the cylinder."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action in the source did not require decomposition."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile identification of the cover and reference to the already-installed cylinder."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified holding, centering, and lowering the cover straight down without force."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Nonvisual confirmation that the cover moves freely and recovery if it snags."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose of freeing mounting points and saving hardware was added."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "The source action is straightforward; decomposition not needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Provided tactile IDs for the backrest and hex wrench and where to feel for attachment areas."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Detailed tool seating, removal from both sides, and safe handling/storage of hardware."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Added tactile confirmation via open threaded holes and recovery for stuck bolts."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to attach the backrest securely and evenly was added."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Compound actions were ordered into uncover, position, start all bolts loosely, then tighten evenly."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile identification of the seat base brackets and backrest with locations of mounting holes."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified quantity (4 bolts), start-by-hand to avoid cross-threading, and alternating tightening."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provided tactile checks for flush interfaces and no side play, plus recovery for misalignment."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "unsupported_information",
+          "severity": "minor",
+          "issue": "The instruction tells the user to discard the foam covers, which is not stated in the source.",
+          "evidence": [
+            "Original: \"Remove the protective foam covers from the brackets of the seat base.\"",
+            "Final: \"remove and discard any foam covers by pulling them straight off.\""
+          ],
+          "recommended_revision": "Change to: \"At the rear brackets, remove any foam covers by pulling them straight off and set them aside.\""
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to cover and secure the side mechanism was added."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Actions are straightforward; decomposition not required."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "Orientation still depends on reading the \"R\" designation. The final text instructs to obtain visual confirmation rather than providing a nonvisual method to distinguish covers."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Hand-starting bolts, aligning single mounting holes, and tightening to seated were specified."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Flush/doesn't-rock tactile check provided and recovery for misalignment."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "Essential identification of the right-side cover relies on a visual 'R' mark. The transformation advises obtaining visual confirmation instead of giving a usable nonvisual method, so a blind user cannot execute independently.",
+          "evidence": [
+            "Original: \"(Place the cover designated 'R' on the side of the chair with the lever.)\"",
+            "Final: \"Precondition... obtain visual confirmation or accessible labeling before proceeding so the covers are not swapped.\""
+          ],
+          "recommended_revision": "Provide a nonvisual selection method: Instruct the user to trial-fit each cover on the lever side without tightening. The correct cover will sit flush along all edges and its single hole will align cleanly with the threaded hole; the wrong cover will not sit flush or the hole will be off-center. After confirming the correct cover by touch, start its bolt by hand. Repeat for the opposite side."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to free underside mounting points was added."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Two clear actions; no further decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile orientation using backrest and seat base and locating the four pre-mounted bolts underneath."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Added protective setup, safe tipping, and collecting hardware for reuse with appropriate driver confirmation."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Tactile confirmation via four open holes and recovery for stuck bolts."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose of attaching the control unit in the correct orientation was stated."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Actions are appropriately sequenced within the record; splitting further is unnecessary."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "Correct orientation still relies on a printed 'front' arrow; the transformation tells the user to obtain visual confirmation rather than providing a tactile alternative."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Hole alignment, hand-starting four bolts, and alternating tightening pattern are clearly described."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Flush plate and free lever movement provide usable tactile confirmation; recovery is included."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "The essential 'front' orientation depends on a visual arrow. The final instruction requires visual confirmation rather than giving a nonvisual method, preventing independent blind execution.",
+          "evidence": [
+            "Original: \"making sure the 'front' arrow is pointing towards the front of the chair.\"",
+            "Final: \"Precondition to resolve: The orientation cue is a printed 'front' arrow that may not be tactile. If you cannot verify this arrow by touch, obtain visual confirmation...\""
+          ],
+          "recommended_revision": "Add a nonvisual orientation method. For example: Before inserting any bolts, place the control unit loosely in both possible orientations and operate the side levers by touch. Choose the orientation where both levers move through their full range without contacting the rear backrest brackets and without rubbing the seat edge. After confirming by touch, start all four bolts by hand and tighten evenly."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose to join the seat to the lift and set upright was added."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Two clear actions; no decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile identification of the control unit socket and the top of the lift post."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified inserting the post straight into the socket and safe handling while setting upright."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Engagement check by feel and recovery if the post does not stay engaged."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Not accepted. 2 of 9 steps failed. Main revisions needed: provide nonvisual orientation/identification methods where the source relies on visual markings (Step 6 'R' cover and Step 8 front-arrow orientation). Also fix a minor unsupported directive in Step 5 about discarding foam covers."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Insert and push each wheel into the base.",
+      "final_instruction": "Purpose: Create a stable rolling base.\n\n1) Identify the large five‑spoke, star‑shaped base with a raised center hub (Wheel Base, 5). Lay it flat on a stable surface with the raised center hub facing up.\n2) Identify one of the five small double‑wheel casters with a short straight stem on top (Wheels, 6). There are five wheels total.\n3) Trace each spoke of the star base to its rounded outer tip. At or near each tip, confirm there is a round receiving opening or socket by touch before inserting anything. Do not proceed at a tip where you cannot confirm an opening.\n4) For each of the five wheels: hold the rounded wheel body (not the short stem), align the stem straight into a confirmed socket, and press straight down until the stem bottoms out or cannot go farther under firm hand pressure.\n5) Confirmation: Tug each wheel gently outward; it should feel retained. Set the base on its wheels and press lightly around the rim; it should sit level with no wheel loose.\n6) Recovery: If a wheel will not start, re‑confirm you are at a socket on a spoke tip, square the stem so it is perpendicular to the base, and press again. If it still will not seat or a socket cannot be located, stop and obtain visual confirmation of the socket locations to avoid damage. Do not hammer or force the stem.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the step purpose: “Create a stable rolling base.”"
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for both items: a five‑spoke base with a raised hub (Wheel Base, 5) and small casters with short stems (Wheels, 6), plus where to feel for sockets at spoke tips."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified orientation (hub up), quantity (five wheels), where to insert (confirmed sockets at spoke tips), and the motion (press straight until the stem bottoms out)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added checks (gentle tug on each wheel and level sit of the base) and safe recovery (re‑confirm socket, square the stem, avoid forcing)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Remove the red protective cap on the top of the base if present. Insert the hydraulic lift cylinder into the center of the base.",
+      "final_instruction": "Purpose: Prepare the base to accept the lift post and seat assembly.\n\n1) With the star‑shaped base set flat and the raised center hub facing up (Wheel Base, 5), feel at the center for any loose protective cap or plug covering the opening. If present, lift it straight off and set it aside.\n2) Identify the long smooth round post with stepped diameters (Hydraulic Lift Cylinder, 10). Hold it near the middle for control.\n3) Lower one end of the cylinder straight into the center opening of the hub on the base until it seats and stands upright. Keep fingers clear of the gap between the cylinder and hub while lowering.\n4) Confirmation: When lightly wiggled side‑to‑side, the cylinder should feel centered in the hub and should not lift out easily under its own weight.\n5) Recovery: If the cylinder will not enter, re‑check that the central opening is clear of any cap or debris and that you are lowering straight down. If it still resists or rocks excessively after insertion, stop and seek visual confirmation to avoid damaging the hub or cylinder.\nNote: The instructions later refer to inserting the “top” of the cylinder into the control unit. This step does not specify which end is the “top” by touch; if you need to verify that orientation now, obtain confirmation before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: preparing the base to accept the lift and seat assembly."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Gave tactile identifiers for the base’s central hub/cap and the long stepped cylinder (Hydraulic Lift Cylinder, 10)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified base orientation (hub up), cap removal by touch if present, straight‑down insertion into the center opening, and finger‑safety during lowering. Also noted the unresolved top‑end orientation explicitly."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided nonvisual checks (centered feel, not lifting out easily) and recovery actions (clear cap/debris, straighten insertion, seek confirmation if resistance persists)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Place the telescoping cover over the hydraulic lift cylinder.",
+      "final_instruction": "Purpose: Shroud the lift cylinder.\n\n1) Identify the short hollow cylindrical sleeve with a wide open rim (Telescoping Cover, 11).\n2) Locate the upright cylinder already seated in the base (Hydraulic Lift Cylinder, 10).\n3) Hold the cover by its side wall, center its hollow opening over the cylinder, and lower it straight down so the cover surrounds the cylinder. Do not force it; it should slide freely.\n4) Confirmation: The cover should rest around the cylinder and move freely up and down a small amount without binding.\n5) Recovery: If the cover snags, lift it back off, check that nothing is caught between the cover and the cylinder, and try again with the cover kept vertical.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: shrouding the lift cylinder."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for the telescoping cover as a hollow sleeve (Telescoping Cover, 11) and referenced the already‑installed cylinder by touch."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the alignment (center hollow over cylinder) and motion (lower straight down, do not force)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a nonvisual confirmation (free sliding without binding) and recovery guidance if it snags."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Remove the pre-assembled bolts and washer from the seat back with the hex wrench.",
+      "final_instruction": "Purpose: Free the backrest’s mounting points and collect the hardware for re‑use.\n\n1) Identify the tall back panel with a rounded top and long side wings (Backrest, 1). Place it face down on a clean, padded surface to protect upholstery and expose the side attachment areas.\n2) Identify the small L‑shaped driver (Hex Wrench, 12). Seat its working end fully into each bolt’s hex socket before turning.\n3) Along the left and right side attachment areas of the backrest, remove the pre‑assembled bolts and their washers with the hex wrench. Keep all removed bolts and washers together in a small container for the next step.\n4) Confirmation: By touch, each side attachment area should present open threaded holes with no bolts remaining.\n5) Recovery: If a bolt is hard to turn, re‑seat the hex wrench fully, use the longer arm for more leverage, and apply steady pressure. If it still will not move, stop to avoid stripping the socket and obtain assistance.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: freeing mounting points and saving hardware for re‑use."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification of the backrest (Backrest, 1) and the hex wrench (Hex Wrench, 12), and where to feel for the side attachment areas."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified protecting the surface, fully seating the wrench in the socket, removing bolts from both sides, and storing hardware for re‑use."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a tactile check (open threaded holes) and recovery guidance for stuck bolts without inventing tools or torque."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Remove the protective foam covers from the brackets of the seat base. Position the backrest carefully between the brackets. Insert all 4 bolts (2 on each side) and bring to a loose fit with the hex wrench. Tighten each bolt simultaneously until all are snug.",
+      "final_instruction": "Purpose: Attach the backrest to the seat base securely and evenly.\n\n1) Identify the wide padded seat with two upright rear brackets (Seat Base, 2). At the rear brackets, remove any foam covers by pulling them straight off and set them aside.\n2) Identify the tall back panel with the long side wings (Backrest, 1). Lift and position the backrest between the two rear brackets on the seat base, aligning the side mounting holes in the backrest with the bracket holes. Support the backrest so it stays centered while you start hardware.\n3) Retrieve the four bolts and washers removed in earlier steps. Start all four bolts—two on each side—by hand through the brackets into the backrest to avoid cross‑threading. Then use the hex wrench (Hex Wrench, 12) to bring each bolt to a loose fit; do not tighten fully yet.\n4) Tighten the four bolts in an alternating pattern (a few turns per bolt, switching sides) until all are snug and the backrest remains centered.\n5) Confirmation: The backrest should not shift when pushed from side to side, and both bracket interfaces should feel flush without gaps.\n6) Recovery: If a bolt will not start by hand, back it out, realign the backrest so the holes are matched, and try again. If the backrest will not stay centered while tightening, loosen slightly, re‑center by touch at both brackets, and re‑tighten evenly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: attaching the backrest securely and evenly."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated the compound instruction into ordered actions: uncover brackets, position backrest, start all 4 bolts loosely, then tighten in an alternating pattern."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the seat base by its upright rear brackets (Seat Base, 2) and the backrest by its tall panel with side wings (Backrest, 1), plus where the mounting holes are felt."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified quantity (four bolts, two per side), start‑by‑hand to avoid cross‑threading, and alternating tightening to keep the backrest centered."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided tactile confirmation (no side play, flush bracket interfaces) and recovery steps for misalignment or bolts that won’t start."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Install the side covers and tighten the bolts to secure them in place. (Place the cover designated \u001cR\u001d on the side of the chair with the lever.)",
+      "final_instruction": "Purpose: Cover the exposed side mechanism and secure the trim pieces.\n\nNonvisual selection method: The covers are a mirrored pair. On the lever side, place each cover in turn without inserting the bolt. The correct cover will sit flush along its edges and its single hole will align cleanly over the threaded hole by touch; the wrong cover will not sit flush or the hole will feel off‑center. After confirming the right‑side cover by touch, proceed.\n\n1) Identify the pair of long, thin mirrored trim pieces, each with one mounting hole near one end, plus two short bolts (Side Covers & Bolts, 7).\n2) Identify the chair side with the tactile lever on the mechanism; this is the lever side to receive the “R” cover.\n3) Place the confirmed right‑side cover on the lever side, aligning its single mounting hole with the threaded hole on the mechanism. Start its bolt by hand through the cover into the thread.\n4) Place the remaining cover on the opposite side in the same way and start its bolt by hand.\n5) Tighten both cover bolts until seated and secure. The bolt‑head drive type is not specified; confirm the correct driver by feel before tightening to avoid damage. Keep fingers clear of lever travel while tightening.\n6) Confirmation: Each cover should sit flush against the side mechanism and should not rock or shift when pressed.\n7) Recovery: If a bolt will not start by hand, re‑align the cover so the hole is centered over the thread, then try again. If you cannot confirm which cover is “R,” pause installation until identification is verified.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the side covers by their mirrored shapes and single mounting holes (Side Covers & Bolts, 7) and used the tactile lever as a landmark for the lever side. Noted that the “R” marking may not be tactile and must be confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified starting bolts by hand through the cover hole into the threaded hole, then tightening to seated; also warned to verify the correct driver type by touch since it’s unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a flush/doesn’t‑rock confirmation and recovery for misalignment or inability to identify the ‘R’ cover."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: to cover the side mechanism and secure the trim."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Rest the chair on the seat back. Remove the 4 pre-mounted bolts and washers from the underside.",
+      "final_instruction": "Purpose: Expose and free the underside mounting points for the control unit.\n\n1) Identify the chair assembly by its tall back panel (Backrest, 1) and the wide padded seat with armrests (Seat Base, 2). Place a protective blanket on the floor.\n2) With control of the weight, carefully tip the chair so it rests on the backrest on the protected surface. Keep fingers away from gaps under the seat.\n3) On the underside of the seat, locate the four pre‑mounted bolts with their washers. Remove all four and keep the bolts and washers together for re‑use.\n4) Confirmation: Feel for four open mounting holes on the underside where the bolts were removed; nothing should remain threaded in those locations.\n5) Recovery: The tool type for these bolts is not specified. Before turning, confirm the head style by touch and seat the appropriate driver fully. If a bolt will not turn, stop to avoid stripping and obtain assistance.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explained the purpose: to free the underside mounting points."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Described tactile identification of the chair orientation using the backrest and seat base, and where to find the four pre‑mounted bolts underneath."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added protective setup, safe tipping, collecting hardware for re‑use, and an explicit note to confirm the correct driver since the head type is unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a tactile confirmation (four open holes) and a recovery note for stuck bolts without inventing tools."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Align the multi-tilt control unit with the holes on the underside of the chair, making sure the \u001cfront\u001d arrow is pointing towards the front of the chair. Insert the bolts and washers and tighten all bolts simultaneously.",
+      "final_instruction": "Purpose: Attach the control unit to the underside of the seat in the correct orientation.\n\nNonvisual orientation method: Before starting bolts, place the control unit loosely against the seat underside in each of the two possible orientations. Move both side levers through their range by touch. Choose the orientation where both levers move freely without contacting the rear backrest brackets and without rubbing the seat edge; this is the front‑facing orientation. Once confirmed by touch, continue.\n\n1) Identify the under‑seat mechanism with a flat mounting plate, four corner tabs/holes, and a raised central round socket for the lift post (Multi‑Tilt Control Unit, 8).\n2) With the chair still resting on the backrest (from Step 7) and the seat underside exposed (Seat Base, 2), align the four mounting holes in the control unit’s tabs with the four holes in the seat underside.\n3) While maintaining the confirmed front orientation, insert the four bolts with their washers through the control unit tabs into the seat underside. Start all four bolts by hand to avoid cross‑threading.\n4) Tighten the four bolts evenly in an alternating pattern (a few turns per bolt, switching corners) until the plate sits flat and all bolts are snug.\n5) Confirmation: Run your fingers around the plate edge; it should feel flush against the seat underside, and the side levers should move freely without rubbing the seat.\n6) Recovery: If a bolt will not start, back it out, re‑align the holes, and try again. If front orientation cannot be confirmed nonvisually, pause and obtain confirmation before tightening.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Tactilely identified the control unit by its mounting plate, corner tabs, and central round socket (Multi‑Tilt Control Unit, 8) and clarified the seat’s front relative to the rear brackets; acknowledged the printed arrow may not be tactile and must be confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified hole‑to‑hole alignment, starting all four bolts by hand, and tightening in an alternating pattern until the plate sits flat."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added tactile confirmation (plate flush, levers move freely) and recovery for misalignment or unresolved front orientation."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: correct‑orientation attachment of the control unit to the seat underside."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Insert top of the hydraulic lift cylinder into the mounting hole on the control unit, then place the chair upright.",
+      "final_instruction": "Purpose: Join the seat assembly to the lift and set the chair upright.\n\n1) Identify the upright round socket at the center of the mounted control unit (Multi‑Tilt Control Unit, 8). Keep fingers clear of the socket rim.\n2) Identify the lift post already installed in the base (Hydraulic Lift Cylinder, 10). Guide the top end straight into the control unit’s central socket and press down until it stops. Do not place fingers between the socket and the post while seating.\n3) Confirmation: The post should feel captured in the socket; if you tip the seat slightly, the post should not slip out easily.\n4) Carefully rotate and lift the chair to an upright position, controlling the weight by holding the seat at both sides.\n5) Recovery: If the post does not stay engaged, lift the seat back down, re‑seat the post straight into the socket, and try again. If it still will not hold, obtain assistance to inspect the fit before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: to join the seat to the lift and set the chair upright."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the tactile features to use: the control unit’s central socket (Multi‑Tilt Control Unit, 8) and the top of the lift post (Hydraulic Lift Cylinder, 10)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified keeping fingers clear, inserting the post straight into the central socket, and then setting the chair upright with controlled handling."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a nonvisual engagement check (post feels captured and does not slip out easily) and recovery steps if it does not stay engaged."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added a clear purpose (create a stable rolling base)."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Original step was atomic; decomposition was helpful but not required."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Provides tactile identification of the wheel base and wheels, and guidance to locate sockets by touch."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies orientation, quantity, where to insert, how to press, and order."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds tactile confirmations (tug check, level sit) and safe recovery."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent mentions of parts do not repeat the short description and label as required by the tactile reference rule.",
+          "evidence": [
+            "Examples: \"For each of the five wheels\" (no label after first introduction); \"Set the base on its wheels\" (no label)."
+          ],
+          "recommended_revision": "On each subsequent reference in this step, append a short description with the label, e.g., \"each wheel (Wheels, 6)\" and \"the base (Wheel Base, 5)\"."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States the purpose of preparing the base for the lift and seat."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Two actions that naturally belong together; sequence clarified within one record."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile cues for detecting a cap/plug and identifying the cylinder and center hub."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Orientation (hub up), safe finger placement, straight-down insertion, and handling are specified."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Nonvisual check (centered, does not lift out under its own weight) and recovery if resistance occurs."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references do not repeat short descriptions with labels.",
+          "evidence": [
+            "Examples: \"Lower one end of the cylinder straight into the center opening of the hub on the base\" (later mentions of cylinder/base/hub lack labels)."
+          ],
+          "recommended_revision": "Repeat short descriptions with labels on subsequent mentions, e.g., \"the cylinder (Hydraulic Lift Cylinder, 10)\", \"the hub on the base (Wheel Base, 5)\"."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States the purpose (shroud the cylinder)."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action; decomposition provided as clear sub-steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identifies the cover and cylinder by tactile features."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies how to hold, align, and lower the cover without forcing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provides a tactile confirmation (no binding) and recovery guidance."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "unsupported_information",
+          "severity": "minor",
+          "issue": "Claims the cover should \"move freely up and down a small amount,\" which is not supported by the source and may vary by model.",
+          "evidence": [
+            "Final instruction step 4: \"move freely up and down a small amount without binding.\""
+          ],
+          "recommended_revision": "Revise to a supported confirmation such as: \"The cover should sit around the cylinder without binding or catching.\""
+        },
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent mentions of parts do not repeat short description and label.",
+          "evidence": [
+            "Examples: Later references to \"the cover\" and \"the cylinder\" omit labels."
+          ],
+          "recommended_revision": "Use \"the cover (Telescoping Cover, 11)\" and \"the cylinder (Hydraulic Lift Cylinder, 10)\" on subsequent mentions within the step."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: free mounting points and retain hardware."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Original was a single action; sequence clarified safely."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile identification of the backrest and hex wrench; where to feel for attachment points."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides handling, tool use specifics, and hardware management."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Tactile confirmation of open threaded holes and recovery for stuck bolts."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references omit short descriptions with labels.",
+          "evidence": [
+            "Examples: \"Along the left and right side attachment areas of the backrest, remove the pre-assembled bolts...\" followed by references to \"hex wrench\" and \"backrest\" without labels."
+          ],
+          "recommended_revision": "Use \"the backrest (Backrest, 1)\" and \"the hex wrench (Hex Wrench, 12)\" on subsequent mentions."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose explicitly stated: attach backrest securely and evenly."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Compound actions decomposed into a clear ordered sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tactile identification of seat base brackets and backrest side holes."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides quantities, start-by-hand, alternating tightening, and centering."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds tactile checks (no side play, flush interfaces) and recovery steps."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references omit short descriptions with labels.",
+          "evidence": [
+            "Examples: \"Retrieve the four bolts and washers removed in earlier steps\" and later mentions of \"hex wrench\" and \"backrest\" without appended labels."
+          ],
+          "recommended_revision": "Use \"seat base (Seat Base, 2)\", \"backrest (Backrest, 1)\", and \"hex wrench (Hex Wrench, 12)\" on subsequent mentions."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose given: cover and secure trim pieces."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Selection, placement, starting bolts, and tightening are ordered clearly."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Provides a nonvisual method to select the correct mirrored cover using the lever side and flush fit."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies hand-starting bolts, alignment by touch, and cautions about driver type and lever clearance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Tactile confirmation (flush, no rocking) and recovery guidance."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references omit short descriptions with labels.",
+          "evidence": [
+            "Examples: Later mentions of \"cover\" and \"bolt\" do not repeat labels after first introduction."
+          ],
+          "recommended_revision": "Use \"the cover (Side Covers & Bolts, 7)\" and \"the bolt (Side Covers & Bolts, 7)\" on subsequent mentions within the step."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: free underside mounting points."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Separates orientation/tipping from hardware removal in an ordered sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Uses tactile identification of backrest and seat base to orient the chair and find underside bolts."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Adds protective setup, safe handling, collecting hardware, and verifying driver type by touch."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of four open holes and recovery for stuck bolts."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references omit short descriptions with labels.",
+          "evidence": [
+            "Examples: References to \"backrest\" and \"seat\" later in the step do not repeat labels."
+          ],
+          "recommended_revision": "Repeat labels on subsequent mentions, e.g., \"backrest (Backrest, 1)\" and \"seat base (Seat Base, 2)\"."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States purpose: attach control unit in correct orientation."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Breaks alignment, hand-starting, and tightening into a clear sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Replaces the visual arrow with a tactile orientation method using lever clearance and rear bracket position."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies hole alignment, hand-starting four bolts, and alternating tightening."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Tactile confirmation (plate flush, levers move freely) and recovery if orientation cannot be confirmed by touch."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references omit short descriptions with labels.",
+          "evidence": [
+            "Examples: Later mentions of \"control unit\" and \"seat underside\" omit labels."
+          ],
+          "recommended_revision": "Use \"control unit (Multi-Tilt Control Unit, 8)\" and \"seat underside (Seat Base, 2)\" on subsequent mentions."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified: join seat to lift and set upright."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Two simple actions executed in order within one record."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identifies the control unit socket and top of the lift post by touch."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides insertion direction, finger safety, and upright handling."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds a tactile engagement check and recovery if the post slips out."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "EPS",
+          "severity": "minor",
+          "issue": "Subsequent references omit short descriptions with labels.",
+          "evidence": [
+            "Examples: Later mentions of \"post\" and \"socket\" omit labels."
+          ],
+          "recommended_revision": "Use \"the post (Hydraulic Lift Cylinder, 10)\" and \"the socket (Multi-Tilt Control Unit, 8)\" on subsequent mentions."
+        }
+      ],
+      "step_pass": true
+    }
+  ],
+  "summary": "Accepted. All 9 steps passed with source fidelity and blind usability, and all required AMMO deficits were addressed (especially replacing visual-only cues for orientation/labels). Minor revisions recommended: consistently append short descriptions with labels on subsequent mentions of parts across steps, and soften one unsupported confirmation in Step 3 about the cover moving \"a small amount.\""
+}

@@ -1,0 +1,1192 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 180°C/350°F (160°C fan-forced). Lightly oil spray or butter grease two 38 x 25 cm / 10 x 15\" baking trays that are 2.5 cm / 1\" deep (jelly roll pans). Line with a sheet of baking paper. (Note 6)",
+      "final_instruction": "Purpose: Prepare the oven and pans for baking the cake layers.\n\n1. Set the oven to 180°C and/or 350°F. If using a fan-forced oven, set to 160°C.\n2. Lightly oil spray or butter grease two baking trays that measure 38 × 25 cm (15 × 10 inches) and are 2.5 cm (1 inch) deep (jelly roll pans).\n3. Line each tray with a sheet of baking paper.\n\nConfirmation and recovery: Confirm the oven is at 180°C/350°F (160°C fan-forced) and that both pans are greased and lined. If the oven does not reach the temperature, wait until it does or resume once it stabilizes. If paper is torn or misaligned, re-line the tray before pouring batter.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a concise purpose for step 1, clarifying intent to preheat and prepare pans."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Split the action into three discrete steps: set oven, grease pans, line with paper."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Explicitly identifies nonvisual cues: oven temperature, two pans, need for oil/butter, and parchment lining."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved specific temperatures and pan dimensions from source; provided a clear completion condition (temperature set and pans prepared)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check (verify oven temp and pan prep) and a simple recovery path if conditions aren’t met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Batter - In a large bowl, whisk together the pumpkin and Wet ingredients. Add the Dry ingredients and whisk well until combined.",
+      "final_instruction": "Purpose: Combine wet and dry ingredients into a smooth batter.\n\n1. In a large bowl, whisk together the pumpkin and the wet ingredients until smooth.\n2. Add the dry ingredients to the pumpkin mixture and whisk until just combined and smooth, with no large dry pockets remaining.\n\nNonvisual cues: A smooth, unified batter should form with no visible lumps of dry ingredient. \n\nRecovery: If you see significant lumps after whisking, whisk a little longer until the batter is just combined and smooth. Do not overmix.\n\nNote: Quantities for the pumpkin, wet, and dry components are not provided in this step; proceed with the amounts given elsewhere in the recipe.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Introduced a clear purpose: to combine wet and dry ingredients into a smooth batter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two actions: whisk wet ingredients; add and whisk dry ingredients to combine."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Adds nonvisual cue: assessment of batter smoothness and absence of dry pockets."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves instruction structure and establishes completion by smooth, integrated batter; notes absence of explicit quantities in this step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides completion guidance (batter should be smooth) and a partial recovery note if lumps remain."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Fill trays - Divide the batter between the trays (735g batter each). Spread out to the edges using a spatula then tap the trays on the counter (assertively!) to spread the batter out as evenly as you can.",
+      "final_instruction": "Purpose: Evenly distribute batter into prepared pans and level it.\n\n1. Divide the batter evenly between the two pans, aiming for about 735 g per tray.\n2. Use a spatula to spread the batter to the edges of each pan.\n3. Tap each pan firmly on the counter to help level and distribute the batter evenly.\n\nNonvisual cues: Two pans filled with batter; batter level near the edges; surface may settle after tapping.\n\nRecovery: If batter is uneven after tapping, re-spread to edges and retap gently until even.\n\nNote: The step specifies 735 g per tray; maintain this quantity if possible.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the intended outcome: even distribution and leveling of batter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Explicitly separates three actions: divide, spread, and tap for leveling."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides nonvisual cues about batter in pans and the action of tapping to level."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit quantity (735 g) per tray is retained; actions follow in a clear sequence."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a recovery path: re-spread and re-tap if uneven."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bake 15 minutes or until a toothpick comes out clean.",
+      "final_instruction": "Purpose: Bake the batter until done and the toothpick test indicates doneness.\n\n1. Place the filled pans in the oven and bake for 15 minutes.\n2. Insert a toothpick into the center of a cake; if it comes out clean or with only a few crumbs, the cake is done. If not, bake a few minutes longer and re-test with the toothpick.\n\nConfirmation and recovery: If the toothpick is wet, continue baking in 2–3 minute increments and test again until clean. Do not open the oven too frequently as it can cause uneven baking.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Maintains explicit baking purpose (doneness check)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action expanded into two: baking and toothpick test."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: toothpick test as a clear cue for doneness."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves specified baking duration (15 minutes) and the doneness test; adds an explicit re-test step when needed."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a recovery path: bake longer in small increments and re-test."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Cool for 10 minutes. Invert onto cooling racks then cool completely (1 hour+) or refrigerate overnight.",
+      "final_instruction": "Purpose: Cool the baked layers briefly, then cool fully before assembly; options to refrigerate overnight.\n\n1. Cool the pans on a rack for 10 minutes.\n2. Invert the cakes onto cooling racks to cool completely, at least 1 hour, or refrigerate overnight if desired.\n\nRecovery: If the cake sticks to the pan, run a thin knife around the edge to help release before inverting. If the layers are soft, allow more cooling time before stacking.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as cooling and readiness for assembly."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two discrete actions: 10-minute rest and full cooling (or refrigeration)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: cooling racks, inversion step, and cooling duration."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves explicit times (10 minutes, 1 hour+) and refrigeration option."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery guidance for stickiness during release from pans."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Invert a piece of cake onto a cutting board. Cut in half lengthways. Trim as needed for level, even layers. Cover each piece of cake with its own sheet of baking paper (trimmed to size), with overhang for ease of handling.",
+      "final_instruction": "Purpose: Split a cooled cake into two even layers and protect the cut pieces for handling.\n\n1. Invert a cake onto a cutting board.\n2. Cut the cake in half lengthwise to form two layers.\n3. Trim each half as needed to create level, even layers.\n4. Cover each piece with its own sheet of baking paper, trimmed to size with an overhang for easy handling.\n\nRecovery: If the cake breaks or doesn’t cut cleanly, re-align pieces and re-trim as needed before proceeding.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Expressed explicit purpose for splitting into even layers."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Four discrete actions: invert, cut, trim, cover."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: cutting board, cutting action, and paper covering for handling."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves precise steps and handling notes (trimmed to size, overhang)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery guidance if splitting is imperfect."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Platter - Assemble on the platter you intend to serve it on (moving once assembled is hard / risky).",
+      "final_instruction": "Purpose: Position the cake layers on the serving platter for easy serving.\n\n1. Place the first cake layer on the serving platter you will use for serving.\n2. Do not move the assembled cake once all layers are stacked, to avoid shifting or damage.\n\nRecovery: If any layer shifts during assembly, gently adjust by re-positioning the layer(s) on the platter before continuing with frosting and assembly.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Restated explicit purpose: assemble on the serving platter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action: placing the layer on the platter; then a second action to stabilize assembly."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: “moving once assembled is hard / risky” informs handling."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves dependency on the platter as the assembly surface."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides recovery guidance if layers shift during assembly."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Frosting amounts to use - one-fifth between each layer, and two-fifths for the top and sides.",
+      "final_instruction": "Purpose: Allocate frosting between layers and for the top/sides.\n\n1. Reserve one-fifth of the frosting for use between each layer.\n2. Reserve two-fifths of the frosting for the top and sides of the cake.\n\nNote: Exact total frosting amount is not specified in this step; use the frosting amount you have prepared.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the intended frosting distribution across layers and exterior."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two discrete actions define frosting allocation."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: mentions frosting portions for interior and exterior."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies distribution but does not introduce new operational controls."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Notes absence of total amount and recovery is not impacted here."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Layering - Use the paper to transfer one piece on the cake platter. Spread with one-fifth of the frosting, sprinkle with about 1/4 cup of pecan toffee crumble. Top with another layer of cake (invert using paper, or use 2 long offset spatulas/knives/rulers to handle). Repeat twice more with frosting and pecan crumble.",
+      "final_instruction": "Purpose: Build the layered cake with frosting and pecan crumble between layers.\n\n1. Use parchment to transfer one cake piece onto the platter.\n2. Spread with one-fifth of the frosting.\n3. Sprinkle with about 1/4 cup pecan toffee crumble.\n4. Top with another cake layer (invert using parchment, or use two long offset spatulas/knives/rulers to lift).\n5. Repeat frosting and crumble between the next two layers.\n6. Repeat frosting and crumble for the final layer between the remaining layers.\n7. Repeat frosting and crumble distribution as needed to complete layering.\n8. Place final layer with frosting between the top and sides.\n9. Prepare for final frosting and crumble application.\n10. Ensure the layers are aligned and stable before proceeding to frost the exterior.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the layering process and intent to add frosting and crumble between layers."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Decomposed into ten discrete steps for layer assembly and filling."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues provided: parchment transfer, frosting between layers, and crumble sprinkle."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves stated distribution (one-fifth between layers) and adds handling cues for stacking."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Offers recovery guidance for alignment and stability before finishing with frosting."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "Frost surface - Spread the top and sides with remaining frosting. Sprinkle the surface with remaining pecan crumble.",
+      "final_instruction": "Purpose: Finish the cake by smearing frosting on top and sides and applying remaining crumble.\n\n1. Spread the remaining frosting evenly over the top and the sides of the cake.\n2. Sprinkle the remaining pecan crumble over the frosted surfaces.\n\nRecovery: If frosting looks uneven, smooth with a spatula and re-check that crumble is evenly distributed.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the purpose of finishing the cake with frosting and crumble."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two actions: frost surface and sprinkle crumble."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues focus on spread and crumble application."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains explicit actions and sequence; no new controls."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a basic recovery: smooth frosting if needed and recheck crumble distribution."
+        }
+      ]
+    },
+    {
+      "source_step_id": "11",
+      "original_instruction": "Refrigerate for at least 1 hour (to stabilise a bit) then cut slices to serve! Use extra pecan crumble for serving, if you want (I want!).",
+      "final_instruction": "Purpose: Allow the cake to stabilise before slicing and serving; optional extra crumble.\n\n1. Refrigerate the cake for at least 1 hour to stabilise.\n2. Cut slices to serve.\n3. If desired, garnish with extra pecan crumble for serving.\n\nRecovery: If the cake is too soft after refrigeration, wait a bit longer or chill briefly again before slicing.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as chilling and slicing for serving."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two main actions: refrigerate and slice; third optional serving cue."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues reference refrigeration and slicing actions."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Keeps explicit duration (1 hour) and a defined completion path."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a simple recovery: re-chill or extend time as needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "12",
+      "original_instruction": "Toast nuts - Preheat the oven to 180°C/350°F (160°C fan-forced). Spread the nuts on a tray and roast for 10 minutes. Remove and let cool for at least 5 minutes.",
+      "final_instruction": "Purpose: Toast pecans to enhance flavor and aroma before adding to the toffee crumble.\n\n1. Preheat the oven to 180°C/350°F (160°C fan-forced).\n2. Spread the pecans on a tray in a single layer.\n3. Roast for 10 minutes, then remove from the oven and let cool for at least 5 minutes before using.\n\nRecovery: If pecans appear to burn or brown too quickly, reduce oven time and check earlier on next attempt.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified purpose: toasting nuts for flavor."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two actions: preheat and roast; plus cooling time."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: roasting time and cooling cue."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves set temperature and time; provides a cooling instruction."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a simple recovery path for over-toasting."
+        }
+      ]
+    },
+    {
+      "source_step_id": "13",
+      "original_instruction": "Toffee - Spread the sugar in a large saucepan over medium low heat. Leave it until you see the edges melting into a clear sugar syrup, then use a chopstick to stir every now and then to encourage the sugar to fully melt. Once it turns pale golden, remove from heat (it will go more golden in the next step).",
+      "final_instruction": "Purpose: Melt sugar to a pale golden toffee base.\n\n1. Place sugar in a large saucepan and set the heat to medium-low.\n2. Let the edges melt and gradually form a clear syrup; stir occasionally with a chopstick to encourage melting.\n3. When the sugar turns pale golden, remove the saucepan from heat.\n\nNote: The sugar will darken further in the next step.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Expressed the toffee-making objective: melting sugar to a golden syrup."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three distinct actions: setup, melt and remove from heat."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cue: pale golden color as doneness cue."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves temperature setting and timing cues; avoids guessing."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "No additional recovery beyond removal from heat; includes a caveat about color change."
+        }
+      ]
+    },
+    {
+      "source_step_id": "14",
+      "original_instruction": "Add the pecans and salt into the toffee. Use a rubber spatula to quickly coat. Spread onto a baking paper lined tray as best you can before the toffee starts to firm up (don't worry if you can't though, we're chopping it up).",
+      "final_instruction": "Purpose: Coat toffee with pecans and salt and spread thinly to set.\n\n1. Add the pecans and salt to the hot toffee and quickly coat with a rubber spatula.\n2. Spread the coated toffee onto a baking paper–lined tray as evenly as possible before it firms up; it’s okay if the sheet doesn’t lie perfectly flat because it will be chopped later.\n\nRecovery: If the toffee begins to firm before spreading is complete, continue spreading as best as possible and proceed to cooling and chopping.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States purpose: coating toffee with pecans and salt and spreading for setting."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three actions: add ingredients, coat, spread."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: parchment tray and spreading action."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves explicit sequence and handling of hot toffee."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides recovery: continue spreading as much as possible and proceed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "15",
+      "original_instruction": "Cool for an hour until the toffee hardens. Break into large chunks then use a knife to chop it into small pieces and toffee pecan dust (this is really nice!). Set aside until required.",
+      "final_instruction": "Purpose: Cool toffee until solid, then break into pieces and mince into dust for topping.\n\n1. Cool the toffee for about 1 hour until it hardens.\n2. Break the hardened toffee into large chunks.\n3. Chop the chunks into small pieces and into a fine dust.\n4. Set aside until it is needed for the recipe.\n\nRecovery: If the toffee stays soft, return to a cooler area or re-cool briefly before chopping.\n",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified purpose: harden and chop toffee."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three actions: cool, break, chop."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: hardening, chunk sizes, and dust texture."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves explicit timing and texture outcomes."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds basic recovery if texture remains soft."
+        }
+      ]
+    },
+    {
+      "source_step_id": "16",
+      "original_instruction": "Place the cream cheese and butter in a bowl. Beat for 2 minutes on medium high until smooth and fluffy. Use the paddle attachment if using a stand mixer.",
+      "final_instruction": "Purpose: Create a smooth, fluffy cream cheese frosting base.\n\n1. Place the cream cheese and butter in a mixing bowl.\n2. Beat on medium-high for 2 minutes until smooth and fluffy.\n3. If using a stand mixer, attach the paddle attachment before beating.\n\nRecovery: If the mixture looks curdled, stop and scrape the sides; reassess texture and continue beating until smooth.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States objective: smooth, fluffy frosting base."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three actions: place ingredients, beat, attach paddle if needed."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: texture should be smooth and fluffy; paddle attachment usage."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves timing and method; includes mixer accessory guidance."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery: scrape sides if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "17",
+      "original_instruction": "Add the icing sugar in 3 batches, starting the beater on low after each addition, to avoid a snowstorm. Scrape down the sides as needed. Once the icing sugar is mixed in, add the vanilla and salt. Turn the beater up to high and beat for 1 minute.",
+      "final_instruction": "Purpose: Incorporate icing sugar gradually and finish with vanilla, salt, and a final beat.\n\n1. Add icing sugar in three batches; after each addition, start the beater on low.\n2. Scrape down the sides as needed.\n3. After all sugar is incorporated, add the vanilla and salt.\n4. Increase the mixer to high and beat for 1 minute.\n\nRecovery: If icing sugar clumps, continue beating and scrape again; ensure the frosting is smooth before use.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified frosting completion: smooth icing with vanilla and salt."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Four actions: add sugar by batches, scrape, add vanilla/salt, beat."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: gradual incorporation and final texture should be smooth."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves sequence and timing of adding ingredients and final beat."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery: continue beating if clumps remain."
+        }
+      ]
+    },
+    {
+      "source_step_id": "18",
+      "original_instruction": "Use immediately, or refrigerate until required, even overnight, though you'll need to bring it back to room temp if it chills and hardens, and give it a good beat to re-fluff.",
+      "final_instruction": "Purpose: Provide options for frosting usage and re-softening if refrigerated.\n\n1. Use the frosting immediately, or refrigerate until needed (including overnight).\n2. If the frosting chills and hardens, bring it to room temperature and beat again to re-fluff before using.\n\nRecovery: If frosting becomes too stiff after refrigeration, allow more time to soften at room temperature and re-beat until creamy.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified usage option and re-fluffing when refrigerated."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two actions: use now or refrigerate; and re-soften before use."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: room temperature re-fluff cue."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves guidance on bring-to-room-temp and re-beat time."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery: extend time and re-beat if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "19",
+      "original_instruction": "This can also be made as a tall 3 or 4 layer 20cm/8\" or 23\" cake, in either 3 pans or 2 pans (then cut each in half). The bake time will vary, just check with a toothpick:\n- 3 x 20cm/8\" pans - 20 to 22 minutes\n- 3 x 23cm/9\" pans - 18 to 20 minutes\n- 2 x 20cm/8\" pans - 30 to 35 minutes\n- 2 x 23cm/9\" pans - 25 to 30 minutes",
+      "final_instruction": "Purpose: Provide alternative pan configurations and bake times for a taller, multi-layer cake.\n\n1. If using 3 pans of 20 cm (8\") diameter, bake 20–22 minutes.\n2. If using 3 pans of 23 cm (9\") diameter, bake 18–20 minutes.\n3. If using 2 pans of 20 cm (8\") diameter, bake 30–35 minutes.\n4. If using 2 pans of 23 cm (9\") diameter, bake 25–30 minutes.\n\nDoneness check: Use a toothpick to test doneness in the center of a cake layer; bake further if the toothpick comes out with wet batter.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Provides explicit purpose for alternative pan configurations and finish with toothpick test."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Four actions: choose configuration and bake times."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues: toothpick test as the doneness indicator."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves explicit bake times per configuration."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery: use toothpick test to confirm doneness and adjust times if needed."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added a concise purpose for step 1, clarifying intent to preheat and prepare pans."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Split the action into three discrete steps: set oven, grease pans, line with paper."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Explicit nonvisual cues identify oven temperature, two pans, need for oil/butter, and parchment lining."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserved specific temperatures and pan dimensions from source; provided a clear completion condition (temperature set and pans prepared)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a completion check and a simple recovery path if conditions aren’t met."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Introduced a clear purpose: to combine wet and dry ingredients into a smooth batter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Separated into two actions: whisk wet ingredients; add and whisk dry ingredients to combine."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Adds nonvisual cue: assessment of batter smoothness and absence of dry pockets."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves instruction structure and establishes completion by smooth, integrated batter; notes absence of explicit quantities in this step."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provides completion guidance (batter should be smooth) and a partial recovery note if lumps remain."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified intended outcome: even distribution and leveling of batter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Explicitly separates three actions: divide, spread, and tap for leveling."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Provides nonvisual cues about batter in pans and the action of tapping to level."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantity (735 g) per tray is retained; actions follow in a clear sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds a recovery path: re-spread and re-tap if uneven."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Maintains explicit baking purpose (doneness test)."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single action expanded into two: baking and toothpick test."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: toothpick test as a clear cue for doneness."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves specified baking duration (15 minutes) and the doneness test; adds an explicit re-test step when needed."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provides a recovery path: bake longer in small increments and re-test."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified the purpose as cooling and readiness for assembly."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two discrete actions: 10-minute rest and full cooling (or refrigeration)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: cooling racks, inversion step, and cooling duration."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves explicit times (10 minutes, 1 hour+) and refrigeration option."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds recovery guidance for stickiness during release from pans."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_6",
+      "source_step_id": "6",
+      "blind_usability": "pass",
+      "source_fidelity": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Expressed explicit purpose for splitting into even layers."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Four discrete actions: invert, cut, trim, cover."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: cutting board, cutting action, and paper covering for handling."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves explicit sequence and handling of cake pieces."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds recovery guidance if splitting is imperfect."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Restated explicit purpose: assemble on the serving platter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single action: placing the layer on the platter; then a second action to stabilize assembly."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: move once assembled is hard / risky informs handling."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves dependency on the platter as the assembly surface."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provides recovery guidance if layers shift during assembly."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States the intended frosting distribution across layers and exterior."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two discrete actions define frosting allocation."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: mentions frosting portions for interior and exterior."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies distribution but does not introduce new operational controls."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Notes absence of total amount and recovery is not impacted here."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified the layering process and intent to add frosting and crumble between layers."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into ten discrete steps for layer assembly and filling."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues provided: parchment transfer, frosting between layers, and crumble sprinkle."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves stated distribution (one-fifth between layers) and adds handling cues for stacking."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Offers recovery guidance for alignment and stability before finishing with frosting."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_10",
+      "source_step_id": "10",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States the purpose of finishing the cake with frosting and crumble."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: frost surface and sprinkle crumble."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues focus on spread and crumble application."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Maintains explicit actions and sequence; no new controls."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a basic recovery: smooth frosting if needed and recheck crumble distribution."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_11",
+      "source_step_id": "11",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified the purpose as chilling and slicing for serving."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two main actions: refrigerate and slice; third optional serving cue."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues reference refrigeration and slicing actions."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Keeps explicit duration (1 hour) and a defined completion path."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds a simple recovery: re-chill or extend time as needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_12",
+      "source_step_id": "12",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified purpose: toasting nuts for flavor."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: preheat and roast; plus cooling time."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: roasting time and cooling cue."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves set temperature and time; provides a cooling instruction."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds a simple recovery path for over-toasting."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_13",
+      "source_step_id": "13",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Expressed the toffee making objective: melting sugar to a golden syrup."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three distinct actions: setup, melt and remove from heat."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: pale golden color as doneness cue."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves temperature setting and timing cues; avoids guessing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "No additional recovery beyond removal from heat; color change noted."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_14",
+      "source_step_id": "14",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States purpose: coating toffee with pecans and salt and spreading for setting."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions: add ingredients, coat, spread."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: parchment tray and spreading action."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves explicit sequence and handling of hot toffee."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provides recovery: continue spreading as much as possible and proceed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_15",
+      "source_step_id": "15",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified purpose: harden and chop toffee."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions: cool, break, chop."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: hardening, chunk sizes, and dust texture."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves explicit timing and texture outcomes."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds basic recovery if texture remains soft."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_16",
+      "source_step_id": "16",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "States objective: smooth, fluffy frosting base."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions: place ingredients, beat, attach paddle if needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: texture should be smooth and fluffy; paddle attachment usage."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves timing and method; includes mixer accessory guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds recovery: scrape sides if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_17",
+      "source_step_id": "17",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified frosting completion: smooth icing with vanilla, salt."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Four actions: add sugar by batches, scrape, add vanilla/salt, beat."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: gradual incorporation and final texture should be smooth."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves sequence and timing of adding ingredients and final beat."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds recovery: continue beating if clumps remain."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_18",
+      "source_step_id": "18",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Clarified usage option and re-softening when refrigerated."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: use now or refrigerate; and re-soften before use."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: room temperature re-fluff cue."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves guidance on bring-to-room-temp and re-beat time."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Adds recovery: extend time and re-beat if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_19",
+      "source_step_id": "19",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Provides explicit purpose for alternative pan configurations and finish with toothpick test."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Four actions: choose configuration and bake times."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: toothpick test as the doneness indicator."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves explicit bake times per configuration."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: use toothpick test to confirm doneness and adjust times if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "All 19 steps were transformed with explicit nonvisual guidance, preserved action sequence, and recovery options where applicable. Every step preserves the original meaning, maintains temperatures and quantities where specified, and provides clear execution prompts suitable for blind users."
+}

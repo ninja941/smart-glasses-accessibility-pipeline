@@ -1,0 +1,56 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Whisk together soy sauce, honey, oil, ginger, and water in a small bowl. Set aside.",
+      "final_instruction": "Purpose: Prepare the sauce for later use.\n\nIdentify items: small bowl, 2 tablespoons low-sodium soy sauce, 2 tablespoons honey, 1 teaspoon olive oil, 1/2 teaspoon ground ginger, 1 tablespoon water.\n\nActions:\n1) In the small bowl, whisk together 2 tablespoons low-sodium soy sauce, 2 tablespoons honey, 1 teaspoon olive oil, 1/2 teaspoon ground ginger, and 1 tablespoon water until smooth. Set aside.\n2) Confirm the mixture is smooth and uniform. If needed, whisk briefly again.\n\nRecovery: If you spill any sauce, wipe the area and start over with the same ingredients if needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction includes explicit ingredient quantities and the whisking action for the sauce, improving execution specificity over the original step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Season chicken with salt and pepper. Heat oil in a 10\" skillet over medium-high heat 30 seconds. Add chicken and saut\u0000e9 until cooked through, about 4 minutes.",
+      "final_instruction": "Purpose: Brown and cook the chicken until it is cooked through.\n\nIdentify items: salt shaker, pepper, chicken, 10-inch skillet, oil.\n\nActions:\n1) Season the chicken with salt and pepper.\n2) In a 10-inch skillet, heat a small amount of oil over medium-high heat for 30 seconds. Use a timer to track the 30 seconds.\n3) Add the chicken to the hot skillet and sauté until cooked through, about 4 minutes.\n\nRecovery: If the chicken is not cooked through after about 4 minutes, continue cooking in 30-second increments until done. If the oil begins to smoke, reduce the heat and continue cooking with care.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction explicitly names nonvisual cues (salt/pepper, 10-inch skillet, oil, timer) to support nonvisual identification and timing."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a doneness check: if not cooked through after ~4 minutes, continue cooking in 30-second increments for safe recovery."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Add onions, broccoli, and garlic to skillet. Cook, stirring occasionally, one minute until vegetables are crisp-tender.",
+      "final_instruction": "Purpose: Add vegetables and cook briefly to crisp-tender.\n\nIdentify items: onions, broccoli, garlic, skillet.\n\nActions:\n1) Add onions, broccoli, and garlic to the skillet.\n2) Cook, stirring occasionally, for 1 minute, until vegetables are crisp-tender.\n\nRecovery: If the vegetables are not crisp-tender after 1 minute, continue cooking in 15–30 second increments until the desired crisp-tender texture is reached.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction maintains and clarifies the 1-minute timing and crisp-tender target, improving execution specificity."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a simple extension path if vegetables aren’t crisp-tender after 1 minute."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add cashews and sauce. Cook until mixture comes to a light boil, then reduce heat to low and simmer 3 minutes. Enjoy on a medium plate with cooked rice.",
+      "final_instruction": "Purpose: Finish the dish by adding cashews and sauce, bringing to a light boil, then simmering.\n\nIdentify items: cashews, sauce, skillet, rice.\n\nActions:\n1) Add cashews to the skillet.\n2) Add the sauce from Step 1 to the skillet.\n3) Cook until the mixture comes to a light boil.\n4) Reduce heat to low and simmer 3 minutes.\n5) Serve on a medium plate with cooked rice.\n\nRecovery: If the sauce does not come to a light boil, adjust the heat and continue simmering until the 3-minute simmer completes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a recovery cue: adjust heat if a light boil isn’t reached and completes the specified simmer duration."
+        }
+      ]
+    }
+  ]
+}

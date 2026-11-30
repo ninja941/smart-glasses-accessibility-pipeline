@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.",
+      "final_instruction": "Purpose: Prepare the dry ingredient base for the batter.\n\nRequired items: 2 cups all-purpose flour; 3 tablespoons sugar; 2 teaspoons baking powder; 1/2 teaspoon baking soda; 1/2 teaspoon salt.\n\nIn a large bowl, whisk together 2 cups all-purpose flour, 3 tablespoons sugar, 2 teaspoons baking powder, 1/2 teaspoon baking soda, and 1/2 teaspoon salt until well combined.\n\nRecovery: If any lumps of dry flour remain after whisking, whisk briefly again to finish mixing.\n\nConfirmation: The dry ingredients are evenly distributed with no large pockets of unmixed flour.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit quantities for all dry ingredients are provided in the final_instruction and the action remains a single atomic action, improving execution specificity for this step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added recovery guidance and a confirmation cue: if lumps remain, whisk again; and confirm even distribution of dry ingredients."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "In a separate bowl, whisk together buttermilk, eggs, and vanilla.",
+      "final_instruction": "Purpose: Combine wet ingredients to form the liquid portion of the batter.\n\nRequired items: 2 1/4 cups buttermilk; 2 large eggs; 1 teaspoon vanilla extract.\n\nIn a separate bowl, whisk together 2 1/4 cups buttermilk, 2 large eggs, and 1 teaspoon vanilla extract until just combined.\n\nRecovery: If the ingredients do not fully incorporate, whisk briefly again to finish.\n\nConfirmation: The wet ingredients are smooth and uniformly mixed with no separation.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit quantities for all wet ingredients are provided in the final_instruction and the action remains a single atomic action, improving execution specificity for this step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added recovery guidance and a confirmation cue: if ingredients are not fully integrated, whisk again; and confirm a uniform wet mixture."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Blitz half prawns and garlic, mix with rest of pattie ingredients. Roll into balls, dredge in flour, egg, then flatten into patty in panko, fry 4 minutes until golden, assemble burgers.",
+      "final_instruction": "Purpose: form prawn patties from prawns and pattie ingredients, coat them, fry, then begin burger assembly.\n\nIdentify items: prawns (half for this step), garlic, the rest of the pattie ingredients, flour, egg, panko breadcrumbs, oil for frying, burger buns and condiments for assembly (to be used in later steps).\n\nActions:\n1) Blitz half prawns and garlic.\n2) Mix with the rest of the pattie ingredients.\n3) Roll into balls.\n4) Dredge in flour.\n5) Dip into beaten egg.\n6) Flatten into a patty in the panko.\n7) Fry 4 minutes until golden, then assemble burgers.\n\nRecovery and checks: If the patties do not achieve a golden color within 4 minutes, extend frying time in short increments and monitor for color. If patties crumble, re-press to shape and recoat before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds an explicit purpose for the step (form patties and assemble burgers)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Action sequence is preserved and clearly enumerated as seven atomic actions, reflecting the source step’s structure."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "No nonvisual cues were present in the original; no additional nonvisual cues were added."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "The step is transformed into a clearly ordered, explicit procedure with coating order and timing (7 actions, explicit sequence)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check (color) and basic recovery guidance for over/under cooking and reformation if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Blitz - Put half the prawns and garlic in a jug large enough to fit the head of a stick blender. Blitz until it becomes a paste (no need to puree 100% perfectly).",
+      "final_instruction": "Purpose: create a prawn paste from half of the prawns and garlic.\n\nIdentify items: a jug large enough to fit the head of a stick blender.\n\nActions:\n1) Put half the prawns and garlic in the jug large enough to fit the head of a stick blender.\n2) Blitz until paste (not required to puree 100% perfectly).\n\nRecovery and checks: If the paste remains lumpier than desired, blitz a few seconds longer. If the blender stalls, pause, scrape the sides, and resume.\n\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (make prawn paste)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Atomic steps kept to two clear actions."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Includes specific guidance on jug size and blender use."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a simple recovery path for lumpiness or blender stall."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Thaw - If using frozen prawns, thaw thoroughly and discard excess water (you lose ~20% in weight in water), then chop into 8mm / 1/3\\\" pieces.",
+      "final_instruction": "Purpose: thaw frozen prawns (if used), remove excess water, and cut into small pieces for mixing.\n\nIdentify items: prawns; container for thawing; knife for chopping.\n\nActions:\n1) Thaw prawns thoroughly if frozen.\n2) Discard excess water (about 20% of weight).\n3) Chop into 8mm / 1/3\" pieces.\n\nNonvisual cues: prawns should be thawed and there will be water to discard; pieces should be approximately 8 mm in size.\n\nRecovery and checks: If thawing is incomplete or pieces are larger than target, pause and resume thawing or recut to size as needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (thaw and chop to size)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three atomic actions preserved from source."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Notes provide nonvisual cues (NV) about thawing state and piece size."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Contains precise handling steps and size specification."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a recovery path if thawing is incomplete or pieces are large."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Blitz - Put half the prawns and garlic in a jug large enough to fit the head of a stick blender. Blitz until it becomes a paste (no need to puree 100% perfectly).",
+      "final_instruction": "Purpose: create an additional prawn paste from half of the prawns and garlic.\n\nIdentify items: a jug large enough to fit the head of a stick blender.\n\nActions:\n1) Put half the prawns and garlic in the jug large enough to fit the head of a stick blender.\n2) Blitz until paste (not required to puree 100% perfectly).\n\nRecovery and checks: If the paste remains lumpier than desired, blitz a few seconds longer. If the blender stalls, pause, scrape the sides, and resume.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (make additional prawn paste)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two atomic actions preserved."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Includes explicit jug specification and blender use."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides simple recovery steps for lumpiness or stall."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Scrape into a bowl. Mix in the chopped prawns green onion, salt and pepper. The mix will be sloppy, but don’t worry - it firms up as it cooks, and the shaping method handles the softness. :)",
+      "final_instruction": "Purpose: combine prawns, green onion, salt and pepper into a cohesive patty mixture.\n\nIdentify items: bowl; chopped prawns; green onion; salt; pepper.\n\nActions:\n1) Scrape mixture into a bowl.\n2) Mix in chopped prawns, green onion, salt and pepper.\n\nNotes and cues: the mixture will be sloppy, but it firms up as it cooks and shaping will help.\n\nRecovery and checks: if the mixture remains too loose, proceed with shaping as directed and rely on the coating and cooking process to set the patty.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (combine into patty mixture)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two atomic actions preserved."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues present in the original text (NV: bowl, prawns, green onion, salt, pepper) preserved."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Includes clarity about texture and intended behavior during cooking."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds basic recovery guidance for overly sloppy mixture."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Put the egg and flour in separate shallow bowls, and the panko on a plate (need squishing space).",
+      "final_instruction": "Purpose: prepare the dredging station with separate coating components.\n\nIdentify items: egg in a shallow bowl; flour in a shallow bowl; panko on a plate.\n\nActions:\n1) Place the egg in one shallow bowl.\n2) Place the flour in a separate shallow bowl.\n3) Place the panko on a plate (with space for handling).\n\nRecovery and checks: ensure each container is accessible and arranged to allow dipping in the correct order. If any item tilts or spills, adjust and re-center before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (set up coating station)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three atomic actions preserved."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues included (naming of containers and layout)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clearly specifies order and container arrangement."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery guidance for spilled or misordered items."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Using slightly wet hands, roll mixture into 4 balls. Coat ball in flour, then egg (let the excess drip off), then press down into a patty in the panko. Make it a smidge larger than the size of your bun (it shrinks a wee bit). Flip using a spatula, press down to adhere panko and make sure to coat the sides. Remove with a spatula onto a plate, repeat with remaining balls.",
+      "final_instruction": "Purpose: shape the prawn mix into four crusted patties and prepare for frying.\n\nIdentify items: wet hands; flour; beaten egg; panko; spatula; plate.\n\nActions:\n1) Roll mixture into 4 balls.\n2) Coat ball in flour.\n3) Coat in egg (let excess drip off).\n4) Press down into a patty in the panko.\n5) Make it a smidge larger than the bun size.\n6) Flip using a spatula.\n7) Press down to adhere the panko and coat the sides.\n8) Remove with a spatula onto a plate.\n9) Repeat with remaining balls.\n\nNotes: Patties will be softer; shaping method handles the softness.\n\nRecovery and checks: if patties break, re-form and re-coat before frying; ensure even coating on all surfaces.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (shape and coat into four patties)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Nine atomic actions preserved in ordered sequence."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues preserved (wet hands, spatula, plate)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Gives explicit sequence of coating and shaping steps."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery guidance for broken patties."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Heat the oil in a large non-stick pan over medium high heat. Cook patties for 2 minutes on each side until golden, then remove onto a paper towel lined tray.",
+      "final_instruction": "Purpose: cook the coated patties until golden brown and drain excess oil.\n\nIdentify items: large non-stick pan; oil; paper towel-lined tray.\n\nActions:\n1) Heat the oil in a large non-stick pan over medium high heat.\n2) Cook patties for 2 minutes on each side until golden.\n3) Remove patties onto a paper towel lined tray.\n\nRecovery and checks: if patties are underdosed, extend cooking time in 30-second increments while watching color; if overcooked, reduce heat or remove sooner and drain.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (cook patties until golden and drain)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Three atomic actions preserved."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues present (color indicator 'golden')."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides specific time per side and doneness cue."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery guidance for under/overcooked patties."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Smear base with sauce. Top with prawn patty, cover with gherkins, pile on lettuce. Smear lid with sauce, place on top, EAT! (Homemade fries on the side are the ultimate sidekick but were out of reach today, so I used frozen).",
+      "final_instruction": "Purpose: assemble the burger with sauce, patty, toppings, and a sauced lid.\n\nIdentify items: sauce; prawn patty; gherkins; lettuce; bun lids (top and bottom).\n\nActions:\n1) Smear base with sauce on the bottom bun.\n2) Top with prawn patty.\n3) Add gherkins.\n4) Add lettuce.\n5) Smear the bun lid with sauce.\n6) Place the lid on top.\n7) Eat.\n\nRecovery and checks: if the burger falls apart, reassemble by reseating patty and toppings; if sauce overflows, wipe or reapply as needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicit purpose added (assemble and eat the burger).\n"
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Seven atomic actions preserved in order."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues listed (sauce, patty, gherkins, lettuce, lid)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clear sequence for assembly including sauce on both base and lid."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds recovery guidance for misassembled burgers."
+        }
+      ]
+    }
+  ]
+}

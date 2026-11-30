@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Cut the english muffin in half.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; only an action."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) cut the english muffin in half."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No details on cut method, thickness, or safety guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Spread pizza sauce on both halves of english muffin.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond applying sauce."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) spread sauce on both halves."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Method not detailed (amount, distribution). No safety guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Put shredded cheese on top of the sauce.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond adding cheese."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) place shredded cheese on top of sauce."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Amount and distribution of cheese not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Put pepperoni on top of the cheese.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond adding pepperoni."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) place pepperoni on top of cheese."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Amount/quantity of pepperoni not specified; no distribution guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Put the mini pizzas in the oven at 350 degrees for 10 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit baking outcome stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) bake mini pizzas for 10 minutes at 350 degrees."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Temperature and time provided, but no doneness cue or completion condition."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear but there are no explicit checkpoints or state descriptions between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain consistent: muffin, sauce, cheese, pepperoni, oven."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.4,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 1.0
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3872",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4733",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

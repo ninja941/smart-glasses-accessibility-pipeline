@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat the oven to 240°C/460°F (220°C fan-forced).",
+      "final_instruction": "Purpose: Preheat the oven for baking the salmon bites. \n1) Set the oven to 240°C/460°F (220°C fan-forced) and allow it to preheat; wait until the oven reports it has reached the set temperature before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added an explicit preheating completion cue by instructing to wait until the oven reaches 240°C/460°F before proceeding."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Crinkled foil trick - Lightly scrunch up foil, then gently unfold it so it stays wrinkled. Lots of little pointy bits = good!. Place on the tray and fold the edges to secure, repeat with another sheet to cover the whole tray. The wrinkles lift the fish slightly, preventing sticking and soggy undersides - clever Japanese fish-cooking trick!",
+      "final_instruction": "Purpose: Prepare a crinkled foil lining to prevent sticking and soggy undersides. NVC: Feel the foil wrinkles with your fingertips to verify a wrinkled texture; ensure full tray coverage.\n1) Lightly scrunch up a sheet of foil to create wrinkles, then gently unfold it so the wrinkles remain. NVC: After unfolding, you should sense ridges under your fingertips and the wrinkles should still be visible.\n2) Place the wrinkled foil on the baking tray and fold the edges to secure the sheet to the tray. NVC: The sheet should lie flat with wrinkles distributed across the surface and the edges feeling secured.\n3) Repeat with a second sheet to cover the entire tray. NVC: The second sheet should also lie flat and cover any gaps; you should feel a continuous wrinkled surface over the tray.\n4) Ensure the wrinkled sheets cover the tray surface; the wrinkles help lift the salmon during baking. FRS: If any sheet shifts or tears, replace it with a fresh sheet and resecure before continuing.\n5) When the tray is fully covered and the sheets are in place, proceed to Step 3.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Coat salmon - Put the Cajun Spice mix ingredients in a bowl and mix. Add salmon and toss to coat. Spread on the foil (the more spaced out they are, the better they colour).",
+      "final_instruction": "Purpose: Coat salmon with Cajun spice and arrange for baking. NVC: After coating, feel the salmon surface to ensure even coverage and proper spacing.\n1) Put Cajun Spice mix ingredients in a bowl and mix. NVC: The mixture should feel evenly blended with no large clumps.\n2) Add salmon and toss to coat. NVC: The salmon pieces should feel coated with the spice and oil.\n3) Spread the coated salmon on the foil, spacing pieces apart so they colour evenly. NVC: Space between pieces should be maintained by touch; avoid crowding. FRS: If any piece sticks to the foil during placement, loosen gently with a spatula and reposition.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bake 12 minutes (don't turn). Remove salmon from the tray (so they don't keep cooking) then enjoy!",
+      "final_instruction": "Purpose: Bake the coated salmon bites and stop cooking at the right time. NVC: Use the oven timer beeps as the completion cue; if no timer is available, rely on the built-in oven cue.\n1) Bake for 12 minutes without turning. NVC: Listen for the timer signal to indicate the allotted time has elapsed.\n2) Remove the salmon from the tray to stop further cooking, then enjoy! FRS: If you cannot safely lift the salmon, use a spatula to transfer it to a serving plate.",
+      "ammo_deficits_addressed": []
+    }
+  ]
+}

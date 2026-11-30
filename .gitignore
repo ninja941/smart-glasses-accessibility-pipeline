@@ -1,0 +1,13 @@
+.env
+venv/
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+tmp/
+
+# Reproducible local pipeline intermediates and runtime logs
+Datasets/Outputs/InventoryGenOutput/
+Datasets/Outputs/logs/
+Datasets/Outputs/AMMOOutputs/*.txt

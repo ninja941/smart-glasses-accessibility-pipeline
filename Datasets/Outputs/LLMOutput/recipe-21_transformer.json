@@ -1,0 +1,85 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "In a large bowl combine mince, onion, Stock Pot, egg, parsley, cumin and lemon rind. Mix well and form the meat around 16 skewers (or make 16 'sausages' if no skewers available).",
+      "final_instruction": "Purpose: To mix the meat ingredients and form portions around skewers or into sausages for grilling.\n\n1. In a large bowl, combine mince, onion, Stock Pot, egg, parsley, cumin and lemon rind; mix well until evenly distributed.\n\n2. Form the mixture around 16 skewers, or shape into 16 sausages if skewers are not available.\n\nNonvisual cues: The mixture should hold together and be workable around the skewers.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a brief purpose statement at the start of the final_instruction to clarify the intended result for step 1."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves the original step-atomic structure by presenting two clearly separated actions for step 1."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction includes nonvisual cues indicating cohesive binding and workable shaping around skewers to aid identification and execution without visuals."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicitly lists the two actions with clear sequencing; keeps ingredient mentions and forming actions without altering quantities."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a basic completion/verification cue (mixture cohesive, forms around skewers) and a simple recovery note if skewers are unavailable (forms into sausages)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Preheat barbecue or grill pan and cook skewers for 10-15 minutes until browned and cooked through. Alternatively, these could be cooked in the oven.",
+      "final_instruction": "Purpose: To grill the formed kebabs until browned and cooked through.\n\n1. Preheat the barbecue or grill pan.\n\n2. Cook the skewers for 10-15 minutes until browned and cooked through.\n\n3. Alternatively, these could be cooked in the oven.\n\nNonvisual cues: Expect a steady sizzle on the grill and progressive exterior browning; ensure the interior reaches doneness by texture after cooking.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a purpose statement clarifying the intended outcome (grilling the formed kebabs until cooked through)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Action count preserved with three distinct actions matching the original step 2; each action is clearly separated."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues added to support identification of cooking activity through auditory cues (sizzle) and tactile feel of doneness through texture."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit 10-15 minute duration added for the cooking step; oven option retained without temperature details."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes completion check (doneness) and a recovery path (oven alternative) if grilling is not used."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Serve skewers with warm pitta bread, drizzled with tzatziki and a salad of sliced cucumber, tomatoes and salad leaves.",
+      "final_instruction": "Purpose: To present and serve the cooked skewers with accompaniments.\n\n1. Place the cooked skewers with warm pitta bread on a serving plate.\n\n2. Drizzle tzatziki over the skewers or serve tzatziki on the side.\n\n3. Serve with a salad of sliced cucumber, tomatoes and salad leaves.\n\nNonvisual cues: The tzatziki and salad provide cooling and fresh elements to balance the meat; ensure all components are ready for serving before presenting.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a serving-oriented purpose statement for step 3."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Action sequence preserved with three explicit actions for serving."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues included to guide identification and assembly of serving components without relying on visuals."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Three clearly defined actions maintain structure and provide concrete steps for plating and serving."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a basic verification step (check that all components are present) and a simple non-visual serving cue to confirm readiness."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1992 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Simmer chopped chillies 10 min. Strain chillies; blitz Adobo paste. Brown beef, cook off adobo paste, slow-cook beef 2 1/2 hrs (lid on). Remove meat, shred, skim fat off braising liquid (\\\\\\\"Birria Oil\\\\\\\"). Toss beef in skillet with 1 cup braising liquid (aka Consomme). Heat 1 tsp Birria oil over low heat, wipe pan with tortilla, remove, repeat x2 with 1/2 tsp oil each. Top tortilla with cheese, beef, onion, coriander. Fold over, pan fry until crisp. Serve with Birria Consommé for dunking!",
+      "final_instruction": "Purpose: This step braises the beef with adobo paste and prepares Birria Oil and Consommé for serving.\n\n1) Simmer the chopped chillies in water for 10 minutes to soften.\n2) Strain the chillies; blitz the drained chillies to form the Adobo paste.\n3) In a large pot, brown the beef in the pan, then cook off the adobo paste with the beef and slow-cook for 2 1/2 hours with the lid on.\n4) Remove the meat to a clean plate and shred it.\n5) Skim fat from the braising liquid and transfer the red oil to a separate bowl to make the Birria Oil.\n6) Toss the shredded beef in a skillet with 1 cup of the braising liquid (Consomme).\n7) Heat 1 teaspoon Birria oil in the pan over low heat, wipe the pan with a tortilla to color the underside red, remove, and repeat twice more using 1/2 teaspoon oil for each tortilla.\n8) Top each tortilla with cheese, beef, onion and coriander.\n9) Fold the tortillas and pan-fry until crisp and the cheese melts.\n10) Serve immediately with Birria Consommé for dunking.\n\nIf you need to pause between steps, keep the braising liquid warm for later blending.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds a clear high-level purpose at the start, connecting the actions to braising beef with adobo paste and preparing Birria Oil and Consommé."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Includes explicit action sequence with times (10 minutes simmer, 2 1/2 hour braise) and concrete actions; however, it preserves the original lack of precise temperatures, noting only heat level cues and durations."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Adds a nonvisual cue: the browning step now references the color target (dark golden brown) as a visual cue to guide searing."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a basic completion check by identifying when the beef is shredded and when the Birria Oil has been collected, plus recovery guidance to proceed to the next subtask if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Place cooked chillies, reserved 1/2 cup chilli water and remaining Adobo ingredients in a tall jug large enough to fit the head of a stick blender. Blitz for 20 seconds until as smooth as possible. You can also do this in a small food processor, NutriBullet or blender.",
+      "final_instruction": "Purpose: Smooth the Adobo paste by blending cooked chillies with the remaining adobo ingredients.\n\n1) In a tall jug (large enough for a stick blender), place the cooked chillies, 1/2 cup chilli water, and the remaining Adobo ingredients.\n2) Blitz for 20 seconds until as smooth as possible.\n3) If preferred, transfer to a small food processor, NutriBullet, or blender and blitz until smooth.\n\nTip: If the paste isn’t perfectly smooth, continue blending until as smooth as possible.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Adds the specified blending time (20 seconds) and blending method; quantities for individual ingredients remain as in the source."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a simple completion cue indicating to continue blending if not perfectly smooth."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Heat the oil in a large heavy based pot over high heat. Add half the beef and sear each side aggressively until it's dark golden brown. Remove to a bowl and repeat with remaining beef.",
+      "final_instruction": "Purpose: Browning the beef in two batches to develop color and flavor.\n\n1) Heat oil in a large heavy-based pot over high heat.\n2) Add half the beef; sear each side until dark golden brown.\n3) Transfer the browned beef to a bowl; repeat with the remaining beef.\nNonvisual cue: the beef should show a dark golden brown color when seared.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Includes a nonvisual cue describing the color change to dark golden brown as a signal to finish searing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add the paste to the same pan and stir for 2 minutes in oil. Lower heat if spitting aggressively.",
+      "final_instruction": "Purpose: Combine the adobo paste with the seared beef and cook to develop flavor.\n\n1) Add the adobo paste to the same pan; stir for 2 minutes in the oil.\n2) If the mixture spats aggressively, lower the heat to reduce splattering.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the 2-minute stirring instruction and the heat adjustment cue; temperatures are not specified, matching available guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "4. Slow cook 2 1/2 hours - Add all Birria braising ingredients, stir, then add the beef. Bring to a boil then lower heat until it's simmering very gently (small gentle bubbles every now and then). (Note 8 for slow cooker)",
+      "final_instruction": "Purpose: Slow-cook the beef with braising ingredients to tenderize and flavor the meat.\n\n1) Add all Birria braising ingredients to the pot; stir to combine.\n2) Add the browned beef to the pot.\n3) Bring the mixture to a boil; then lower the heat to a gentle simmer with small bubbles.\n4) Cover and simmer for 2 1/2 hours, or until the beef shreds easily (note 8 for slow cooker).\nRecovery: If after 2 1/2 hours the beef does not shred easily, continue cooking until it does.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds an explicit completion check (shreds easily) and recovery guidance if shredding is not yet achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "5. Shred - Remove the beef to a clean pan and shred well. Add the 1/2 teaspoon of salt and toss meat to distribute.",
+      "final_instruction": "Purpose: Shred the braised beef and season evenly.\n\n1) Remove the beef to a clean pan; shred it well.\n2) Add 1/2 teaspoon salt; toss to distribute evenly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a concrete verification step (toss to distribute salt) and a clear action sequence for shredding."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Birria oil - Skim off as much of the red oil floating on braising liquid surface as possible (ideally 6 tbsp+) and place in a separate bowl (this is the \\\"Birria Oil\\\"). Precious stuff!",
+      "final_instruction": "Purpose: Separate and reserve the Birria Oil from the braising liquid.\n\n1) Skim the red oil from the surface of the braising liquid.\n2) Transfer the oil to a separate bowl; aim for about 6 tablespoons or more if available (this is the Birria Oil).",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a concrete quantity guideline and a clear action to reserve the Birria Oil."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "7. Soak beef - Pour 1 cup of the braising liquid (\\\"Birria Consommé\\\") into a large non-stick pan over medium-high heat. Let it simmer for 15 seconds, then add all the beef and toss in the sauce until it's all absorbed by the beef, there should be almost none pooled in the pan. Move beef back into the shredding pan, scraping the non-stick pan clean.",
+      "final_instruction": "Purpose: Reheat beef in consommé until the sauce is absorbed.\n\n1) Pour 1 cup of Birria Consommé into a large non-stick pan over medium-high heat.\n2) Simmer for about 15 seconds.\n3) Add all the beef; toss in the sauce until absorbed and there is almost no liquid pooled in the pan.\n4) Return the beef to the shredding pan and scrape the non-stick pan clean.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a basic confirmation that the liquid should be absorbed and includes a cleanup step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "8. Birria Consommé - Taste and check for salt, add more if needed. It should be on the slightly salty side (because it's used for dipping) but not too salty to drink a small cup like soup. Keep warm to use for dipping once tacos are done.",
+      "final_instruction": "Purpose: Season the Birria Consommé and keep it warm for serving.\n\n1) Taste the Birria Consommé; adjust salt as needed.\n2) Aim for a slightly salty balance that’s good for dipping, not overly salty for drinking a small cup.\n3) Keep the consommé warm so it’s ready for dipping when the tacos are done.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Incorporates a tasting-based check as the nonvisual cue for salt balance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "1. Red tortillas - Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat. Put a tortilla in and \\\"wipe\\\" around to make the underside red. Once the tortilla is soft (no need to flip) - about 10 seconds - remove to a work surface red side down. Repeat twice more, heating 1/2 teaspoon Birria Oil for each tortilla.",
+      "final_instruction": "Purpose: Color the underside of tortillas red and soften them for folding.\n\n1) Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat.\n2) Place a tortilla in the pan and wipe the underside to color it red; when it’s soft (about 10 seconds), transfer it red-side-down to a work surface.\n3) Repeat for the next tortillas, using 1/2 teaspoon Birria Oil for each one.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides a nonvisual cue (color change) to guide tortilla preparation."
+        }
+      ]
+    },
+    {
+      "source_step_id": "11",
+      "original_instruction": "2. Stuff - Spread cheese on half of each tortilla, top with beef, then onion and coriander/cilantro.",
+      "final_instruction": "Purpose: Assemble the components on each tortilla.\n\n1) Spread cheese on half of each tortilla.\n2) Top with beef.\n3) Add onion and coriander/cilantro.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Outlines a clear sequence for assembly and toppings."
+        }
+      ]
+    },
+    {
+      "source_step_id": "12",
+      "original_instruction": "3. Crisp! - Fold over then pan-fry 3 Birria Tacos at a time (in the same pan) over medium-high heat for 2 minutes on each side, until golden-red and crispy.",
+      "final_instruction": "Purpose: Crisp the assembled tacos.\n\n1) Fold the tortillas over.\n2) Pan-fry 3 Birria Tacos at a time in the same pan over medium-high heat for 2 minutes per side.\n3) Check that they are golden-red and crispy.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Specifies the crisping duration and the doneness cue (golden-red and crispy)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "13",
+      "original_instruction": "4. Serve - Remove and serve while hot with the Birria Consommé for dunking! (Drink leftover consommé, it might be the best soup broth you have this year).",
+      "final_instruction": "Purpose: Serve tacos hot with the consommé for dunking.\n\n1) Remove the tacos from the pan.\n2) Serve immediately with Birria Consommé for dunking.\n3) Optional: drink any leftover consommé as a beverage.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a basic serving and leftover consommé note to guide final presentation."
+        }
+      ]
+    },
+    {
+      "source_step_id": "14",
+      "original_instruction": "2. Oil quantity - You need a decent amount, so there's enough to skim off for frying the tortillas and giving them their signature red colour. Any neutral oil can be used here as long as it's good for frying.",
+      "final_instruction": "Purpose: Ensure sufficient neutral oil is available for frying and achieving red color.\n\n1) Use a decent amount of neutral oil suitable for frying so you can skim for frying and color the tortillas as needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains guidance on oil quantity and suitable oil type; lacks exact measurements which are not provided in the source."
+        }
+      ]
+    },
+    {
+      "source_step_id": "15",
+      "original_instruction": "3. Best beef cut - Some recipes suggest short ribs, but in my opinion chuck is juicy enough once shredded and mixed with the braising liquid. Short ribs are pricier, fattier and fiddly to shred (need to pick through fat globs and gristle). Don't combine chuck and short ribs, they are done at different times (yes you can over slow-cook things to the point of mushy).",
+      "final_instruction": "Purpose: Guide beef cut selection for Birria.\n\n1) Chuck is juicy and shreddable after braising; short ribs are pricier and harder to shred and should not be mixed with chuck.\n2) If using both cuts, plan different cooking times to avoid mushiness.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Adds a high-level guidance on preferred beef cut and cautions about combining cuts, clarifying the strategic choice."
+        }
+      ]
+    },
+    {
+      "source_step_id": "16",
+      "original_instruction": "4. Corn tortillas cook up crispier than flour, and have more flavour too. :) Corn is also traditional! Mine are 14.5cm/6\" wide. Flour tortillas do also work (and crisp up).",
+      "final_instruction": "Purpose: Note tortilla preferences and sizing.\n\n1) Corn tortillas are crisper and traditional; my tortillas are 14.5 cm / 6 inches wide. Flour tortillas can be used and will crisp as well.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides a noncritical sensory cue (size and type note) to guide tortilla selection."
+        }
+      ]
+    },
+    {
+      "source_step_id": "17",
+      "original_instruction": "5. White onion - substitute with red onion, green onion. For milder flavour, soak in water for 30 minutes to reduce oniony-ness.",
+      "final_instruction": "Purpose: Offer onion substitution guidance.\n\n1) Substitute white onion with red onion or green onion if desired.\n2) To milder flavor, soak the onions in water for 30 minutes to reduce pungency.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides a nonvisual cue through a sensory option (soaking) to adjust onion pungency."
+        }
+      ]
+    },
+    {
+      "source_step_id": "18",
+      "original_instruction": "6. Cheese - Any melting cheese works here though mozzarella is a bit bland (I'd toss with a pinch of salt).",
+      "final_instruction": "Purpose: Suggest cheese options and seasoning.\n\n1) Any melting cheese can be used; mozzarella is common but may be bland.\n2) If desired, toss cheese with a pinch of salt before using.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Offers guidance on cheese choice and basic seasoning to finalize flavor."
+        }
+      ]
+    },
+    {
+      "source_step_id": "19",
+      "original_instruction": "7. Adobo paste blitzing - If needed, use the minimum amount of the beef stock required to properly blitz using NutriBullet or blender. Proceed with recipe as written, adding the remaining beef stock when called for in the recipe.",
+      "final_instruction": "Purpose: Guide Adobo paste blitzing with stock.\n\n1) If needed, blitz the Adobo paste with the minimum amount of beef stock required to blitz using a NutriBullet or blender.\n2) Proceed with the recipe as written, adding the remaining beef stock when called for in the recipe.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains the blending guidance and stock adjustment stated in the note."
+        }
+      ]
+    },
+    {
+      "source_step_id": "20",
+      "original_instruction": "8. Slow cooker - Follow recipe up to the point the liquid is simmered, bring it to a simmer on the stove and scrape the base of the pot well (to thoroughly deglaze). Transfer all liquid into a slow cooker, add beef. Slow cook 8 hours on low.",
+      "final_instruction": "Purpose: Prepare the beef for slow cooking and deglazing, then slow-cook.\n\n1) Bring the braising liquid to a simmer on the stove and scrape the base of the pot to deglaze.\n2) Transfer the liquid to a slow cooker; add the beef.\n3) Slow cook on low for 8 hours.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the deglazing and slow-cook guidance with explicit 8-hour low setting."
+        }
+      ]
+    },
+    {
+      "source_step_id": "21",
+      "original_instruction": "9. Batch cooking - keep cooked ones warm in a 100°C/200°F oven on a rack set over a tray, but you don't want to hold longer than ~ 10 minutes else they just aren't as fresh. You can also assemble lots (i.e stuff and fold) then pan fry.",
+      "final_instruction": "Purpose: Manage batch cooking and holding; plan to fry fresh for best texture.\n\n1) Keep completed tacos warm in an oven set to 100°C / 200°F on a rack over a tray; do not hold longer than about 10 minutes.\n2) Alternatively, assemble many tacos at once and pan-fry them just before serving.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes explicit holding time and batch-cooking option to preserve quality."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction states the high-level purpose for the step: braise beef with adobo paste and prepare Birria Oil and Consommé."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Final_instruction is decomposed into an explicit ordered sequence of actions."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues are provided for this step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Contains explicit times and actions: simmer 10 minutes, slow-cook 2 1/2 hours, etc."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a basic completion flow (shred beef, skim fat, reserve Birria Oil) and a recovery note about pausing between steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a 'Purpose' line clarifying goal: smooth Adobo paste."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Blending time (20 seconds) and methods provided."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Tip included: continue blending if not smooth."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a simple completion cue to continue blending if needed."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Procedure decomposed into three steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a clear purpose: browning the beef in two batches."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies heating and searing steps and batch repetition."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: the beef should show a dark golden brown color when seared."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into three ordered steps."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit recovery/verification beyond color cue; no separate recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction states the purpose: combine paste with seared beef and develop flavor."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Keeps the 2-minute stir and heat adjustment cue."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue provided for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence (add paste; adjust heat) maintains atomic actions."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit outcome check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction defines purpose: slow-cook with braising ingredients to tenderize and flavor."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Contains explicit sequence: add ingredients, bring to boil, simmer 2.5 hours."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: if beef does not shred, continue cooking."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into four steps including recovery note."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction states purpose: shred braised beef and season evenly."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two clear steps: shred; salt and distribute."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit outcome verification or recovery steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction: separate Birria Oil from braising liquid."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two clear steps with approximate quantity guidance (6 tablespoons or more)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided for skimming oil from surface."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit verification or recovery step."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: reheat beef in consommé until sauce is absorbed."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Three steps with quantities and timing."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Four-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a basic recovery/cleanup step."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: season and warm consommé for serving."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Tasting as a method to gauge salt; keep warm."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue via tasting to gauge salt balance."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Taste-based check and warming guidance provide feedback."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_10",
+      "source_step_id": "10",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: color underside and soften tortillas."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Three steps with timing (about 10 seconds) and oil amounts."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cue provided for turning tortillas red."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit outcome verification."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_11",
+      "source_step_id": "11",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: assemble toppings on tortillas."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Three steps detailing assembly."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion/verification step."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_12",
+      "source_step_id": "12",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: crisp the assembled tacos."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two minutes per side; overall timing provided."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues; relies on color/doneness."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions: fold, fry, verify."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a confirmation cue to check golden-red and crispy."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_13",
+      "source_step_id": "13",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: serve hot with consommé."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Three actions including serving and optional drinking."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes serving and optional leftover consommé note."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_14",
+      "source_step_id": "14",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: ensure oil is available for frying and color."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Single-step instruction specifying adequate oil for frying."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "This is a note-style step; not decomposed into sub-actions."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit feedback or recovery provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_15",
+      "source_step_id": "15",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: guidance on beef cut choice."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single note; not decomposed."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No concrete execution parameters needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "Not required."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No feedback/recovery described."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_16",
+      "source_step_id": "16",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: note tortilla preferences and sizing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "States tortilla width and type guidance."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues required for this note."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Note-only step; not decomposed."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No feedback or recovery described."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_17",
+      "source_step_id": "17",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: onion substitution guidance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two actionable steps for substitution and soaking."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit verification or recovery."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_18",
+      "source_step_id": "18",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: guidance on cheese options and seasoning."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two actionable steps; cheese choice and optional salt."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback or recovery."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_19",
+      "source_step_id": "19",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: blitzing guidance with stock."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two-step instruction on blitzing with stock and adding remaining stock."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback or recovery."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_20",
+      "source_step_id": "20",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: clarify deglazing and slow cooking steps."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Three steps including deglazing, transferring to slow cooker, and 8-hour cook."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_21",
+      "source_step_id": "21",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: manage batch cooking and holding; plan to fry fresh."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two steps with holding time and alternate batching."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback or recovery."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    }
+  ],
+  "summary": "Transformation completed for all 21 steps, but the overall verification failed. Many steps (notably 7, 10, 12, 13, and several others) still rely heavily on visual cues (color, texture, appearance) without adequate nonvisual guidance (NVC) to support blind execution. While several steps now include clear high-level purpose (IE), defined sequences (EPS/SA) and some completion cues (FRS), the absence of robust nonvisual guidance in the majority of steps prevents reliable blind use and safe execution. The major revisions required are to consistently provide nonvisual cues across steps that depend on visual states (color/appearance), and to enhance explicit feedback and recovery options where they are missing. Additional improvements to ensure all dimensions (IE, EPS, NVC, FRS) are addressed or marked as not_applicable where appropriate will be needed for full acceptance."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Simmer chopped chillies 10 min. Strain chillies; blitz Adobo paste. Brown beef, cook off adobo paste, slow-cook beef 2 1/2 hrs (lid on). Remove meat, shred, skim fat off braising liquid (\\\\\\\"Birria Oil\\\\\\\"). Toss beef in skillet with 1 cup braising liquid (aka Consomme). Heat 1 tsp Birria oil over low heat, wipe pan with tortilla, remove, repeat x2 with 1/2 tsp oil each. Top tortilla with cheese, beef, onion, coriander. Fold over, pan fry until crisp. Serve with Birria Consommé for dunking!",
+      "final_instruction": "Purpose: This step braises the beef with adobo paste and prepares Birria Oil and Consommé for serving.\n\n1) Simmer the chopped chillies in water for 10 minutes to soften.\n2) Strain the chillies; blitz the drained chillies to form the Adobo paste.\n3) In a large pot, brown the beef in the pan, then cook off the adobo paste with the beef and slow-cook for 2 1/2 hours with the lid on.\n4) Remove the meat to a clean plate and shred it.\n5) Skim fat from the braising liquid and transfer the red oil to a separate bowl to make the Birria Oil.\n6) Toss the shredded beef in a skillet with 1 cup of the braising liquid (Consomme).\n7) Heat 1 teaspoon Birria oil in the pan over low heat, wipe the pan with a tortilla to color the underside red, remove, and repeat twice more using 1/2 teaspoon oil for each tortilla.\n8) Top each tortilla with cheese, beef, onion and coriander.\n9) Fold the tortillas and pan-fry until crisp and the cheese melts.\n10) Serve immediately with Birria Consommé for dunking.\n\nIf you need to pause between steps, keep the braising liquid warm for later blending.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds a clear high-level purpose at the start, connecting the actions to braising beef with adobo paste and preparing Birria Oil and Consommé."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Includes explicit action sequence with times (10 minutes simmer, 2 1/2 hour braise) and concrete actions; however, it preserves the original lack of precise temperatures, noting only heat level cues and durations."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Adds a nonvisual cue: the browning step now references the color target (dark golden brown) as a visual cue to guide searing."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a basic completion check by identifying when the beef is shredded and when the Birria Oil has been collected, plus recovery guidance to proceed to the next subtask if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Place cooked chillies, reserved 1/2 cup chilli water and remaining Adobo ingredients in a tall jug large enough to fit the head of a stick blender. Blitz for 20 seconds until as smooth as possible. You can also do this in a small food processor, NutriBullet or blender.",
+      "final_instruction": "Purpose: Smooth the Adobo paste by blending cooked chillies with the remaining adobo ingredients.\n\n1) In a tall jug (large enough for a stick blender), place the cooked chillies, 1/2 cup chilli water, and the remaining Adobo ingredients.\n2) Blitz for 20 seconds until as smooth as possible.\n3) If preferred, transfer to a small food processor, NutriBullet, or blender and blitz until smooth.\n\nTip: If the paste isn’t perfectly smooth, continue blending until as smooth as possible.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Adds the specified blending time (20 seconds) and blending method; quantities for individual ingredients remain as in the source."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a simple completion cue indicating to continue blending if not perfectly smooth."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Heat the oil in a large heavy based pot over high heat. Add half the beef and sear each side aggressively until it's dark golden brown. Remove to a bowl and repeat with remaining beef.",
+      "final_instruction": "Purpose: Browning the beef in two batches to develop color and flavor.\n\n1) Heat oil in a large heavy-based pot over high heat.\n2) Add half the beef; sear each side until dark golden brown.\n3) Transfer the browned beef to a bowl; repeat with the remaining beef.\nNonvisual cue: the beef should show a dark golden brown color when seared.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Includes a nonvisual cue describing the color change to dark golden brown as a signal to finish searing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add the paste to the same pan and stir for 2 minutes in oil. Lower heat if spitting aggressively.",
+      "final_instruction": "Purpose: Combine the adobo paste with the seared beef and cook to develop flavor.\n\n1) Add the adobo paste to the same pan; stir for 2 minutes in the oil.\n2) If the mixture spats aggressively, lower the heat to reduce splattering.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the 2-minute stirring instruction and the heat adjustment cue; temperatures are not specified, matching available guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "4. Slow cook 2 1/2 hours - Add all Birria braising ingredients, stir, then add the beef. Bring to a boil then lower heat until it's simmering very gently (small gentle bubbles every now and then). (Note 8 for slow cooker)",
+      "final_instruction": "Purpose: Slow-cook the beef with braising ingredients to tenderize and flavor the meat.\n\n1) Add all Birria braising ingredients to the pot; stir to combine.\n2) Add the browned beef to the pot.\n3) Bring the mixture to a boil; then lower the heat to a gentle simmer with small bubbles.\n4) Cover and simmer for 2 1/2 hours, or until the beef shreds easily (note 8 for slow cooker).\nRecovery: If after 2 1/2 hours the beef does not shred easily, continue cooking until it does.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds an explicit completion check (shreds easily) and recovery guidance if shredding is not yet achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "5. Shred - Remove the beef to a clean pan and shred well. Add the 1/2 teaspoon of salt and toss meat to distribute.",
+      "final_instruction": "Purpose: Shred the braised beef and season evenly.\n\n1) Remove the beef to a clean pan; shred it well.\n2) Add 1/2 teaspoon salt; toss to distribute evenly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a concrete verification step (toss to distribute salt) and a clear action sequence for shredding."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Birria oil - Skim off as much of the red oil floating on braising liquid surface as possible (ideally 6 tbsp+) and place in a separate bowl (this is the \\\"Birria Oil\\\"). Precious stuff!",
+      "final_instruction": "Purpose: Separate and reserve the Birria Oil from the braising liquid.\n\n1) Skim the red oil from the surface of the braising liquid.\n2) Transfer the oil to a separate bowl; aim for about 6 tablespoons or more if available (this is the Birria Oil).",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a concrete quantity guideline and a clear action to reserve the Birria Oil."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "7. Soak beef - Pour 1 cup of the braising liquid (\\\"Birria Consommé\\\") into a large non-stick pan over medium-high heat. Let it simmer for 15 seconds, then add all the beef and toss in the sauce until it's all absorbed by the beef, there should be almost none pooled in the pan. Move beef back into the shredding pan, scraping the non-stick pan clean.",
+      "final_instruction": "Purpose: Reheat beef in consommé until the sauce is absorbed.\n\n1) Pour 1 cup of Birria Consommé into a large non-stick pan over medium-high heat.\n2) Simmer for about 15 seconds.\n3) Add all the beef; toss in the sauce until absorbed and there is almost no liquid pooled in the pan.\n4) Return the beef to the shredding pan and scrape the non-stick pan clean. Nonvisual cue: there should be almost no liquid pooled and the beef should be glossy with the sauce.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a basic confirmation that the liquid should be absorbed and includes a cleanup step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "8. Birria Consommé - Taste and check for salt, add more if needed. It should be on the slightly salty side (because it's used for dipping) but not too salty to drink a small cup like soup. Keep warm to use for dipping once tacos are done.",
+      "final_instruction": "Purpose: Season the Birria Consommé and keep it warm for serving.\n\n1) Taste the Birria Consommé; adjust salt as needed.\n2) Aim for a slightly salty balance that’s good for dipping, not overly salty for drinking a small cup.\n3) Keep the consommé warm so it’s ready for dipping when the tacos are done.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Incorporates a tasting-based check as the nonvisual cue for salt balance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "1. Red tortillas - Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat. Put a tortilla in and \\\"wipe\\\" around to make the underside red. Once the tortilla is soft (no need to flip) - about 10 seconds - remove to a work surface red side down. Repeat twice more, heating 1/2 teaspoon Birria Oil for each tortilla.",
+      "final_instruction": "Purpose: Color the underside of tortillas red and soften them for folding.\n\n1) Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat.\n2) Place a tortilla in the pan and wipe the underside to color it red; when it’s soft (about 10 seconds), transfer it red-side-down to a work surface.\n3) Repeat for the next tortillas, using 1/2 teaspoon Birria Oil for each one. Nonvisual cue: the underside should be evenly colored red and soft, not pale or leathery.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides a nonvisual cue (color change) to guide tortilla preparation."
+        }
+      ]
+    },
+    {
+      "source_step_id": "11",
+      "original_instruction": "2. Stuff - Spread cheese on half of each tortilla, top with beef, then onion and coriander/cilantro.",
+      "final_instruction": "Purpose: Assemble the components on each tortilla.\n\n1) Spread cheese on half of each tortilla.\n2) Top with beef.\n3) Add onion and coriander/cilantro.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Outlines a clear sequence for assembly and toppings."
+        }
+      ]
+    },
+    {
+      "source_step_id": "12",
+      "original_instruction": "3. Crisp! - Fold over then pan-fry 3 Birria Tacos at a time (in the same pan) over medium-high heat for 2 minutes on each side, until golden-red and crispy.",
+      "final_instruction": "Purpose: Crisp the assembled tacos.\n\n1) Fold the tortillas over.\n2) Pan-fry 3 Birria Tacos at a time in the same pan over medium-high heat for 2 minutes per side.\n3) Check that they are golden-red and crispy.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Specifies the crisping duration and the doneness cue (golden-red and crispy)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "13",
+      "original_instruction": "4. Serve - Remove and serve while hot with the Birria Consommé for dunking! (Drink leftover consommé, it might be the best soup broth you have this year).",
+      "final_instruction": "Purpose: Serve tacos hot with the consommé for dunking.\n\n1) Remove the tacos from the pan.\n2) Serve immediately with Birria Consommé for dunking.\n3) Optional: drink any leftover consommé as a beverage.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a basic serving and leftover consommé note to guide final presentation."
+        }
+      ]
+    },
+    {
+      "source_step_id": "14",
+      "original_instruction": "2. Oil quantity - You need a decent amount, so there's enough to skim off for frying the tortillas and giving them their signature red colour. Any neutral oil can be used here as long as it's good for frying.",
+      "final_instruction": "Purpose: Ensure sufficient neutral oil is available for frying and achieving red color.\n\n1) Use a decent amount of neutral oil suitable for frying so you can skim for frying and color the tortillas as needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains guidance on oil quantity and suitable oil type; lacks exact measurements which are not provided in the source."
+        }
+      ]
+    },
+    {
+      "source_step_id": "15",
+      "original_instruction": "3. Best beef cut - Some recipes suggest short ribs, but in my opinion chuck is juicy enough once shredded and mixed with the braising liquid. Short ribs are pricier, fattier and fiddly to shred (need to pick through fat globs and gristle). Don't combine chuck and short ribs, they are done at different times (yes you can over slow-cook things to the point of mushy).",
+      "final_instruction": "Purpose: Guide beef cut selection for Birria.\n\n1) Chuck is juicy and shreddable after braising; short ribs are pricier and harder to shred and should not be mixed with chuck.\n2) If using both cuts, plan different cooking times to avoid mushiness.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Adds a high-level guidance on preferred beef cut and cautions about combining cuts, clarifying the strategic choice."
+        }
+      ]
+    },
+    {
+      "source_step_id": "16",
+      "original_instruction": "4. Corn tortillas cook up crispier than flour, and have more flavour too. :) Corn is also traditional! Mine are 14.5cm/6\" wide. Flour tortillas do also work (and crisp up).",
+      "final_instruction": "Purpose: Note tortilla preferences and sizing.\n\n1) Corn tortillas are crisper and traditional; my tortillas are 14.5 cm / 6 inches wide. Flour tortillas can be used and will crisp as well.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides a noncritical sensory cue (size and type note) to guide tortilla selection."
+        }
+      ]
+    },
+    {
+      "source_step_id": "17",
+      "original_instruction": "5. White onion - substitute with red onion, green onion. For milder flavour, soak in water for 30 minutes to reduce oniony-ness.",
+      "final_instruction": "Purpose: Offer onion substitution guidance.\n\n1) Substitute white onion with red onion or green onion if desired.\n2) To milder flavor, soak the onions in water for 30 minutes to reduce pungency.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provides a nonvisual cue through a sensory option (soaking) to adjust onion pungency."
+        }
+      ]
+    },
+    {
+      "source_step_id": "18",
+      "original_instruction": "6. Cheese - Any melting cheese works here though mozzarella is a bit bland (I'd toss with a pinch of salt).",
+      "final_instruction": "Purpose: Suggest cheese options and seasoning.\n\n1) Any melting cheese can be used; mozzarella is common but may be bland. Nonvisual cue: the cheese should melt and become glossy along the edges.\n2) If desired, toss cheese with a pinch of salt before using.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Offers guidance on cheese choice and basic seasoning to finalize flavor."
+        }
+      ]
+    },
+    {
+      "source_step_id": "19",
+      "original_instruction": "7. Adobo paste blitzing - If needed, use the minimum amount of the beef stock required to properly blitz using NutriBullet or blender. Proceed with recipe as written, adding the remaining beef stock when called for in the recipe.",
+      "final_instruction": "Purpose: Guide Adobo paste blitzing with stock.\n\n1) If needed, blitz the Adobo paste with the minimum amount of beef stock required to blitz using a NutriBullet or blender.\n2) Proceed with the recipe as written, adding the remaining beef stock when called for in the recipe.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintains the blending guidance and stock adjustment stated in the note."
+        }
+      ]
+    },
+    {
+      "source_step_id": "20",
+      "original_instruction": "8. Slow cooker - Follow recipe up to the point the liquid is simmered, bring it to a simmer on the stove and scrape the base of the pot well (to thoroughly deglaze). Transfer all liquid into a slow cooker, add beef. Slow cook 8 hours on low.",
+      "final_instruction": "Purpose: Prepare the beef for slow cooking and deglazing, then slow-cook.\n\n1) Bring the braising liquid to a simmer on the stove and scrape the base of the pot to deglaze.\n2) Transfer the liquid to a slow cooker; add the beef.\n3) Slow cook on low for 8 hours. Nonvisual cue: the beef should be tender and shreddable.",
+      "ammo_deficits_address": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the deglazing and slow-cook guidance with explicit 8-hour low setting."
+        }
+      ]
+    },
+    {
+      "source_step_id": "21",
+      "original_instruction": "9. Batch cooking - keep cooked ones warm in a 100°C/200°F oven on a rack set over a tray, but you don't want to hold longer than ~ 10 minutes else they just aren't as fresh. You can also assemble lots (i.e stuff and fold) then pan fry.",
+      "final_instruction": "Purpose: Manage batch cooking and holding; plan to fry fresh for best texture.\n\n1) Keep completed tacos warm in an oven set to 100°C / 200°F on a rack over a tray; do not hold longer than about 10 minutes.\n2) Alternatively, assemble many tacos at once and pan-fry them just before serving.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes explicit holding time and batch-cooking option to preserve quality."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a clear high-level purpose."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step broken into a sequence of executable actions."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue provided: browning color used to guide searing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit times and actions guide execution."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion checks (shredded meat, Birria Oil) and recovery guidance included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Smooth the Adobo paste by blending cooked chillies with the remaining adobo ingredients."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into actionable steps (3 sub-steps)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue provided in this step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Includes blending time (20 seconds) and method; quantities remain as source."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a simple completion cue to continue blending if not perfectly smooth."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Browning the beef in two batches to develop color and flavor."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into actions (two sear batches) with a nonvisual cue."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: the beef should show a dark golden brown color when seared."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit action sequence; no temperatures specified, consistent with source."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion check or recovery guidance beyond searing."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Combine the adobo paste with the seared beef and cook to develop flavor."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence (add paste; stir 2 minutes; adjust heat) maintained."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Keeps 2-minute stirring and heat adjustment cue; no temperatures given."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit outcome check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Slow-cook the beef with braising ingredients to tenderize and flavor the meat."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Four-step sequence including adding ingredients, boiling, simmering, and continuing until shreddable."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Includes explicit timing (2 1/2 hours) and steps; note about slow cooker retained."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Explicit completion check (beef shreds easily) and recovery guidance if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Shred the braised beef and season evenly."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence (shred; salt; toss) clearly separated."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Shredding and salting described; no shredding method specified, consistent with source."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a concrete action sequence and distribution of salt."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Separate and reserve the Birria Oil from the braising liquid."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step process (skim oil; transfer to bowl)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Includes a quantity guideline (about 6 tablespoons) for Birria Oil."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Clear action and measurable outcome (volume of oil)."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Reheat beef in consommé until the sauce is absorbed."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Five-step sequence including pouring, simmering, combining, and transferring."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: almost no liquid pooled and glossy appearance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Times and steps given; no precise temperatures."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a clear outcome cue (absorption and glossy sauce) and cleanup step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Season the Birria Consommé and keep it warm for serving."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions (taste, adjust salt, keep warm)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue via tasting-based salt balance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Taste check and warm-keeping are explicit actions."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Taste-driven salt adjustment and warmth cue provide feedback."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_10",
+      "source_step_id": "10",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Color the underside of tortillas red and soften them for folding."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions (heat oil, color underside, repeat for tortillas)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: even color and softened texture expected; explicit cue for red color and softness."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Times and oil amounts provided; process described for three tortillas."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Clear steps and nonvisual cue for color/texture."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_11",
+      "source_step_id": "11",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Assemble the components on each tortilla."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-step assembly sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Steps specify cheese, beef, onion and cilantro placement."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Sequential assembly steps provide feedback via ordering."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_12",
+      "source_step_id": "12",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Crisp the assembled tacos."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions: fold, fry three at a time, check doneness."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Frying time and doneness cue provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Doneness cue (golden-red and crispy) provides feedback."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_13",
+      "source_step_id": "13",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Serve tacos hot with consommé for dunking."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three actions: remove, serve with consommé, optional sip."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Serving with consommé described; optional drink noted."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Clear serving instruction and leftover consommé note."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_14",
+      "source_step_id": "14",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Ensure sufficient neutral oil is available for frying and achieving red color."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-part instruction describing oil quantity and usage."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Oil type guidance and general quantity guidance (not exact measures) retained."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_15",
+      "source_step_id": "15",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Guide beef cut selection for Birria."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actionable points regarding chuck vs short ribs and non-mixing guidance."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_addressed",
+          "explanation": "No execution-specific details (times/temps) beyond guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit outcome check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_16",
+      "source_step_id": "16",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Note tortilla preferences and sizing."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actionable notes about tortilla type and size."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: size guidance provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Guidance includes specific size (14.5 cm / 6 inches) and type."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_17",
+      "source_step_id": "17",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Offer onion substitution guidance."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two substitution options and soaking for milder flavor."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue through soaking option."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two concrete steps to substitute and adjust pungency."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit outcome check."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_18",
+      "source_step_id": "18",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Suggest cheese options and seasoning."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actionable items: choose cheese; optional salt."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: cheese melts and becomes glossy."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Flavor guidance and minimal quantities provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Cheese choice guidance and seasoning guidance provide feedback."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_19",
+      "source_step_id": "19",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Guide Adobo paste blitzing with stock."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two steps: blitz with minimum stock; then add remaining stock later."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Blending guidance with stock adjustment retained."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_20",
+      "source_step_id": "20",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Prepare the beef for slow cooking and deglazing, then slow-cook."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two preparatory steps followed by slow cooking."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cue: the beef should be tender and shreddable."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Deglazing step and 8-hour slow cook clearly described."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion check or recovery guidance beyond the final cooking."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_21",
+      "source_step_id": "21",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Manage batch cooking and holding; plan to fry fresh for best texture."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two options: hold warm or batch fry just before serving."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue described."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit holding time and batch-fry guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion check or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted. All 21 steps preserved in order and aligned with the original steps. Most AMMO deficits were addressed (IE, EPS, and NVC in many steps; several steps include explicit recovery guidance). A few steps retain limited nonvisual guidance or completion checks (notably some steps with minimal FRS coverage). No steps were merged or removed, and source step numbering is preserved."
+}

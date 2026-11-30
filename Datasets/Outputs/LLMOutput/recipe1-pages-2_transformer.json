@@ -1,0 +1,156 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Habitant morbi tristique.Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "nibh tristique. Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    }
+  ]
+}

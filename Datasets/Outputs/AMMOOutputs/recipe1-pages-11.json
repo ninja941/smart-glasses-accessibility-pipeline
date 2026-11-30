@@ -1,0 +1,386 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Grease the baking pan with butter.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (grease) and never states a high-level purpose such as 'prepare the pan for baking.'"
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) grease the baking pan with butter."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: baking pan; butter."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No details on amount of butter or method beyond 'grease with butter'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Tear the bread into chunks, or cut into cubes, and evenly distribute in the pan.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the intended outcome: evenly distribute in the pan."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) tear bread into chunks or cut into cubes; (2) evenly distribute in the pan."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: bread pieces; pan."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Instructions specify tearing/cutting and distributing but do not specify bread size or exact evenness criteria."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery steps."
+            }
+          },
+          "3": {
+            "step_text": "Crack the eggs in a big bowl.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; only the action."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) crack the eggs into a large bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: eggs; large bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantity or number of eggs specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Whisk together using a fork.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit higher-level purpose beyond mixing."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk together the eggs, milk, cream, granulated sugar, brown sugar and vanilla."
+            },
+            "nonvisual_cues": {
+              "n_nv": 7,
+              "n_vis": 0,
+              "cot": "Artifacts: eggs, milk, cream, granulated sugar, brown sugar, vanilla, bowl (and fork implied)."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Combines multiple ingredients; no specifics on quantities or mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Pour evenly over the bread.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the intended outcome: pour evenly over the bread."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) pour evenly over the bread."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: mixture from step 4; bread in pan."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No details on pouring amount or how to judge evenness."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Cover the pan tightly and store in the fridge until needed (overnight preferably).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the intended outcome: store in the fridge until needed."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) cover the pan tightly; (2) store in the fridge overnight."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: pan; lid or cover; fridge."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No temperature guidance; duration implied but not explicit beyond 'overnight'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery guidance."
+            }
+          },
+          "7": {
+            "step_text": "For the topping: Mix the flour, brown sugar, cinnamon, salt and some nutmeg in a separate bowl.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the intended outcome: make the topping by combining ingredients."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) mix flour, brown sugar, cinnamon, salt and nutmeg in a separate bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "Artifacts: flour, brown sugar, cinnamon, salt, nutmeg, bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Quantities not specified; method is mixing but specifics are limited."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "8": {
+            "step_text": "Stir together using a fork.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit higher-level purpose beyond mixing."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) stir together using a fork."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: topping bowl; fork."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No timing or texture cues beyond 'stir together'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "9": {
+            "step_text": "Add the butter and with a pastry cutter, blend.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit higher-level purpose beyond blending ingredients."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add the butter; (2) blend with a pastry cutter."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: butter; pastry cutter; bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No amounts or blending duration described."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "10": {
+            "step_text": "Store in a resealable plastic bag in the fridge.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the intended outcome: store in the fridge in a bag."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) store in a resealable plastic bag in the fridge."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: resealable plastic bag; fridge."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No guidance on temperature or duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential and mostly self-contained, but there are no explicit checkpoints or state indicators between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to pan, bread, topping, and container remain consistent and unambiguous across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.5,
+            "step_atomicity": 0.85
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4692",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5319",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

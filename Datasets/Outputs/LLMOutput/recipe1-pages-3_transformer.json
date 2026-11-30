@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Heat the oven to 160 C",
+      "final_instruction": "Purpose: Preheat the oven to 160 C before baking.\n\n1. Set the oven to 160 C using the oven dial or digital control.\n2. Wait for the oven to reach 160 C. If your oven shows a temperature display or indicator, wait until it shows 160 C or until preheating completes. If no readout is available, rely on the manufacturer’s recommended preheat time for your oven.\n3. When the oven indicates 160 C (or preheating completes), proceed to step 2.\n",
+      " ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds an explicit purpose for preheating to 160 C."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies discrete actions to set and monitor the oven temperature, and notes verification via display/indicator when available."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a basic verification path for reaching 160 C (display/indicator or preheat completion) to support safe progression."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Combine butter, brown sugar, white sugar, egg and vanilla, mix thoroughly using a mixer",
+      "final_instruction": "Purpose: Cream butter and sugars with eggs and vanilla until smooth and well combined.\n\n1. In a mixing bowl, add the butter, brown sugar, white sugar, eggs, and vanilla extract.\n2. Beat with a mixer on medium speed until the mixture is smooth and well combined.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction states the explicit purpose for this step: cream ingredients until smooth."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides explicit ordered actions and specifies mixer use and speed."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Step is organized into two clear, sequential actions (ingredient combination, then mixing until smooth)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Once combined, add flour and baking soda, mix it again with chocolate bits and a pinch of salt",
+      "final_instruction": "Purpose: Incorporate dry ingredients and fold in chocolate and salt to form cookie dough.\n\n1. Add flour and baking soda to the creamed mixture.\n2. Mix on low speed until the dry ingredients are just combined.\n3. Fold in chopped chocolate and a pinch of salt until evenly distributed.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction defines explicit dough-forming purpose."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit steps for adding dry ingredients and folding in chocolate and salt with defined mixing guidance."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "The step is expressed as three ordered actions instead of a single vague instruction."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Take a scoop of dough, spread it across the trays, make sure it has enough spaces in between",
+      "final_instruction": "Purpose: Portion dough on trays with adequate spacing for spreading.\n\n1. Use a scoop or spoon to portion dough and place it on prepared baking trays.\n2. Space portions evenly apart on each tray.\n3. If needed, adjust placement to maintain even spacing between portions.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clearly states the intended outcome: portioning with spacing."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit actions and spacing guidance (no vague language)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Step is broken into three ordered actions for clarity."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Bake for 10-15 minutes until the edge is crispy",
+      "final_instruction": "Purpose: Bake cookies until edges are crispy and centers set.\n\n1. Place trays in the preheated oven.\n2. Bake for 10-15 minutes.\n3. Remove cookies from the oven when the edges are crispy and the centers appear set.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit baking objective and completion criteria."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides explicit actions (place trays, bake duration, removal criteria) for the baking phase."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Let cool for at least 10 minutes on cooling rack",
+      "final_instruction": "Purpose: Allow cookies to cool before handling or serving.\n\n1. Transfer cookies to a cooling rack.\n2. Let the cookies cool for at least 10 minutes before handling or serving.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit cooling purpose."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies a clear duration and cooling setup (cooling rack)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a clear completion criterion (cool for at least 10 minutes)."
+        }
+      ]
+    }
+  ]
+}

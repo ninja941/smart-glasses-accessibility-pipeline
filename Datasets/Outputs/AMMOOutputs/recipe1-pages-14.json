@@ -1,0 +1,169 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Sauté the olive oil, garlic, and onion over medium heat in a large nonstick stockpot or Dutch oven.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (sauté ingredients) and never states a high-level purpose such as 'cook aromatics'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) sauté olive oil, garlic, and onion."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: olive oil bottle, garlic, onion, and the cooking vessel (large nonstick stockpot or Dutch oven). All identifiable nonvisually from text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": " Specifies medium heat and the cookware, but not exact times or temperatures beyond 'medium heat'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Add the celery and fennel and sauté briefly, then add the tomatoes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated (beyond performing the actions)."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add celery and fennel and sauté briefly; (2) add tomatoes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: celery, fennel, tomatoes, cooking vessel. All identifiable nonvisually from text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some detail on actions (brief sauté; then add tomatoes) but no times or quantities."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "3": {
+            "step_text": "Add the broth, chicken, potatoes, and seasonings. Cook at a simmer over medium heat until the chicken is done and the potatoes are tender, about 20-25 minutes.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Cook until chicken is done and potatoes are tender (doneness outcome stated)."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add broth, chicken, potatoes, and seasonings; (2) simmer until done."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: broth, chicken, potatoes, seasonings; heat level (simmer) implied."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Completion condition explicit (chicken done and potatoes tender) with a time window for the simmer (about 20-25 minutes)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if not done within time or if doneness not reached."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential and describe what to do next, but there are no explicit saved states or checkpoints."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and cookware remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.6667,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.3333,
+            "step_atomicity": 0.6667
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5140",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5639",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

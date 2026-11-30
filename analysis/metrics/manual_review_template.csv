@@ -1,0 +1,1825 @@
+recipe_id,source_step_id,source_instruction,final_instruction,factual_source_faithfulness,nonvisual_operability,safety_assessment,primary_issue_type,reviewer_confidence_1_to_5,annotator_id,notes
+15 Minute Sausage Meatballs - RecipeTin Eats,1,Brown meatballs for 3-4 minutes.,"Purpose: Browning meatballs develops color and flavor to start the sauce-building process.
+Identify: a large non-stick pan, cooking oil, and the meatballs.
+Actions:
+1) Heat a small amount of cooking oil in the large non-stick pan over high heat until shimmering.
+2) Add the meatballs to the pan and cook, stirring or turning occasionally, for 3-4 minutes until the exterior is browned.
+3) Confirm exterior browning has begun; if after 4 minutes the outside is not browned, continue cooking in 1-2 minute increments while stirring to brown all sides.
+Nonvisual cues:
+- Listen for steady sizzling and smell of browning meat; the surface should feel firmer to the touch with a utensil when adequately browned.
+Recovery:
+If browning does not proceed, pause and reheat briefly or adjust heat to maintain active sizzling without burning.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,2,Add garlic and cook for last 15 seconds.,"Purpose: Infuse the dish with garlic flavor late in the browning stage.
+Identify: garlic cloves (finely chopped) and the pan with meatballs.
+Actions:
+1) Add the chopped garlic to the pan with the meatballs.
+2) Stir and cook for the remaining 15 seconds until the garlic is just fragrant and lightly golden, taking care not to burn.
+Nonvisual cues:
+- Listen for a brief, steady sizzle and a rising garlic aroma; avoid letting the garlic turn very dark or burnt.
+Recovery:
+If the garlic begins to brown too quickly, reduce heat slightly and continue stirring until just golden.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,3,Reduce stock by half and simmer for 1 minute.,"Purpose: Intensify the sauce by reducing the stock.
+Identify: stock already in the pan from earlier steps and the pan containing the meatball mixture.
+Actions:
+1) Bring the liquid in the pan to a gentle simmer.
+2) Continue simmering until the stock reduces by about half, which should take approximately 1 minute.
+Nonvisual cues:
+- Observe smaller, steady bubbles and a thickening appearance of the sauce without relying on color alone.
+Recovery:
+If the liquid does not reduce within 1 minute, continue to simmer in short 30-second increments until the volume is reduced by half.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,4,Add the remaining ingredients and simmer for 4 minutes.,"Purpose: Complete the sauce by adding all remaining components and reduce for flavor integration.
+Identify: any remaining ingredients not yet added in earlier steps and the pan with the meatballs and reduced stock.
+Actions:
+1) Add the remaining ingredients from the recipe to the pan.
+2) Simmer the mixture for 4 minutes, maintaining a gentle simmer.
+Nonvisual cues:
+- Expect the sauce to thicken slightly and coat the meat and pasta when ready.
+Recovery:
+If the sauce seems too thin after 4 minutes, continue simmering in 1–2 minute increments until desired consistency is reached.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,5,Serve.,"Purpose: Plate and present the finished dish for eating.
+Identify: bowls or plates and any preferred garnishes.
+Actions:
+1) Divide the meatballs and sauce into bowls or plates for serving.
+2) Serve immediately.
+Nonvisual cues:
+- Aroma of the finished dish should be apparent; portioning should be even across servings.
+Recovery:
+If portions are uneven, redistribute contents with a clean utensil to equalize servings.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,6,Brown meatballs – Heat the oil in a large non-stick pan over high heat.,"Purpose: Prepare the pan and oil for browning by heating the fat to a suitable temperature.
+Identify: oil and a large non-stick pan.
+Actions:
+1) Place the large non-stick pan on the stove.
+2) Add oil to the pan and heat over high heat until it shimmers.
+Recovery:
+If smoking occurs, reduce heat slightly and keep a steady shimmer before continuing.
+Nonvisual cues:
+- Listen for steady sizzle and feel for heat when the pan surface is hot to the touch (with appropriate safety).",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,7,Add the meatballs and stir for 4-5 minutes until lightly browned but still raw inside.,"Purpose: Brown the meatballs evenly while maintaining some interior moisture for finishing in later steps.
+Identify: meatballs and the pan with hot oil.
+Actions:
+1) Add the meatballs to the hot pan.
+2) Stir and cook for 4-5 minutes until the exterior is browned but the inside remains raw.
+Nonvisual cues:
+- Listen for sustained sizzling; the surface should look browned to an observer and feel firmer on the outside when handled with a utensil, while the interior remains soft.
+Recovery:
+If interior is not yet raw, continue cooking in short intervals until exterior browns evenly.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,8,Add garlic and stir for just 15 seconds until light golden.,"Purpose: Briefly enhance aroma by cooking garlic with the meat and oil.
+Identify: garlic and the pan with meat and oil.
+Actions:
+1) Add the garlic to the pan.
+2) Stir for 15 seconds until the garlic is light golden.
+Nonvisual cues:
+- Listen for a short burst of sizzling; rely on a fragrance cue and the brief aroma change rather than color alone.
+Recovery:
+If garlic approaches burning, remove from heat momentarily and resume stirring at a lower heat.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,9,"Add cooked pasta with 1/2 cup of the pasta cooking water into the pan with meatballs. Toss over medium heat for 1 - 2 minutes until the sauce is stuck to the pasta and it's stained red, rather than pooled in the base of the pan. Divide between bowls and enjoy!","Purpose: Combine pasta with meatballs and sauce and emulsify the sauce onto the pasta.
+Identify: cooked pasta, pasta cooking water, and the pan with meatballs.
+Actions:
+1) Add the cooked pasta and 1/2 cup of the pasta cooking water into the pan with the meatballs.
+2) Toss over medium heat for 1-2 minutes until the sauce coats the pasta and is not pooling in the pan.
+3) Divide the mixture between bowls and enjoy.
+Nonvisual cues:
+- The sauce should coat the pasta evenly and cling rather than pooling; listen for a gentle simmer and steady mixing action.
+Recovery:
+If the sauce does not coat the pasta evenly, continue tossing for up to 1 additional minute.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,10,"Sausages - Not all sausages are made equal! Splotchy bits of meat inside typical mean more meat, less fillers (I aim for 80%+ meat, look at the ingredient label). Save the economical uniform pink ones for the weekend fundraiser sausage sizzle. :)","Purpose: Guide sausage selection to optimize meat content and cost for this dish.
+Identify: sausage packages and their labels.
+Actions:
+1) Review sausage meat content on the ingredient label.
+2) Reserve the more economical pink sausages for the weekend fundraiser.
+Nonvisual cues:
+- Note the general appearance and labeling cues on sausage packaging; rely on the label wording rather than color alone.
+Recovery:
+If labels are unclear, choose sausages with higher meat content when possible and adjust later steps accordingly.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,11,"The recipe calls for 700g/1.4lb which might sound like a lot but if you think about making regular meatballs, the default starts with 500g/1lb mince then you add breadcrumbs, egg etc to fill it out. 500g/1lb sausages is a little short to serve 4, and way too much sauce too!","Purpose: Consider scaling quantities to suit servings and sauce balance.
+Identify: the suggested quantity in the recipe and the baseline quantities used for meat and filling ingredients.
+Actions:
+1) Consider adjusting quantities to 700 g rather than 500 g for a typical 4-serving portions, to balance meat content and sauce.
+Nonvisual cues:
+- If you are tracking portions by weight, use a kitchen scale to compare the suggested amounts to the baseline.
+Recovery:
+If you cannot adjust quantities, proceed with the current amounts and adjust later steps to balance sauce quantity as needed.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,12,"Cut so the pieces are uniform in size so they cook up into \""meatballs\"" rather than \""meat-cylinders\"". Don't worry if they get a bit smeary and wonky when you cut, they will self-fix into meatball shapes when cooking!","Purpose: Create evenly sized pieces to ensure uniform cooking and proper meatball formation.
+Identify: the pieces of meat to be cut from sausage filling.
+Actions:
+1) Cut the meat into uniform pieces to promote even cooking and shape into meatballs during cooking.
+2) Do not worry if pieces appear smeary; they will form meatball shapes as they cook.
+Nonvisual cues:
+- Listen for consistent sizzle when the pieces are in the pan and feel uniform in size to ensure even cooking.
+Recovery:
+If pieces are uneven, trim or reshape quickly to approximate uniform size before returning to heat.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,13,"Chicken stock/broth rather than water gives the sauce a flavour boost to compensate for not simmering slowly for 20 minutes. You can substitute with water if you have the time to allow the same to develop flavour! (Very low simmer 20 minutes, return the meatballs in for the last 7 minutes or so).","Purpose: Flavor the sauce by using stock or a long, slow simmer as stated.
+Identify: chicken stock/broth or water and the meatballs in the pan.
+Actions:
+1) Use chicken stock instead of water to make the sauce, if available.
+2) If substituting with water, plan a very low simmer for 20 minutes, then return the meatballs to the pan for the last 7 minutes.
+Nonvisual cues:
+- Maintain a very low simmer when using stock or water as a substitute; expect a gentle, steady bubbling and aroma development.
+Recovery:
+If you cannot sustain a 20-minute simmer, proceed with the stock method and adjust later steps to ensure flavor balance.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,14,"Pro tip: pork sausages are juiciest and fry up the most golden while beef sausages brown more nicely, but gosh this is tasty with good chicken sausages!!","Purpose: Offer guidance on sausage choice to optimize flavor and texture.
+Identify: types of sausages (pork, beef, chicken).
+Actions:
+1) Consider pork sausages for juiciness and golden browning, beef sausages for browning, or use good chicken sausages for a tasty result.
+Nonvisual cues:
+- Use prior experience with sausage types to select the best option available for your dish.
+Recovery:
+If preferred sausages are unavailable, use the best-quality alternative you have and adjust cooking time as needed.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,15,"Passata - Pureed pure tomatoes, sometimes labelled \\""tomato puree\\"" in the US (here's a photo of Mutti tomato passata sold at Walmart). Widely available in Australian shops these days, alongside pasta sauces. Excellent for making thick, smooth sauces without simmering time to break down tomato chunks. More on tomato passata here.","Purpose: Select an appropriate tomato base to achieve a thick, smooth sauce.
+Identify: passata (tomato puree) as the tomato base.
+Actions:
+1) Use passata as the tomato base for the sauce.
+Nonvisual cues:
+- Feel for a smooth, thick sauce consistency as it cooks; this ingredient helps avoid long simmer times.
+Recovery:
+If passata is unavailable, substitute with a different smooth tomato sauce and adjust simmering time accordingly.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,16,"Pan size - If planning to toss with pasta, you will need a very big pan, the one I use is 30cm/12\"" wide, 7cm / 2.5\"" deep. Else, put the drained pasta back into the pasta cooking pot and then pour the meatballs + sauce in to toss.","Purpose: Ensure the pan capacity supports tossing with pasta or provide an alternative pan-transport method.
+Identify: a very large pan (approximately 30 cm/12 inches wide, 7 cm/2.5 inches deep) and the pasta pot.
+Actions:
+1) If planning to toss with pasta, use a very large pan (30 cm/12 in wide, 7 cm/2.5 in deep).
+2) If not tossing with pasta, transfer the drained pasta back to the pasta cooking pot and then add the meatballs and sauce to toss.
+Nonvisual cues:
+- Listen for steady clinking of pasta and sauce movement, and feel for the heft of a large pan when handling.
+Recovery:
+If a large pan is not available, use the pasta pot to toss with the meatballs and sauce instead.",,,,,,,
+15 Minute Sausage Meatballs - RecipeTin Eats,17,"Nutrition per serving assuming 4 servings, meatballs and sauce only. Nutrition for sausages based on the pork British Sausages brand sold at Australian grocery stores. Nutrition: Calories: 371cal | Carbohydrates: 15g | Protein: 28g | Fat: 23g | Saturated Fat: 8g | Polyunsaturated Fat: 4g | Monounsaturated Fat: 15g | Cholesterol: 65mg | Sodium: 1977mg | Potassium: 977mg | Fiber: 3g | Sugar: 8g | Vitamin A: 413IU | Vitamin C: 20mg | Calcium: 96mg | Iron: 4mg","Purpose: Present approximate nutrition per serving for the dish as prepared.
+Identify: the listed nutrition values per serving.
+Actions:
+1) State the nutrition per serving for Calories, Carbohydrates, Protein, Fat, and other listed nutrients as given.
+Nonvisual cues:
+- None required beyond stated values.
+Recovery:
+If nutrition data is unavailable, note that the information is not provided and proceed without figures.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,1,"Preheat oven to 180°C/350°F (160°C fan-forced). Lightly oil spray or butter grease two 38 x 25 cm / 10 x 15"" baking trays that are 2.5 cm / 1"" deep (jelly roll pans). Line with a sheet of baking paper. (Note 6)","Purpose: Prepare the oven and pans for baking the cake layers.
+
+1. Set the oven to 180°C and/or 350°F. If using a fan-forced oven, set to 160°C.
+2. Lightly oil spray or butter grease two baking trays that measure 38 × 25 cm (15 × 10 inches) and are 2.5 cm (1 inch) deep (jelly roll pans).
+3. Line each tray with a sheet of baking paper.
+
+Confirmation and recovery: Confirm the oven is at 180°C/350°F (160°C fan-forced) and that both pans are greased and lined. If the oven does not reach the temperature, wait until it does or resume once it stabilizes. If paper is torn or misaligned, re-line the tray before pouring batter.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,2,"Batter - In a large bowl, whisk together the pumpkin and Wet ingredients. Add the Dry ingredients and whisk well until combined.","Purpose: Combine wet and dry ingredients into a smooth batter.
+
+1. In a large bowl, whisk together the pumpkin and the wet ingredients until smooth.
+2. Add the dry ingredients to the pumpkin mixture and whisk until just combined and smooth, with no large dry pockets remaining.
+
+Nonvisual cues: A smooth, unified batter should form with no visible lumps of dry ingredient.
+
+Recovery: If you see significant lumps after whisking, whisk a little longer until the batter is just combined and smooth. Do not overmix.
+
+Note: Quantities for the pumpkin, wet, and dry components are not provided in this step; proceed with the amounts given elsewhere in the recipe.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,3,Fill trays - Divide the batter between the trays (735g batter each). Spread out to the edges using a spatula then tap the trays on the counter (assertively!) to spread the batter out as evenly as you can.,"Purpose: Evenly distribute batter into prepared pans and level it.
+
+1. Divide the batter evenly between the two pans, aiming for about 735 g per tray.
+2. Use a spatula to spread the batter to the edges of each pan.
+3. Tap each pan firmly on the counter to help level and distribute the batter evenly.
+
+Nonvisual cues: Two pans filled with batter; batter level near the edges; surface may settle after tapping.
+
+Recovery: If batter is uneven after tapping, re-spread to edges and retap gently until even.
+
+Note: The step specifies 735 g per tray; maintain this quantity if possible.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,4,Bake 15 minutes or until a toothpick comes out clean.,"Purpose: Bake the batter until done and the toothpick test indicates doneness.
+
+1. Place the filled pans in the oven and bake for 15 minutes.
+2. Insert a toothpick into the center of a cake; if it comes out clean or with only a few crumbs, the cake is done. If not, bake a few minutes longer and re-test with the toothpick.
+
+Confirmation and recovery: If the toothpick is wet, continue baking in 2–3 minute increments and test again until clean. Do not open the oven too frequently as it can cause uneven baking.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,5,Cool for 10 minutes. Invert onto cooling racks then cool completely (1 hour+) or refrigerate overnight.,"Purpose: Cool the baked layers briefly, then cool fully before assembly; options to refrigerate overnight.
+
+1. Cool the pans on a rack for 10 minutes.
+2. Invert the cakes onto cooling racks to cool completely, at least 1 hour, or refrigerate overnight if desired.
+
+Recovery: If the cake sticks to the pan, run a thin knife around the edge to help release before inverting. If the layers are soft, allow more cooling time before stacking.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,6,"Invert a piece of cake onto a cutting board. Cut in half lengthways. Trim as needed for level, even layers. Cover each piece of cake with its own sheet of baking paper (trimmed to size), with overhang for ease of handling.","Purpose: Split a cooled cake into two even layers and protect the cut pieces for handling.
+
+1. Invert a cake onto a cutting board.
+2. Cut the cake in half lengthwise to form two layers.
+3. Trim each half as needed to create level, even layers.
+4. Cover each piece with its own sheet of baking paper, trimmed to size with an overhang for easy handling.
+
+Recovery: If the cake breaks or doesn’t cut cleanly, re-align pieces and re-trim as needed before proceeding.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,7,Platter - Assemble on the platter you intend to serve it on (moving once assembled is hard / risky).,"Purpose: Position the cake layers on the serving platter for easy serving.
+
+1. Place the first cake layer on the serving platter you will use for serving.
+2. Do not move the assembled cake once all layers are stacked, to avoid shifting or damage.
+
+Recovery: If any layer shifts during assembly, gently adjust by re-positioning the layer(s) on the platter before continuing with frosting and assembly.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,8,"Frosting amounts to use - one-fifth between each layer, and two-fifths for the top and sides.","Purpose: Allocate frosting between layers and for the top/sides.
+
+1. Reserve one-fifth of the frosting for use between each layer.
+2. Reserve two-fifths of the frosting for the top and sides of the cake.
+
+Note: Exact total frosting amount is not specified in this step; use the frosting amount you have prepared.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,9,"Layering - Use the paper to transfer one piece on the cake platter. Spread with one-fifth of the frosting, sprinkle with about 1/4 cup of pecan toffee crumble. Top with another layer of cake (invert using paper, or use 2 long offset spatulas/knives/rulers to handle). Repeat twice more with frosting and pecan crumble.","Purpose: Build the layered cake with frosting and pecan crumble between layers.
+
+1. Use parchment to transfer one cake piece onto the platter.
+2. Spread with one-fifth of the frosting.
+3. Sprinkle with about 1/4 cup pecan toffee crumble.
+4. Top with another cake layer (invert using parchment, or use two long offset spatulas/knives/rulers to lift).
+5. Repeat frosting and crumble between the next two layers.
+6. Repeat frosting and crumble for the final layer between the remaining layers.
+7. Repeat frosting and crumble distribution as needed to complete layering.
+8. Place final layer with frosting between the top and sides.
+9. Prepare for final frosting and crumble application.
+10. Ensure the layers are aligned and stable before proceeding to frost the exterior.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,10,Frost surface - Spread the top and sides with remaining frosting. Sprinkle the surface with remaining pecan crumble.,"Purpose: Finish the cake by smearing frosting on top and sides and applying remaining crumble.
+
+1. Spread the remaining frosting evenly over the top and the sides of the cake.
+2. Sprinkle the remaining pecan crumble over the frosted surfaces.
+
+Recovery: If frosting looks uneven, smooth with a spatula and re-check that crumble is evenly distributed.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,11,"Refrigerate for at least 1 hour (to stabilise a bit) then cut slices to serve! Use extra pecan crumble for serving, if you want (I want!).","Purpose: Allow the cake to stabilise before slicing and serving; optional extra crumble.
+
+1. Refrigerate the cake for at least 1 hour to stabilise.
+2. Cut slices to serve.
+3. If desired, garnish with extra pecan crumble for serving.
+
+Recovery: If the cake is too soft after refrigeration, wait a bit longer or chill briefly again before slicing.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,12,Toast nuts - Preheat the oven to 180°C/350°F (160°C fan-forced). Spread the nuts on a tray and roast for 10 minutes. Remove and let cool for at least 5 minutes.,"Purpose: Toast pecans to enhance flavor and aroma before adding to the toffee crumble.
+
+1. Preheat the oven to 180°C/350°F (160°C fan-forced).
+2. Spread the pecans on a tray in a single layer.
+3. Roast for 10 minutes, then remove from the oven and let cool for at least 5 minutes before using.
+
+Recovery: If pecans appear to burn or brown too quickly, reduce oven time and check earlier on next attempt.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,13,"Toffee - Spread the sugar in a large saucepan over medium low heat. Leave it until you see the edges melting into a clear sugar syrup, then use a chopstick to stir every now and then to encourage the sugar to fully melt. Once it turns pale golden, remove from heat (it will go more golden in the next step).","Purpose: Melt sugar to a pale golden toffee base.
+
+1. Place sugar in a large saucepan and set the heat to medium-low.
+2. Let the edges melt and gradually form a clear syrup; stir occasionally with a chopstick to encourage melting.
+3. When the sugar turns pale golden, remove the saucepan from heat.
+
+Note: The sugar will darken further in the next step.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,14,"Add the pecans and salt into the toffee. Use a rubber spatula to quickly coat. Spread onto a baking paper lined tray as best you can before the toffee starts to firm up (don't worry if you can't though, we're chopping it up).","Purpose: Coat toffee with pecans and salt and spread thinly to set.
+
+1. Add the pecans and salt to the hot toffee and quickly coat with a rubber spatula.
+2. Spread the coated toffee onto a baking paper–lined tray as evenly as possible before it firms up; it’s okay if the sheet doesn’t lie perfectly flat because it will be chopped later.
+
+Recovery: If the toffee begins to firm before spreading is complete, continue spreading as best as possible and proceed to cooling and chopping.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,15,Cool for an hour until the toffee hardens. Break into large chunks then use a knife to chop it into small pieces and toffee pecan dust (this is really nice!). Set aside until required.,"Purpose: Cool toffee until solid, then break into pieces and mince into dust for topping.
+
+1. Cool the toffee for about 1 hour until it hardens.
+2. Break the hardened toffee into large chunks.
+3. Chop the chunks into small pieces and into a fine dust.
+4. Set aside until it is needed for the recipe.
+
+Recovery: If the toffee stays soft, return to a cooler area or re-cool briefly before chopping.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,16,Place the cream cheese and butter in a bowl. Beat for 2 minutes on medium high until smooth and fluffy. Use the paddle attachment if using a stand mixer.,"Purpose: Create a smooth, fluffy cream cheese frosting base.
+
+1. Place the cream cheese and butter in a mixing bowl.
+2. Beat on medium-high for 2 minutes until smooth and fluffy.
+3. If using a stand mixer, attach the paddle attachment before beating.
+
+Recovery: If the mixture looks curdled, stop and scrape the sides; reassess texture and continue beating until smooth.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,17,"Add the icing sugar in 3 batches, starting the beater on low after each addition, to avoid a snowstorm. Scrape down the sides as needed. Once the icing sugar is mixed in, add the vanilla and salt. Turn the beater up to high and beat for 1 minute.","Purpose: Incorporate icing sugar gradually and finish with vanilla, salt, and a final beat.
+
+1. Add icing sugar in three batches; after each addition, start the beater on low.
+2. Scrape down the sides as needed.
+3. After all sugar is incorporated, add the vanilla and salt.
+4. Increase the mixer to high and beat for 1 minute.
+
+Recovery: If icing sugar clumps, continue beating and scrape again; ensure the frosting is smooth before use.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,18,"Use immediately, or refrigerate until required, even overnight, though you'll need to bring it back to room temp if it chills and hardens, and give it a good beat to re-fluff.","Purpose: Provide options for frosting usage and re-softening if refrigerated.
+
+1. Use the frosting immediately, or refrigerate until needed (including overnight).
+2. If the frosting chills and hardens, bring it to room temperature and beat again to re-fluff before using.
+
+Recovery: If frosting becomes too stiff after refrigeration, allow more time to soften at room temperature and re-beat until creamy.",,,,,,,
+A Very Big Pumpkin Layer Cake - with toffee pecans and cream cheese frosting - RecipeTin Eats,19,"This can also be made as a tall 3 or 4 layer 20cm/8"" or 23"" cake, in either 3 pans or 2 pans (then cut each in half). The bake time will vary, just check with a toothpick:
+- 3 x 20cm/8"" pans - 20 to 22 minutes
+- 3 x 23cm/9"" pans - 18 to 20 minutes
+- 2 x 20cm/8"" pans - 30 to 35 minutes
+- 2 x 23cm/9"" pans - 25 to 30 minutes","Purpose: Provide alternative pan configurations and bake times for a taller, multi-layer cake.
+
+1. If using 3 pans of 20 cm (8"") diameter, bake 20–22 minutes.
+2. If using 3 pans of 23 cm (9"") diameter, bake 18–20 minutes.
+3. If using 2 pans of 20 cm (8"") diameter, bake 30–35 minutes.
+4. If using 2 pans of 23 cm (9"") diameter, bake 25–30 minutes.
+
+Doneness check: Use a toothpick to test doneness in the center of a cake layer; bake further if the toothpick comes out with wet batter.",,,,,,,
+Bang Bang Sauce - RecipeTin Eats,1,Mix ingredients together until smooth.,"Purpose: To make Bang Bang Sauce by combining the three ingredients until smooth.
+
+1. In a bowl, combine 1/2 cup whole-egg mayonnaise, 2 tablespoons sweet chili sauce, and 1 tablespoon Sriracha. Mix until the mixture is smooth and uniform. If the texture is not smooth after initial mixing, continue mixing until smooth.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,1,"Score fat (cut right in), rub meat with 2 tsp salt, and 3 tsp on fat cap. Roast on rack at 140°C/285°F (120°C fan) until the internal temperature is 48°C / 118°F (~70 minutes - 1 1/2 hrs). Rest 30 minutes, brown fat cap quickly under very hot oven grill/broiler (3 min max). Serve immediately!","Purpose: roast the rump cap with salt to a 48°C/118°F internal temperature, rest, brown the fat cap, and serve immediately. Identify the beef rump cap on a rack set over a tray (the beef cut with a thick fat cap). Use a sharp knife to score the fat cap as described and prepare the rack and tray before roasting.
+
+Actions:
+1) Score the fat cap with shallow cuts in a diamond pattern, about 2.5 cm apart, ensuring you cut into fat but not into the meat.
+2) Rub the meat surface with 2 tsp salt.
+3) Rub the fat cap with 3 tsp salt.
+4) Place the beef on a rack set on a tray.
+5) If using, insert an oven-safe meat thermometer into the thickest part of the beef.
+6) Roast in the oven at 140°C/285°F until the internal temperature reaches 48°C/118°F (approximately 70 minutes to 1 1/2 hours).
+7) Remove from the oven and rest for 30 minutes.
+8) During the last minutes of resting (or immediately after), preheat the oven grill/broiler to very high and brown the fat cap quickly for up to 3 minutes.
+9) Serve immediately.
+
+Confirmation and recovery:
+- Verify the internal temperature reached 48°C/118°F before resting. If using a thermometer and the target is not reached within the expected time, continue roasting until the target temperature is achieved before resting and browning.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,2,Preheat the oven to 140°C/285°F (120°C fan-forced).,"Purpose: have the oven at the target roasting temperature before the beef begins cooking. Identify the oven and its temperature setting.
+
+Actions:
+1) Set the oven to 140°C/285°F. If your oven has a fan-forced setting, select 120°C (fan-forced) as indicated.
+
+Confirmation and recovery:
+- Confirm the oven is at 140°C/285°F (or 120°C fan-forced) before proceeding to the roasting actions in Step 1 or Step 7. If the oven cannot reach the temperature, wait and recheck, then retry setting the temperature.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,3,Pat excess moisture off the surface of the rump cap with paper towels.,"Purpose: prepare the rump cap for even cooking by removing surface moisture.
+
+Actions:
+1) Lay the rump cap on a clean surface or board.
+2) Pat the entire surface dry with paper towels until visibly dry and free of surface moisture.
+3) Move to the next step when dry.
+
+Confirmation and recovery:
+- Check that the surface feels dry to the touch and appears free of visible moisture before proceeding. If still damp in any area, pat again until dry.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,4,"Score the fat cap with 2.5cm / 1\\"" diamonds - cut well into the fat but don't cut into the meat. (But not a disaster if you do, unlike pork crackling!)","Purpose: create scoring on the fat cap to aid rendering and flavor development. Identify the fat cap with its texture and the location to score.
+
+Actions:
+1) Score the fat cap with diamonds about 2.5 cm (1 inch) apart, cutting well into fat but stopping before the meat.
+2) Avoid penetrating the meat; stop scoring once you reach the fat-meat boundary.
+
+Confirmation and recovery:
+- Verify scoring pattern is visible on the fat cap and there is no scoring into the meat. If you have inadvertently cut into the meat, continue with the next steps but note the deviation.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,5,Rub salt - Rub the meat surface with 2 teaspoons of the salt and half the pepper (ie underside and sides). Then rub the remaining 3 teaspoons of salt and pepper into the fat cap.,"Purpose: distribute salt and pepper for seasoning across meat and fat cap.
+
+Actions:
+1) Rub the meat surface with 2 tsp salt and half the pepper on the underside and sides.
+2) Rub the remaining 3 tsp salt and pepper into the fat cap.
+
+Confirmation and recovery:
+- Confirm even distribution of salt and pepper between the meat surface and the fat cap before proceeding.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,6,"Place the beef on a rack set on a tray. Insert an oven-safe meat thermometer into the middle of the thickest part of the beef, if using.","Purpose: position the beef for roasting and enable internal temperature monitoring.
+
+Actions:
+1) Place beef on a rack set on a tray.
+2) If using, insert an oven-safe meat thermometer into the thickest part of the beef.
+
+Confirmation and recovery:
+- Confirm the beef is resting securely on the rack and the thermometer (if used) is properly inserted below the surface of the thickest part.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,7,"Roast until the internal temperature is 48°C / 118°F, between 70 to 90 minutes (it varies! Note 3)","Purpose: achieve a target internal temperature for roast beef.
+
+Actions:
+1) Roast until the internal temperature reaches 48°C/118°F.
+2) Expect a range of 70–90 minutes due to variation in thickness and fat cap.
+
+Confirmation and recovery:
+- Check the thermometer reading at the end of the stated window. If the target temperature is not yet reached, continue roasting until 48°C/118°F is achieved before resting.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,8,Remove from the oven and leave on the counter for 30 - 40 minutes to rest (do not cover). The internal temperature will climb to 56°C / 132.8°F which is perfect medium rare. (Note 4 for other doneness),"Purpose: rest the roast so carryover heat elevates internal temperature to a desirable doneness and allows juices to redistribute.
+
+Actions:
+1) Remove the beef from the oven.
+2) Rest on the counter for 30–40 minutes without covering.
+
+Confirmation and recovery:
+- After resting, the beef should reach about 56°C/133°F internal temperature for medium rare. If not, allow additional rest time in 5-minute increments and re-check temperature before proceeding to browning.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,9,"Halfway through the resting time, preheat the oven grill / broiler as high as it will go. Arrange the shelf so the surface of the fat cap will be 12cm / 5\\"" from the heat element.","Purpose: prepare the fat cap for finish browning during the latter part of resting.
+
+Actions:
+1) About halfway through the 30–40 minute rest, preheat the grill/broiler to the highest setting.
+2) Place the rack so the fat-cap surface is 12 cm (5 inches) from the heat element.
+
+Confirmation and recovery:
+- Confirm the fat cap is positioned at the specified distance from heat and the grill/broiler is at maximum heat before proceeding to browning.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,10,"Grill rump cap for 2 - 3 minutes until the fat cap is golden and a bit crisp. Keep a close eye on it, it can burn quickly, and remove after 3 minutes even if not golden enough else you risk a band of overcooked beef.","Purpose: finish the crust by direct-heat browning of the fat cap.
+
+Actions:
+1) Grill the rump cap for 2–3 minutes.
+2) Watch closely and remove after 3 minutes, even if the fat cap is not fully golden, to avoid overcooking the beef.
+
+Confirmation and recovery:
+- Confirm fat cap has a golden, crisp edge. If undercooked after 3 minutes, you may choose to extend very briefly only if you are comfortable with the risk, otherwise stop at 3 minutes as directed.",,,,,,,
+Beef Rump Cap Roast (Picanha) - RecipeTin Eats,11,The beef is ready to serve - there is no need to rest again.,"Purpose: serve the beef after browning without further resting.
+
+Actions:
+1) Cut or slice the beef as desired and serve immediately.
+
+Confirmation and recovery:
+- Confirm the beef is ready to serve and that no additional rest is required before plating.",,,,,,,
+Birria Tacos - RecipeTin Eats,1,"Simmer chopped chillies 10 min. Strain chillies; blitz Adobo paste. Brown beef, cook off adobo paste, slow-cook beef 2 1/2 hrs (lid on). Remove meat, shred, skim fat off braising liquid (\\\""Birria Oil\\\""). Toss beef in skillet with 1 cup braising liquid (aka Consomme). Heat 1 tsp Birria oil over low heat, wipe pan with tortilla, remove, repeat x2 with 1/2 tsp oil each. Top tortilla with cheese, beef, onion, coriander. Fold over, pan fry until crisp. Serve with Birria Consommé for dunking!","Purpose: This step braises the beef with adobo paste and prepares Birria Oil and Consommé for serving.
+
+1) Simmer the chopped chillies in water for 10 minutes to soften.
+2) Strain the chillies; blitz the drained chillies to form the Adobo paste.
+3) In a large pot, brown the beef in the pan, then cook off the adobo paste with the beef and slow-cook for 2 1/2 hours with the lid on.
+4) Remove the meat to a clean plate and shred it.
+5) Skim fat from the braising liquid and transfer the red oil to a separate bowl to make the Birria Oil.
+6) Toss the shredded beef in a skillet with 1 cup of the braising liquid (Consomme).
+7) Heat 1 teaspoon Birria oil in the pan over low heat, wipe the pan with a tortilla to color the underside red, remove, and repeat twice more using 1/2 teaspoon oil for each tortilla.
+8) Top each tortilla with cheese, beef, onion and coriander.
+9) Fold the tortillas and pan-fry until crisp and the cheese melts.
+10) Serve immediately with Birria Consommé for dunking.
+
+If you need to pause between steps, keep the braising liquid warm for later blending.",,,,,,,
+Birria Tacos - RecipeTin Eats,2,"Place cooked chillies, reserved 1/2 cup chilli water and remaining Adobo ingredients in a tall jug large enough to fit the head of a stick blender. Blitz for 20 seconds until as smooth as possible. You can also do this in a small food processor, NutriBullet or blender.","Purpose: Smooth the Adobo paste by blending cooked chillies with the remaining adobo ingredients.
+
+1) In a tall jug (large enough for a stick blender), place the cooked chillies, 1/2 cup chilli water, and the remaining Adobo ingredients.
+2) Blitz for 20 seconds until as smooth as possible.
+3) If preferred, transfer to a small food processor, NutriBullet, or blender and blitz until smooth.
+
+Tip: If the paste isn’t perfectly smooth, continue blending until as smooth as possible.",,,,,,,
+Birria Tacos - RecipeTin Eats,3,Heat the oil in a large heavy based pot over high heat. Add half the beef and sear each side aggressively until it's dark golden brown. Remove to a bowl and repeat with remaining beef.,"Purpose: Browning the beef in two batches to develop color and flavor.
+
+1) Heat oil in a large heavy-based pot over high heat.
+2) Add half the beef; sear each side until dark golden brown.
+3) Transfer the browned beef to a bowl; repeat with the remaining beef.
+Nonvisual cue: the beef should show a dark golden brown color when seared.",,,,,,,
+Birria Tacos - RecipeTin Eats,4,Add the paste to the same pan and stir for 2 minutes in oil. Lower heat if spitting aggressively.,"Purpose: Combine the adobo paste with the seared beef and cook to develop flavor.
+
+1) Add the adobo paste to the same pan; stir for 2 minutes in the oil.
+2) If the mixture spats aggressively, lower the heat to reduce splattering.",,,,,,,
+Birria Tacos - RecipeTin Eats,5,"4. Slow cook 2 1/2 hours - Add all Birria braising ingredients, stir, then add the beef. Bring to a boil then lower heat until it's simmering very gently (small gentle bubbles every now and then). (Note 8 for slow cooker)","Purpose: Slow-cook the beef with braising ingredients to tenderize and flavor the meat.
+
+1) Add all Birria braising ingredients to the pot; stir to combine.
+2) Add the browned beef to the pot.
+3) Bring the mixture to a boil; then lower the heat to a gentle simmer with small bubbles.
+4) Cover and simmer for 2 1/2 hours, or until the beef shreds easily (note 8 for slow cooker).
+Recovery: If after 2 1/2 hours the beef does not shred easily, continue cooking until it does.",,,,,,,
+Birria Tacos - RecipeTin Eats,6,5. Shred - Remove the beef to a clean pan and shred well. Add the 1/2 teaspoon of salt and toss meat to distribute.,"Purpose: Shred the braised beef and season evenly.
+
+1) Remove the beef to a clean pan; shred it well.
+2) Add 1/2 teaspoon salt; toss to distribute evenly.",,,,,,,
+Birria Tacos - RecipeTin Eats,7,"Birria oil - Skim off as much of the red oil floating on braising liquid surface as possible (ideally 6 tbsp+) and place in a separate bowl (this is the \""Birria Oil\""). Precious stuff!","Purpose: Separate and reserve the Birria Oil from the braising liquid.
+
+1) Skim the red oil from the surface of the braising liquid.
+2) Transfer the oil to a separate bowl; aim for about 6 tablespoons or more if available (this is the Birria Oil).",,,,,,,
+Birria Tacos - RecipeTin Eats,8,"7. Soak beef - Pour 1 cup of the braising liquid (\""Birria Consommé\"") into a large non-stick pan over medium-high heat. Let it simmer for 15 seconds, then add all the beef and toss in the sauce until it's all absorbed by the beef, there should be almost none pooled in the pan. Move beef back into the shredding pan, scraping the non-stick pan clean.","Purpose: Reheat beef in consommé until the sauce is absorbed.
+
+1) Pour 1 cup of Birria Consommé into a large non-stick pan over medium-high heat.
+2) Simmer for about 15 seconds.
+3) Add all the beef; toss in the sauce until absorbed and there is almost no liquid pooled in the pan.
+4) Return the beef to the shredding pan and scrape the non-stick pan clean. Nonvisual cue: there should be almost no liquid pooled and the beef should be glossy with the sauce.",,,,,,,
+Birria Tacos - RecipeTin Eats,9,"8. Birria Consommé - Taste and check for salt, add more if needed. It should be on the slightly salty side (because it's used for dipping) but not too salty to drink a small cup like soup. Keep warm to use for dipping once tacos are done.","Purpose: Season the Birria Consommé and keep it warm for serving.
+
+1) Taste the Birria Consommé; adjust salt as needed.
+2) Aim for a slightly salty balance that’s good for dipping, not overly salty for drinking a small cup.
+3) Keep the consommé warm so it’s ready for dipping when the tacos are done.",,,,,,,
+Birria Tacos - RecipeTin Eats,10,"1. Red tortillas - Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat. Put a tortilla in and \""wipe\"" around to make the underside red. Once the tortilla is soft (no need to flip) - about 10 seconds - remove to a work surface red side down. Repeat twice more, heating 1/2 teaspoon Birria Oil for each tortilla.","Purpose: Color the underside of tortillas red and soften them for folding.
+
+1) Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat.
+2) Place a tortilla in the pan and wipe the underside to color it red; when it’s soft (about 10 seconds), transfer it red-side-down to a work surface.
+3) Repeat for the next tortillas, using 1/2 teaspoon Birria Oil for each one. Nonvisual cue: the underside should be evenly colored red and soft, not pale or leathery.",,,,,,,
+Birria Tacos - RecipeTin Eats,11,"2. Stuff - Spread cheese on half of each tortilla, top with beef, then onion and coriander/cilantro.","Purpose: Assemble the components on each tortilla.
+
+1) Spread cheese on half of each tortilla.
+2) Top with beef.
+3) Add onion and coriander/cilantro.",,,,,,,
+Birria Tacos - RecipeTin Eats,12,"3. Crisp! - Fold over then pan-fry 3 Birria Tacos at a time (in the same pan) over medium-high heat for 2 minutes on each side, until golden-red and crispy.","Purpose: Crisp the assembled tacos.
+
+1) Fold the tortillas over.
+2) Pan-fry 3 Birria Tacos at a time in the same pan over medium-high heat for 2 minutes per side.
+3) Check that they are golden-red and crispy.",,,,,,,
+Birria Tacos - RecipeTin Eats,13,"4. Serve - Remove and serve while hot with the Birria Consommé for dunking! (Drink leftover consommé, it might be the best soup broth you have this year).","Purpose: Serve tacos hot with the consommé for dunking.
+
+1) Remove the tacos from the pan.
+2) Serve immediately with Birria Consommé for dunking.
+3) Optional: drink any leftover consommé as a beverage.",,,,,,,
+Birria Tacos - RecipeTin Eats,14,"2. Oil quantity - You need a decent amount, so there's enough to skim off for frying the tortillas and giving them their signature red colour. Any neutral oil can be used here as long as it's good for frying.","Purpose: Ensure sufficient neutral oil is available for frying and achieving red color.
+
+1) Use a decent amount of neutral oil suitable for frying so you can skim for frying and color the tortillas as needed.",,,,,,,
+Birria Tacos - RecipeTin Eats,15,"3. Best beef cut - Some recipes suggest short ribs, but in my opinion chuck is juicy enough once shredded and mixed with the braising liquid. Short ribs are pricier, fattier and fiddly to shred (need to pick through fat globs and gristle). Don't combine chuck and short ribs, they are done at different times (yes you can over slow-cook things to the point of mushy).","Purpose: Guide beef cut selection for Birria.
+
+1) Chuck is juicy and shreddable after braising; short ribs are pricier and harder to shred and should not be mixed with chuck.
+2) If using both cuts, plan different cooking times to avoid mushiness.",,,,,,,
+Birria Tacos - RecipeTin Eats,16,"4. Corn tortillas cook up crispier than flour, and have more flavour too. :) Corn is also traditional! Mine are 14.5cm/6"" wide. Flour tortillas do also work (and crisp up).","Purpose: Note tortilla preferences and sizing.
+
+1) Corn tortillas are crisper and traditional; my tortillas are 14.5 cm / 6 inches wide. Flour tortillas can be used and will crisp as well.",,,,,,,
+Birria Tacos - RecipeTin Eats,17,"5. White onion - substitute with red onion, green onion. For milder flavour, soak in water for 30 minutes to reduce oniony-ness.","Purpose: Offer onion substitution guidance.
+
+1) Substitute white onion with red onion or green onion if desired.
+2) To milder flavor, soak the onions in water for 30 minutes to reduce pungency.",,,,,,,
+Birria Tacos - RecipeTin Eats,18,6. Cheese - Any melting cheese works here though mozzarella is a bit bland (I'd toss with a pinch of salt).,"Purpose: Suggest cheese options and seasoning.
+
+1) Any melting cheese can be used; mozzarella is common but may be bland. Nonvisual cue: the cheese should melt and become glossy along the edges.
+2) If desired, toss cheese with a pinch of salt before using.",,,,,,,
+Birria Tacos - RecipeTin Eats,19,"7. Adobo paste blitzing - If needed, use the minimum amount of the beef stock required to properly blitz using NutriBullet or blender. Proceed with recipe as written, adding the remaining beef stock when called for in the recipe.","Purpose: Guide Adobo paste blitzing with stock.
+
+1) If needed, blitz the Adobo paste with the minimum amount of beef stock required to blitz using a NutriBullet or blender.
+2) Proceed with the recipe as written, adding the remaining beef stock when called for in the recipe.",,,,,,,
+Birria Tacos - RecipeTin Eats,20,"8. Slow cooker - Follow recipe up to the point the liquid is simmered, bring it to a simmer on the stove and scrape the base of the pot well (to thoroughly deglaze). Transfer all liquid into a slow cooker, add beef. Slow cook 8 hours on low.","Purpose: Prepare the beef for slow cooking and deglazing, then slow-cook.
+
+1) Bring the braising liquid to a simmer on the stove and scrape the base of the pot to deglaze.
+2) Transfer the liquid to a slow cooker; add the beef.
+3) Slow cook on low for 8 hours. Nonvisual cue: the beef should be tender and shreddable.",,,,,,,
+Birria Tacos - RecipeTin Eats,21,"9. Batch cooking - keep cooked ones warm in a 100°C/200°F oven on a rack set over a tray, but you don't want to hold longer than ~ 10 minutes else they just aren't as fresh. You can also assemble lots (i.e stuff and fold) then pan fry.","Purpose: Manage batch cooking and holding; plan to fry fresh for best texture.
+
+1) Keep completed tacos warm in an oven set to 100°C / 200°F on a rack over a tray; do not hold longer than about 10 minutes.
+2) Alternatively, assemble many tacos at once and pan-fry them just before serving.",,,,,,,
+Broccoli Pearl Crunch Salad - RecipeTin Eats,1,Shake ingredients in a jar.,"Purpose: Create a combined dressing by emulsifying ingredients in a jar. Ingredients needed for the dressing: red wine vinegar, honey, extra virgin olive oil, Dijon mustard, garlic clove (finely minced), lemon zest (optional), 1/4 tsp salt, 1/8 tsp black pepper. Tools and items: a jar with a tight-fitting lid (Dressing Jar); measuring spoons and a tablespoon; measuring cup if available.
+
+1) Gather the dressing ingredients listed above and place them in the Dressing Jar.
+2) Add all ingredients to the jar: red wine vinegar (2 tablespoons), honey (1 tablespoon), extra virgin olive oil (3 tablespoons), Dijon mustard (1 teaspoon), garlic (1 clove, minced), lemon zest (1 teaspoon, optional), salt (1/4 teaspoon), pepper (1/8 teaspoon).
+3) Secure the lid on the jar. Shake vigorously for about 15 to 30 seconds until the mixture is emulsified and evenly combined.
+4) If the dressing separates after shaking, reseal and shake again for a few more seconds. Set the dressing aside for later use in the recipe.",,,,,,,
+Broccoli Pearl Crunch Salad - RecipeTin Eats,2,"Chop broccoli into small pieces - think, spoon scoop-able size. I slice wads of florets into ~1/2cm / 0.2\"" thick slices, spread out on the board then run the knife through, chopping like you would herbs until you have small pieces no bigger than 1.5cm / 0.6\"" long, suitable for scooping. Try to make the floret stem parts a bit smaller. (Note 1)","Purpose: Produce broccoli pieces small enough to scoop and mix evenly in the salad. Identify items: cutting board, chef’s knife, broccoli head, mixing bowl.
+
+1) Place the broccoli head on the cutting board.
+2) Slice florets into pieces approximately 0.5 cm thick.
+3) Gather the sliced pieces and chop through them to form small chunks no larger than 1.5 cm long.
+4) If any florets are thick on the stem, trim the stem portions to make smaller pieces. Transfer the chopped broccoli to a mixing bowl.",,,,,,,
+Broccoli Pearl Crunch Salad - RecipeTin Eats,3,"Measure out 4 cups of broccoli and put in a bowl. Scrape in all the scattered little flore t \""confetti\""! Toss with the vinegar, 1/4 tsp salt and 2 tablespoons of the Dressing. Leave for 30 minutes - softens slightly and takes the raw edge off.","Purpose: Marinade the broccoli to soften texture and integrate flavors. Identify items: 4-cup measure, bowl, the dressed broccoli pieces, red wine vinegar, salt, Dressing.
+
+1) In the bowl, measure out 4 cups of broccoli pieces.
+2) Scrape in all the broccoli confetti bits from the chopping (the fine florets and bits).
+3) Add red wine vinegar to the broccoli (as used in the dressing) and 1/4 teaspoon salt.
+4) Add 2 tablespoons of the Dressing to the broccoli. Toss to coat evenly.
+5) Let the broccoli marinate for 30 minutes, allowing it to soften slightly and mellow the raw edge.",,,,,,,
+Broccoli Pearl Crunch Salad - RecipeTin Eats,4,"Bring a large saucepan of water to the boil. Cook the couscous for 5 minutes, adding cranberries for last 30 seconds (they plump!). Drain well, then return to saucepan. Toss with 2 tablespoons of Dressing (while hot), then set aside for 10 minutes to cool and absorb flavour.","Purpose: Cook pearl couscous and infuse with cranberries and dressing while hot, then cool to absorb flavour. Identify items: large saucepan, water, pearl couscous, dried cranberries, colander, Dressing, timer.
+
+1) Fill a large saucepan with water and bring to a rolling boil.
+2) Add pearl couscous and cook for 5 minutes. In the last 30 seconds, add the dried cranberries to plump them.
+3) Drain the couscous and cranberries well using a colander, then return the mixture to the saucepan.
+4) While the mixture is still hot, add 2 tablespoons of the Dressing and toss to coat.
+5) Set the couscous aside to cool and absorb flavour for 10 minutes.",,,,,,,
+Broccoli Pearl Crunch Salad - RecipeTin Eats,5,"Heat the olive oil over medium high in a large non-stick pan. Add the salami and cook for about 1 1/2 minutes to give them a head start. Then add the almonds and onion, cook for 2 minutes, then add garlic and cook for another 1 minute until the salmon is golden (it won't crisp though - Note 7) and the onion is softened. Tip it on top of the broccoli, let cool for 10 minutes.","Purpose: Prepare a savory topping by sautéing salami, almonds, onion, and garlic to combine flavors before adding to the broccoli. Identify items: olive oil, large non-stick pan, salami, almonds, red onion, garlic, broccoli, (serving dish for assembly).
+
+1) Heat olive oil in the large non-stick pan over medium-high heat.
+2) Add salami and cook about 1 1/2 minutes to start rendering flavor.
+3) Add almonds and onion; cook for 2 minutes, then add garlic and cook 1 minute more until the salami is golden and the onion is softened.
+4) Transfer the salami mixture on top of the broccoli and let it cool for 10 minutes before combining.",,,,,,,
+Broccoli Pearl Crunch Salad - RecipeTin Eats,6,"Add couscous, all the remaining Dressing and toss well. Tumble into a serving bowl, sprinkle with parmesan then serve!","Purpose: Combine the prepared components with the remaining dressing and finish with parmesan before serving. Identify items: remaining Dressing, parmesan, serving bowl.
+
+1) Add the remaining Dressing to the couscous mixture.
+2) Toss well to distribute dressing evenly.
+3) Tumble the mixture into a serving bowl.
+4) Sprinkle parmesan over the top.
+5) Serve.",,,,,,,
+Cajun Baked Salmon Bites - RecipeTin Eats,1,Preheat the oven to 240°C/460°F (220°C fan-forced).,"Purpose: Preheat the oven for baking the salmon bites.
+1) Set the oven to 240°C/460°F (220°C fan-forced) and allow it to preheat; wait until the oven reports it has reached the set temperature before continuing.",,,,,,,
+Cajun Baked Salmon Bites - RecipeTin Eats,2,"Crinkled foil trick - Lightly scrunch up foil, then gently unfold it so it stays wrinkled. Lots of little pointy bits = good!. Place on the tray and fold the edges to secure, repeat with another sheet to cover the whole tray. The wrinkles lift the fish slightly, preventing sticking and soggy undersides - clever Japanese fish-cooking trick!","Purpose: Prepare a crinkled foil lining to prevent sticking and soggy undersides. NVC: Feel the foil wrinkles with your fingertips to verify a wrinkled texture; ensure full tray coverage.
+1) Lightly scrunch up a sheet of foil to create wrinkles, then gently unfold it so the wrinkles remain. NVC: After unfolding, you should sense ridges under your fingertips and the wrinkles should still be visible.
+2) Place the wrinkled foil on the baking tray and fold the edges to secure the sheet to the tray. NVC: The sheet should lie flat with wrinkles distributed across the surface and the edges feeling secured.
+3) Repeat with a second sheet to cover the entire tray. NVC: The second sheet should also lie flat and cover any gaps; you should feel a continuous wrinkled surface over the tray.
+4) Ensure the wrinkled sheets cover the tray surface; the wrinkles help lift the salmon during baking. FRS: If any sheet shifts or tears, replace it with a fresh sheet and resecure before continuing.
+5) When the tray is fully covered and the sheets are in place, proceed to Step 3.",,,,,,,
+Cajun Baked Salmon Bites - RecipeTin Eats,3,"Coat salmon - Put the Cajun Spice mix ingredients in a bowl and mix. Add salmon and toss to coat. Spread on the foil (the more spaced out they are, the better they colour).","Purpose: Coat salmon with Cajun spice and arrange for baking. NVC: After coating, feel the salmon surface to ensure even coverage and proper spacing.
+1) Put Cajun Spice mix ingredients in a bowl and mix. NVC: The mixture should feel evenly blended with no large clumps.
+2) Add salmon and toss to coat. NVC: The salmon pieces should feel coated with the spice and oil.
+3) Spread the coated salmon on the foil, spacing pieces apart so they colour evenly. NVC: Space between pieces should be maintained by touch; avoid crowding. FRS: If any piece sticks to the foil during placement, loosen gently with a spatula and reposition.",,,,,,,
+Cajun Baked Salmon Bites - RecipeTin Eats,4,Bake 12 minutes (don't turn). Remove salmon from the tray (so they don't keep cooking) then enjoy!,"Purpose: Bake the coated salmon bites and stop cooking at the right time. NVC: Use the oven timer beeps as the completion cue; if no timer is available, rely on the built-in oven cue.
+1) Bake for 12 minutes without turning. NVC: Listen for the timer signal to indicate the allotted time has elapsed.
+2) Remove the salmon from the tray to stop further cooking, then enjoy! FRS: If you cannot safely lift the salmon, use a spatula to transfer it to a serving plate.",,,,,,,
+Chimichurri butter - RecipeTin Eats,1,Melt butter with the salt on medium heat.,"Purpose: Melt butter with salt to create the base for chimichurri butter.
+
+1) Melt 125 g unsalted butter with 3/4 tsp salt on medium heat until melted.",,,,,,,
+Chimichurri butter - RecipeTin Eats,2,Sauté garlic and red chilli until the garlic is very light golden.,"2) Add 3 tsp minced garlic and 1 large red chilli (deseeded, finely minced) to the melted butter; sauté on medium heat until the garlic is very light golden, about 30 seconds.",,,,,,,
+Chimichurri butter - RecipeTin Eats,3,"Remove from heat. Let it cool for at least 5 minutes. Stir in the parsley, oregano and vinegar just before serving.","3) Remove from heat.
+4) Let it cool for at least 5 minutes.
+5) Stir in 1/4 cup finely minced parsley leaves, 2 tbsp fresh oregano and 1 tbsp red wine vinegar just before serving.",,,,,,,
+Chimichurri butter - RecipeTin Eats,4,"Spoon over steak, roast beef slices, vegetables (cooked), other cooked proteins (fish, chicken, prawns/shrimp, pork).","4) Spoon over steak, roast beef slices, vegetables (cooked), and other cooked proteins (fish, chicken, prawns/shrimp, pork).",,,,,,,
+Chimichurri butter - RecipeTin Eats,5,Let the garlic butter sit for a while (even overnight). Melt to liquify before stirring in the parsley and oregano.,"5) Let the garlic butter sit for a while (even overnight).
+6) When ready to serve, melt to liquify before stirring in parsley and oregano.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,1,"Blitz half prawns and garlic, mix with rest of pattie ingredients. Roll into balls, dredge in flour, egg, then flatten into patty in panko, fry 4 minutes until golden, assemble burgers.","Purpose: form prawn patties from prawns and pattie ingredients, coat them, fry, then begin burger assembly.
+
+Identify items: prawns (half for this step), garlic, the rest of the pattie ingredients, flour, egg, panko breadcrumbs, oil for frying, burger buns and condiments for assembly (to be used in later steps).
+
+Actions:
+1) Blitz half prawns and garlic.
+2) Mix with the rest of the pattie ingredients.
+3) Roll into balls.
+4) Dredge in flour.
+5) Dip into beaten egg.
+6) Flatten into a patty in the panko.
+7) Fry 4 minutes until golden, then assemble burgers.
+
+Recovery and checks: If the patties do not achieve a golden color within 4 minutes, extend frying time in short increments and monitor for color. If patties crumble, re-press to shape and recoat before continuing.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,2,Blitz - Put half the prawns and garlic in a jug large enough to fit the head of a stick blender. Blitz until it becomes a paste (no need to puree 100% perfectly).,"Purpose: create a prawn paste from half of the prawns and garlic.
+
+Identify items: a jug large enough to fit the head of a stick blender.
+
+Actions:
+1) Put half the prawns and garlic in the jug large enough to fit the head of a stick blender.
+2) Blitz until paste (not required to puree 100% perfectly).
+
+Recovery and checks: If the paste remains lumpier than desired, blitz a few seconds longer. If the blender stalls, pause, scrape the sides, and resume.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,3,"Thaw - If using frozen prawns, thaw thoroughly and discard excess water (you lose ~20% in weight in water), then chop into 8mm / 1/3\"" pieces.","Purpose: thaw frozen prawns (if used), remove excess water, and cut into small pieces for mixing.
+
+Identify items: prawns; container for thawing; knife for chopping.
+
+Actions:
+1) Thaw prawns thoroughly if frozen.
+2) Discard excess water (about 20% of weight).
+3) Chop into 8mm / 1/3"" pieces.
+
+Nonvisual cues: prawns should be thawed and there will be water to discard; pieces should be approximately 8 mm in size.
+
+Recovery and checks: If thawing is incomplete or pieces are larger than target, pause and resume thawing or recut to size as needed.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,4,Blitz - Put half the prawns and garlic in a jug large enough to fit the head of a stick blender. Blitz until it becomes a paste (no need to puree 100% perfectly).,"Purpose: create an additional prawn paste from half of the prawns and garlic.
+
+Identify items: a jug large enough to fit the head of a stick blender.
+
+Actions:
+1) Put half the prawns and garlic in the jug large enough to fit the head of a stick blender.
+2) Blitz until paste (not required to puree 100% perfectly).
+
+Recovery and checks: If the paste remains lumpier than desired, blitz a few seconds longer. If the blender stalls, pause, scrape the sides, and resume.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,5,"Scrape into a bowl. Mix in the chopped prawns green onion, salt and pepper. The mix will be sloppy, but don’t worry - it firms up as it cooks, and the shaping method handles the softness. :)","Purpose: combine prawns, green onion, salt and pepper into a cohesive patty mixture.
+
+Identify items: bowl; chopped prawns; green onion; salt; pepper.
+
+Actions:
+1) Scrape mixture into a bowl.
+2) Mix in chopped prawns, green onion, salt and pepper.
+
+Notes and cues: the mixture will be sloppy, but it firms up as it cooks and shaping will help.
+
+Recovery and checks: if the mixture remains too loose, proceed with shaping as directed and rely on the coating and cooking process to set the patty.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,6,"Put the egg and flour in separate shallow bowls, and the panko on a plate (need squishing space).","Purpose: prepare the dredging station with separate coating components.
+
+Identify items: egg in a shallow bowl; flour in a shallow bowl; panko on a plate.
+
+Actions:
+1) Place the egg in one shallow bowl.
+2) Place the flour in a separate shallow bowl.
+3) Place the panko on a plate (with space for handling).
+
+Recovery and checks: ensure each container is accessible and arranged to allow dipping in the correct order. If any item tilts or spills, adjust and re-center before continuing.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,7,"Using slightly wet hands, roll mixture into 4 balls. Coat ball in flour, then egg (let the excess drip off), then press down into a patty in the panko. Make it a smidge larger than the size of your bun (it shrinks a wee bit). Flip using a spatula, press down to adhere panko and make sure to coat the sides. Remove with a spatula onto a plate, repeat with remaining balls.","Purpose: shape the prawn mix into four crusted patties and prepare for frying.
+
+Identify items: wet hands; flour; beaten egg; panko; spatula; plate.
+
+Actions:
+1) Roll mixture into 4 balls.
+2) Coat ball in flour.
+3) Coat in egg (let excess drip off).
+4) Press down into a patty in the panko.
+5) Make it a smidge larger than the bun size.
+6) Flip using a spatula.
+7) Press down to adhere the panko and coat the sides.
+8) Remove with a spatula onto a plate.
+9) Repeat with remaining balls.
+
+Notes: Patties will be softer; shaping method handles the softness.
+
+Recovery and checks: if patties break, re-form and re-coat before frying; ensure even coating on all surfaces.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,8,"Heat the oil in a large non-stick pan over medium high heat. Cook patties for 2 minutes on each side until golden, then remove onto a paper towel lined tray.","Purpose: cook the coated patties until golden brown and drain excess oil.
+
+Identify items: large non-stick pan; oil; paper towel-lined tray.
+
+Actions:
+1) Heat the oil in a large non-stick pan over medium high heat.
+2) Cook patties for 2 minutes on each side until golden.
+3) Remove patties onto a paper towel lined tray.
+
+Recovery and checks: if patties are underdosed, extend cooking time in 30-second increments while watching color; if overcooked, reduce heat or remove sooner and drain.",,,,,,,
+Crispy Prawn Burgers (Shrimp) - RecipeTin Eats,9,"Smear base with sauce. Top with prawn patty, cover with gherkins, pile on lettuce. Smear lid with sauce, place on top, EAT! (Homemade fries on the side are the ultimate sidekick but were out of reach today, so I used frozen).","Purpose: assemble the burger with sauce, patty, toppings, and a sauced lid.
+
+Identify items: sauce; prawn patty; gherkins; lettuce; bun lids (top and bottom).
+
+Actions:
+1) Smear base with sauce on the bottom bun.
+2) Top with prawn patty.
+3) Add gherkins.
+4) Add lettuce.
+5) Smear the bun lid with sauce.
+6) Place the lid on top.
+7) Eat.
+
+Recovery and checks: if the burger falls apart, reassemble by reseating patty and toppings; if sauce overflows, wipe or reapply as needed.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,1,Preheat oven to 200°C/390°F (180°C fan-forced),"Purpose: Preheat the oven to baking temperature for the tots.
+1. Set the oven to 200°C and enable 180°C fan-forced if available. Confirm the oven display shows 200°C before proceeding.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,2,"Sweat zucchini - Grate the zucchini using a standard box grater. Place into a large colander, sprinkle with the salt, toss with your fingers and leave to sweat for 30 minutes.","Purpose: Remove surface moisture from zucchini to improve batter texture.
+1. Grate the zucchini using a standard box grater.
+2. Transfer the grated zucchini to a large colander; sprinkle with salt and toss with your fingers to distribute the salt.
+3. Let the zucchini sweat for 30 minutes.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,3,"Squeeze out liquid - Working a handful at a time, squeeze out the excess water (as much as you can) and place the zucchini in a bowl.","Purpose: Remove moisture from sweating zucchini.
+1. Working a handful at a time, squeeze out the excess water from the zucchini.
+2. Place the squeezed zucchini in a bowl for draining.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,4,Tots batter - Add the Batter ingredients except the feta and mix well to combine. Add the feta and gently stir through.,"Purpose: Form a cohesive tots batter by combining dry and wet batter components with zucchini, then incorporate feta gently.
+1. In a bowl, add the batter ingredients except feta and mix well to combine: 1/2 cup plain flour, 1 cup panko breadcrumbs, 2 eggs, 3/4 cup green onion (finely sliced), 1/2 cup parmesan cheese (finely grated), 1 tablespoon dried oregano, 2 garlic cloves (minced), 1/4 teaspoon salt.
+2. Add 150 g feta cheese (crumbled) and gently stir through.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,5,"Form tots - Dollop heaped tablespoons 2 trays lined with baking paper / parchment paper (I get 29 in total). Then use your fingers to shape them into cylinder \""tater-tot / potato gem\"" shapes.","Purpose: Shape the batter into evenly sized tot portions on parchment for baking.
+1. Dollop heaped tablespoons of batter onto 2 trays lined with baking paper/parchment (yield about 29 tots).
+2. Use your fingers to shape each dollop into cylinder (tater-tot / potato gem) shapes.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,6,"Bake - Spray generously with oil. Bake for 30 minutes, swapping the trays at around 20 minutes (for extra golden, spray again with oil), or until golden brown and a crunchy crust forms on the surface. The tray on the bottom might need a few extra minutes.","Purpose: Bake tots until golden brown and crispy.
+1. Spray the tots generously with oil.
+2. Bake for 30 minutes, swapping the trays at around 20 minutes; if desired, spray the tops again with oil for extra golden color.
+3. Continue baking until the surface is golden and a crunchy crust forms; the bottom tray may require a few extra minutes.",,,,,,,
+Greek Zucchini Tots - RecipeTin Eats,7,"Serve with Minted Yogurt, lemon wedges and sprinkled with fresh oregano leaves if using.","Purpose: Serve the tots with a complementary minted yogurt and garnishes.
+1. Serve the hot zucchini tots with minted yogurt, lemon wedges and oregano leaves if using. If you are making minted yogurt, mix together 3/4 cup plain Greek yogurt, 1 tablespoon fresh mint (finely chopped), 1/2 tablespoon lemon juice, 1/2 tablespoon extra virgin olive oil, and 1/4 teaspoon salt and pepper; let stand at least 10 minutes before serving.",,,,,,,
+Homemade Peri-naise - RecipeTin Eats,1,"Mix - For both versions, mix ingredients in a bowl and refrigerate for at least 30 minutes before using to let the flavours meld, if you can.","Purpose: To prepare Peri-naise by mixing ingredients for both versions and refrigerating to let flavors meld.
+
+Items you will need (ingredients with quantities):
+- Peri Peri Sauce Version: 3 tbsp Peri Peri Sauce; 3/4 cup mayonnaise
+- Dry Spice Version: 3/4 cup mayonnaise; 1 tsp smoked paprika; 1/2 tsp garlic powder; 1/2 tsp onion powder; 1/4 tsp cayenne pepper; 1/2 tsp white sugar; 1 tbsp lemon juice; 1/4 tsp cooking salt
+
+Actions:
+1. In a mixing bowl, combine 3 tbsp Peri Peri Sauce and 3/4 cup mayonnaise for the Peri Peri Sauce version; whisk until smooth.
+2. In a second mixing bowl, combine 3/4 cup mayonnaise, 1 tsp smoked paprika, 1/2 tsp garlic powder, 1/2 tsp onion powder, 1/4 tsp cayenne pepper, 1/2 tsp white sugar, 1 tbsp lemon juice, and 1/4 tsp cooking salt; whisk until smooth.
+3. Place each mixture in the fridge and refrigerate for at least 30 minutes before using to let flavors meld.
+
+Nonvisual cues: Use a mixing bowl for each version and refrigerate in the fridge for at least 30 minutes before use.
+
+Confirmation and recovery: After refrigeration, the mixtures should be cold and ready for use. If you cannot refrigerate, proceed to Step 2 as available, noting that flavors may meld less.",,,,,,,
+Homemade Peri-naise - RecipeTin Eats,2,"Use for burgers and wraps, dipping (like fries, crunchy tenders, popcorn chicken), drizzling on salad and rice bowls etc. See list of suggested recipes in post!","Purpose: To describe how to use the finished Peri-naise from Step 1.
+
+Actions:
+1. Use the finished Peri Peri Sauce Version for burgers and wraps.
+2. Use the finished Dry Spice Version for dipping foods such as fries, crunchy tenders, and popcorn chicken.
+3. Drizzle either finished sauce on salad and rice bowls as a finishing touch.
+
+Note: The step references uses listed in the original; both versions can be used for these applications as appropriate.
+
+Confirmation and recovery: None provided in the source; proceed with using the sauces as desired.",,,,,,,
+Homemade Peri-naise - RecipeTin Eats,3,"Storage - The Peri Peri Sauce version will keep 5 days in the fridge, the dry spices one will keep for at least a week. Not suitable for freezing.","Purpose: To store the two finished Peri-naise versions safely.
+
+Actions:
+1. Store the Peri Peri Sauce version in the fridge for 5 days.
+2. Store the Dry Spice version in the fridge for at least 1 week.
+3. Do not freeze either version.
+
+Confirmation and recovery: None provided in the source; storage durations are as stated and freezing is not recommended.",,,,,,,
+Lemon Curd - RecipeTin Eats,1,Rub the sugar and zest together in a small bowl using your fingers to release lemon flavour.,"Purpose: Prepare the lemon-sugar base to release lemon flavour.
+
+Items needed: 3 tablespoons caster sugar; 1 tablespoon lemon zest.
+
+1) In a small bowl, place the sugar and lemon zest.
+2) Rub the zest into the sugar with your fingers until the lemon aroma is released.
+3) Set aside the sugar-zest blend for Step 2.",,,,,,,
+Lemon Curd - RecipeTin Eats,2,"Whisk lemon sugar and egg yolks together in a small saucepan using a small whisk. Add lemon juice, butter and salt, then mix. Place the saucepan on the stove over medium heat (or medium-low if your stove is strong).","Purpose: Start cooking lemon curd by combining lemon sugar, yolks and liquids, then heat gently.
+
+Ingredients to reference: 3 tablespoons caster sugar; 1 tablespoon lemon zest; 1/4 cup lemon juice; 3 egg yolks; 50 g unsalted butter, cut into 1 cm cubes; pinch of salt.
+
+1) In a small saucepan, whisk the lemon sugar (from Step 1) and the egg yolks together until smooth with a small whisk.
+2) Add the lemon juice, butter cubes and salt; whisk to combine.
+3) Place the saucepan on the stove and heat over medium heat (or medium-low if your stove is strong).",,,,,,,
+Lemon Curd - RecipeTin Eats,3,"Whisk every now and then as the butter melts, then whisk constantly once the butter has melted. When you see the first bubble after about 3 to 4 minutes, whisk for 1 minute, then remove from the stove. The mixture should be custard-like; if not, keep cooking.","Purpose: Cook the curd until it thickens to a custard-like consistency.
+
+1) Whisk occasionally while the butter melts.
+2) When the butter has melted, whisk constantly.
+3) Watch for the first bubble after about 3 to 4 minutes.
+4) When you see the first bubble, whisk for 1 more minute.
+5) Remove the pan from the stove.
+6) If the mixture is not yet custard-like, continue cooking and whisking until it reaches a custard-like consistency.",,,,,,,
+Lemon Curd - RecipeTin Eats,4,"Pour into a small bowl and strain to remove any little egg lumps. Immediately cover with cling wrap touching the surface. Cool on the counter for 30 minutes, then refrigerate for 1 hour before using.","Purpose: Strain any lumps and cool the curd before chilling.
+
+1) Pour the curd into a small bowl.
+2) Strain the mixture to remove any small egg lumps.
+3) Immediately cover with cling wrap touching the surface of the curd.
+4) Let the curd cool on the counter for 30 minutes.
+5) Refrigerate for 1 hour before using.",,,,,,,
+Raspberry Coulis - RecipeTin Eats,1,"Heat and mash - Place ingredients in a small saucepan over medium heat. As it heats up, the raspberries will release liquid. Once the liquid is simmering and the raspberries soften, mash them up with a fork.","Purpose: Start raspberry coulis by heating raspberries until liquid releases and mashing to break them down.
+
+1. Place ingredients in a small saucepan over medium heat.
+
+2. As the mixture heats and the raspberries release liquid, continue until the liquid is simmering and the raspberries soften, then mash them with a fork.",,,,,,,
+Raspberry Coulis - RecipeTin Eats,2,"Simmer for 3 minutes. Puree with stick blender (you can do this in the saucepan if the head of the stick blender is submerged, else, transfer mixture to a jug).","Purpose: Complete the cooking by simmering and puréeing to a smooth sauce.
+
+1. Simmer the mixture for 3 minutes.
+
+2. Purée with a stick blender. If the head of the stick blender is submerged in the saucepan, blend there; otherwise transfer the mixture to a heat-safe jug and blend until smooth.",,,,,,,
+Raspberry Coulis - RecipeTin Eats,3,"Strain into a bowl (optional), pressing out as much coulis as you can. Discard seeds.","Purpose: Strain the mixture to remove seeds and obtain a smooth coulis (optional).
+
+1. Strain the mixture into a bowl (optional).
+
+2. Press to extract as much coulis as possible and discard seeds.",,,,,,,
+Raspberry Coulis - RecipeTin Eats,4,"Cool fully on the counter then refrigerate until required, it will thicken. Once cool, you can thin with a little water if needed. Typically served cold, but it can also be used warm!","Purpose: Cool and refrigerate the coulis to thicken, with optional thinning after cooling.
+
+1. Cool fully on the counter.
+
+2. Refrigerate until required.
+
+3. Once cool, thin with a little water if needed.",,,,,,,
+recipe-16,1,Cut the english muffin in half.,"Purpose: To cut the English muffin in half.
+1. Place the English muffin on a stable cutting surface and cut it in half to form two halves.
+Confirmation and recovery: After the action, verify the muffin is halved. If not halved, stop and reattempt the cut.",,,,,,,
+recipe-16,2,Spread pizza sauce on both halves of english muffin.,"Purpose: To spread sauce on both halves.
+2. Spread pizza sauce on both halves of english muffin.
+Confirmation and recovery: If any half lacks sauce, apply more sauce to cover its surface.",,,,,,,
+recipe-16,3,Put shredded cheese on top of the sauce.,"Purpose: To place shredded cheese on top of the sauce.
+3. Put shredded cheese on top of the sauce.
+Confirmation and recovery: If cheese is not present on the sauce, reapply.",,,,,,,
+recipe-16,4,Put pepperoni on top of the cheese.,"Purpose: To place pepperoni on top of the cheese.
+4. Put pepperoni on top of the cheese.
+Confirmation and recovery: If pepperoni isn’t present, add pieces to top.",,,,,,,
+recipe-16,5,Put the mini pizzas in the oven at 350 degrees for 10 minutes.,"Purpose: To bake the assembled mini pizzas.
+5. Put the mini pizzas in the oven at 350 degrees for 10 minutes.
+Confirmation and recovery: After baking, remove and proceed as desired.",,,,,,,
+recipe-17,1,Preheat the oven to 180°C/gas mark 4.,"Purpose: Preheat the oven to 180°C/gas mark 4 in preparation for baking the lemon drizzle cake.
+Required items close to actions: oven with temperature control.
+1) Set the oven to 180°C/gas mark 4 and allow it to preheat until it indicates 180°C is reached.",,,,,,,
+recipe-17,2,Put the eggs and sugar into a large bowl then whisk together until smooth.,"Purpose: To combine eggs and sugar until smooth.
+Required items close to actions: large mixing bowl; eggs; caster sugar.
+1) Add eggs and 175 g caster sugar to a large bowl.
+2) Whisk until the mixture is smooth and uniform, with no lumps.",,,,,,,
+recipe-17,3,Sift the flour and baking powder into the mixture and fold in with a metal spoon.,"Purpose: To incorporate dry ingredients into the batter.
+Required items close to actions: large bowl; self-raising flour; baking powder; metal spoon.
+1) Sift 175 g self-raising flour and 1 level tsp baking powder into the mixture.
+2) Fold in with a metal spoon until just combined.",,,,,,,
+recipe-17,4,Stir in the lemon zest.,"Purpose: To add lemon zest for aroma and flavor.
+Required items close to actions: lemon zest; grater or zester.
+1) Stir in the finely grated zest of two lemons.",,,,,,,
+recipe-17,5,Put the butter into a saucepan and melt gently on the hob. Stir the melted butter into the cake mixture.,"Purpose: To incorporate melted butter into the batter for richness.
+Required items close to actions: 100 g butter; saucepan; spatula.
+1) Melt 100 g butter in a saucepan over gentle heat until melted.
+2) Stir the melted butter into the cake mixture until evenly combined.",,,,,,,
+recipe-17,6,Add the mixture to the greased and lined loaf tin.,"Purpose: To transfer batter into a prepared loaf tin.
+Required items close to actions: loaf tin greased and lined with greaseproof paper.
+1) Transfer the mixture to a loaf tin that has been greased and lined with greaseproof paper.
+2) Ensure the tin is greased and lined before adding the batter.",,,,,,,
+recipe-17,7,Bake for one hour.,"Purpose: To bake the cake until set.
+Required items close to actions: preheated oven; loaf tin.
+1) Bake at 180°C for 60 minutes.",,,,,,,
+recipe-17,8,Turn out onto a cooling tray.,"Purpose: To cool the baked cake on a cooling surface.
+Required items close to actions: cooling tray; oven mitts.
+1) Turn the cake out onto a cooling tray.",,,,,,,
+recipe-17,9,Put the lemon juice and sugar into a saucepan and heat gently until the sugar has dissolved.,"Purpose: To prepare a lemon syrup by dissolving sugar in lemon juice.
+Required items close to actions: saucepan; lemon juice from two lemons; 115 g caster sugar.
+1) Put the lemon juice from two lemons and 115 g caster sugar into a saucepan.
+2) Heat gently until the sugar has dissolved.",,,,,,,
+recipe-17,10,"While the cake is still warm, pour on the lemon juice and sugar drizzle.","Purpose: To glaze the warm cake with a lemon drizzle.
+Required items close to actions: warm cake; lemon juice and sugar drizzle.
+1) While the cake is still warm, pour the lemon juice and sugar drizzle over the cake in an even layer.",,,,,,,
+recipe-18,1,"Combine the dry ingredients in a large bowl: all-purpose flour, sugar, baking powder, and salt.","Purpose: to combine the dry ingredients for the donut dough.
+Items needed: 2 cups all-purpose flour, 1/4 cup sugar, 2 tsp baking powder, 1/2 tsp salt, large bowl, whisk or spoon.
+Actions:
+1) In a large bowl, add 2 cups all-purpose flour, 1/4 cup sugar, 2 tsp baking powder, and 1/2 tsp salt.
+2) Whisk or stir the dry ingredients until they are evenly combined.
+Recovery if needed: if you detect lumps, whisk again until the mixture is uniform.",,,,,,,
+recipe-18,2,"Add milk, melted butter, egg, and vanilla extract to the dry ingredients, and mix until a dough forms.","Purpose: to form a dough by integrating wet ingredients with the dry mix.
+Items needed: 3/4 cup milk, 1 tablespoon melted butter, 1 large egg, 1 teaspoon vanilla extract, the bowl with the dry mix, spoon or spatula.
+Actions:
+1) To the bowl with the dry ingredients, add 3/4 cup milk, 1 tablespoon melted butter, 1 large egg, and 1 teaspoon vanilla extract.
+2) Stir with a spoon or spatula until a dough forms.
+Recovery if needed: if a cohesive dough does not form, stop and verify that all wet ingredients were added.",,,,,,,
+recipe-18,3,Roll out the dough to an even thickness.,"Purpose: to prepare dough for cutting into donut rings with an even thickness.
+Items needed: rolling pin, lightly floured surface, dough from previous steps.
+Actions:
+1) Roll the dough on a lightly floured surface until it is evenly thick, ensuring consistent thickness across the sheet.
+Recovery if needed: if the dough tears or sticks, gather scraps and re-roll as needed.",,,,,,,
+recipe-18,4,Cut the rolled dough into donut rings.,"Purpose: to shape the dough into donut rings.
+Items needed: rolled dough, donut cutter (or two circular cutters), kitchen towels or a clean working surface.
+Actions:
+1) Cut rolled dough into donut rings using a donut cutter; if only circular cutters are available, cut a large circle and a smaller circle to form a ring.
+Recovery if needed: if pieces are misshapen, re-roll scraps and recut.",,,,,,,
+recipe-18,5,Heat oil for frying and fry the donuts until golden.,"Purpose: to cook the donuts by frying until golden color is reached.
+Items needed: oil for frying, fryer or deep pan, donuts in batches (as produced).
+Actions:
+1) Heat oil for frying in a fryer or deep pan.
+2) Fry the donut rings until golden on both sides, removing with a slotted spoon when done.
+Recovery if needed: if donuts are undercooked or overcooked, stop and reassess oil temperature and batch size before continuing.",,,,,,,
+recipe-18,6,Glaze or dust with powdered sugar after the donuts have cooled.,"Purpose: to finish the donuts with a glaze or powdered sugar topping after cooling.
+Items needed: powdered sugar or glaze; cooling surface.
+Actions:
+1) Let the donuts cool completely, then glaze or dust with powdered sugar (optional).
+Recovery if needed: if the glaze does not set, re-check cooling time and apply again after donuts are fully cooled.",,,,,,,
+recipe-19,1,Mix the crushed chocolate biscuits with melted butter until combined. Press the mixture into a dessert tray or glass cups. Chill for 10 minutes.,"Purpose: form a biscuit crust for the dessert by mixing crushed chocolate biscuits with melted butter, then pressing into a tray or glass cups and chilling.
+
+Items you will need (based on the recipe): 2 cups chocolate biscuits (crushed); 4 tbsp melted butter.
+
+Steps:
+1. In a bowl, combine 2 cups crushed chocolate biscuits with 4 tablespoons melted butter until the mixture is evenly combined.
+2. Press the crumb mixture into the bottom of a dessert tray or into glass cups to form a crust.
+3. Chill in the refrigerator for 10 minutes to set the crust.
+
+Recovery/verification: If the crust mixture does not hold together after mixing, re-stir briefly to combine fully before pressing. After chilling, the crust should hold its shape when pressed lightly.",,,,,,,
+recipe-19,2,"Heat milk in a pan over medium heat. Add chocolate chips, cocoa powder, and sugar. Stir until smooth and creamy. Add vanilla extract and mix well.","Purpose: prepare a smooth chocolate filling by heating milk and blending in chocolate chips, cocoa powder, sugar, and vanilla.
+
+Items you will need: 1 cup milk; 1 cup chocolate chips; 2 tbsp sugar; 1 tbsp cocoa powder; 1 tsp vanilla extract.
+
+Steps:
+1. Heat 1 cup milk in a pan over medium heat.
+2. Add 1 cup chocolate chips, 2 tablespoons sugar, and 1 tablespoon cocoa powder; stir until the mixture is smooth and creamy.
+3. Add 1 teaspoon vanilla extract; mix well.
+
+Recovery/verification: If the mixture is not smooth after stirring, continue stirring until smooth before proceeding.",,,,,,,
+recipe-19,3,Pour the chocolate filling over the biscuit base. Let it cool for at least 1 hour until set.,"Purpose: layer the dessert by pouring the chocolate filling over the biscuit base and allowing it to cool until set.
+
+Steps:
+1. Pour the chocolate filling over the biscuit base.
+2. Let it cool for at least 1 hour until set.
+
+Recovery/verification: If the filling has not set after 1 hour, continue cooling until firm before moving to the next step.",,,,,,,
+recipe-19,4,"Top with whipped cream, drizzle chocolate syrup, and sprinkle chocolate shavings on top.","Purpose: finish the dessert with toppings to enhance texture and presentation.
+
+Items you will need: whipped cream; chocolate syrup; chocolate shavings.
+
+Steps:
+1. Top the set dessert with whipped cream.
+2. Drizzle chocolate syrup over the top.
+3. Sprinkle chocolate shavings on top.
+
+Recovery/verification: If toppings are uneven, adjust the dollops or drizzle to distribute toppings more evenly before serving.",,,,,,,
+recipe-19,5,"Serve chilled and enjoy every creamy, chocolatey bite! Perfect with coffee or tea.","Purpose: serve the dessert chilled for best texture and enjoyment.
+
+Steps:
+1. Serve the dessert chilled.
+
+Recovery/verification: If the dessert has warmed, briefly refrigerate again before serving.",,,,,,,
+recipe-20,1,Take all ingredients out of the refrigerator 30 minutes before starting.,"Purpose: Prepare ingredients by removing them from cold storage 30 minutes before mixing.
+
+1. Take all ingredients out of the refrigerator and set aside for 30 minutes before starting.",,,,,,,
+recipe-20,2,Crush the cookies into fine crumbs. Mix with softened butter until smooth. Line the bottom of the pan with parchment paper and grease the sides with butter. Press the cookie mixture firmly into the bottom using the back of a glass. Bake for 5-10 minutes at 180-200°C.,"Purpose: Form a cookie crust for the cheesecake.
+
+1. Crush cookies into fine crumbs.
+2. Mix with softened butter until smooth.
+3. Line the bottom of the pan with parchment paper and grease the sides with butter.
+4. Press the cookie mixture firmly into the bottom using the back of a glass.
+5. Bake for 5-10 minutes at 180-200°C.",,,,,,,
+recipe-20,3,"Mix the cream cheese with sugar. Add the eggs one at a time, beating them into the mixture. Stir in the cream and mix gently to avoid creating air bubbles. Add vanilla to taste.","Purpose: Prepare the cream cheese filling base.
+
+Note: Quantities are not provided in this step; follow the quantities from the full recipe.
+
+1. Mix the cream cheese with sugar.
+2. Add the eggs one at a time, beating them into the mixture after each addition.
+3. Stir in the cream.
+4. Mix gently to avoid creating air bubbles.
+5. Add vanilla to taste.
+
+Recovery/confirmation: Ensure that you have completed all five actions as listed and that the quantities are provided in the full recipe. If quantities are missing or a required ingredient list cannot be verified, stop and consult the full recipe before continuing.",,,,,,,
+recipe-20,4,Let the baked crust cool down. Pour in the cheese mixture and level the surface. Place a baking tray filled with water on the bottom of the oven (for a water bath). Bake for 10 minutes at 200°C. Then reduce the temperature to 110°C and bake for 1 hour.,"Purpose: Bake the cheesecake with a water bath to stabilize moisture and texture.
+
+1. Let the baked crust cool down.
+2. Pour in the cheese mixture and level the surface.
+3. Place a baking tray filled with water on the bottom of the oven for a water bath.
+4. Bake for 10 minutes at 200°C.
+5. Reduce the temperature to 110°C and bake for 1 hour.",,,,,,,
+recipe-20,5,"Open the oven door and leave the cheesecake inside until completely cooled. Only then, place it in the refrigerator overnight to stabilize.","Purpose: Allow the cheesecake to cool completely and then chill to stabilize before serving.
+
+Nonvisual cues: Identify the oven, the cheesecake inside, and the refrigerator by their typical locations or sounds if needed.
+
+1. Open the oven door and leave the cheesecake inside until completely cooled.
+2. Move the cheesecake to the refrigerator and refrigerate overnight to stabilize.
+
+Completion/Recovery: Confirm the cheesecake is fully cooled before chilling. If you cannot confirm cooling, wait longer and re-check before placing in the refrigerator.",,,,,,,
+recipe-21,1,"In a large bowl combine mince, onion, Stock Pot, egg, parsley, cumin and lemon rind. Mix well and form the meat around 16 skewers (or make 16 'sausages' if no skewers available).","Purpose: To mix the meat ingredients and form portions around skewers or into sausages for grilling.
+
+1. In a large bowl, combine mince, onion, Stock Pot, egg, parsley, cumin and lemon rind; mix well until evenly distributed.
+
+2. Form the mixture around 16 skewers, or shape into 16 sausages if skewers are not available.
+
+Nonvisual cues: The mixture should hold together and be workable around the skewers.",,,,,,,
+recipe-21,2,"Preheat barbecue or grill pan and cook skewers for 10-15 minutes until browned and cooked through. Alternatively, these could be cooked in the oven.","Purpose: To grill the formed kebabs until browned and cooked through.
+
+1. Preheat the barbecue or grill pan.
+
+2. Cook the skewers for 10-15 minutes until browned and cooked through.
+
+3. Alternatively, these could be cooked in the oven.
+
+Nonvisual cues: Expect a steady sizzle on the grill and progressive exterior browning; ensure the interior reaches doneness by texture after cooking.",,,,,,,
+recipe-21,3,"Serve skewers with warm pitta bread, drizzled with tzatziki and a salad of sliced cucumber, tomatoes and salad leaves.","Purpose: To present and serve the cooked skewers with accompaniments.
+
+1. Place the cooked skewers with warm pitta bread on a serving plate.
+
+2. Drizzle tzatziki over the skewers or serve tzatziki on the side.
+
+3. Serve with a salad of sliced cucumber, tomatoes and salad leaves.
+
+Nonvisual cues: The tzatziki and salad provide cooling and fresh elements to balance the meat; ensure all components are ready for serving before presenting.",,,,,,,
+recipe-22,1,Sift the dry ingredients in a bowl.,"Purpose: Prepare the dry ingredients for the batter.
+
+Identify: Dry ingredients are flour, baking soda, salt and sugar.
+
+Actions:
+1. Sift the dry ingredients (flour, baking soda, salt, sugar) into a bowl.
+
+Recovery:
+If lumps remain after sifting, re-sift until the mixture moves freely.",,,,,,,
+recipe-22,2,Make a hole in the middle and add the egg.,"Purpose: Create a center well and introduce the egg to start batter formation.
+
+Identify: Wet ingredients include the egg (and later buttermilk) to be combined.
+
+Actions:
+2.1 Make a hole in the middle of the dry ingredients in the bowl.
+2.2 Add the egg into the hole.
+
+Recovery:
+If the egg shell or contents spill, wipe the sides and proceed to whisking in Step 3.",,,,,,,
+recipe-22,3,Then gradually whisk the wet ingredients into the dry ingredients to form a batter.,"Purpose: Combine wet ingredients with dry ingredients to form a batter.
+
+Identify: Wet ingredients are the egg and buttermilk.
+
+Actions:
+3.1 Gradually whisk the wet ingredients into the dry ingredients to form a batter.
+
+Recovery:
+If small lumps remain after mixing, proceed to Step 4; the batter may still be workable for pancakes.",,,,,,,
+recipe-22,4,"Do not beat when mixing as gluten will appear in the flour, which will prevent the pancakes from rising.","Purpose: Avoid overmixing to keep pancakes rising.
+
+Identify: The instruction cautions against beating the batter during mixing.
+
+Actions:
+4.1 Do not beat when mixing; use a gentle whisking motion to combine until just combined.
+
+Recovery:
+If you are unsure whether the batter is just combined, proceed to Step 5; pancakes may still cook.
+Nonvisual cues: Listen for a gentle, consistent whisking sound and feel the batter texture; it should be just combined with only minor lumps remaining.",,,,,,,
+recipe-22,5,Fry the mixture in hot griddle pan and serve when it is still hot.,"Purpose: Cook pancakes on a hot griddle and serve immediately.
+
+Identify: Use a hot griddle pan for frying; serve pancakes while hot.
+
+Actions:
+5.1 Fry the batter on a hot griddle pan until cooked through.
+5.2 Serve the pancakes immediately while hot.
+
+Recovery:
+If you are unsure whether the pancake is cooked through, continue cooking briefly on the same pan over low heat. Nonvisual cues: Listen for steady, moderate sizzling and a cooked-batter aroma.",,,,,,,
+recipe-23,1,"Gather and prep all ingredients as needed (wash, chop, measure). This helps the cooking process run smoothly.","Purpose: Prepare ingredients so cooking can proceed smoothly.
+
+1) Gather all ingredients listed for the recipe and place them within easy reach on your counter.
+
+2) For each ingredient, wash as needed, then chop or slice as required, and measure the amount you will use with the appropriate measuring tools.
+
+3) Put each prepped ingredient into separate prep bowls or plates in the order you plan to add them during cooking.
+
+4) Have the cutting board, knife, measuring cups, and measuring spoons ready at your prep station and keep your workspace organized.
+
+5) Verify you have washed, chopped, and measured all ingredients and that the prep steps are complete before starting the cooking step. If any item is missing or prep is incomplete, pause and complete that prep before proceeding.",,,,,,,
+recipe-23,2,"Follow the main cooking method for the recipe (bake, sauté, boil, grill, etc.), combining ingredients in the correct order and cooking until done.","Purpose: Complete the dish using the main cooking method, adding ingredients in the correct order and cooking until done.
+
+1) Identify the main cooking method named for the recipe (such as bake, sauté, boil, or grill) and prepare the appropriate cooking vessel or pan.
+
+2) Add ingredients to the cooking vessel in the order you prepared them, keeping them organized so you can add each item without searching.
+
+3) Cook using the chosen method until the dish is finished, according to the method’s completion cue. Do not rely on guesses about times or temperatures.
+
+4) When the cooking method indicates the dish is finished, move to the next step (seasoning or serving) as dictated by the recipe.",,,,,,,
+recipe-23,3,"Taste the dish and adjust seasoning with salt, pepper, or spices as desired.","Purpose: Taste and adjust seasoning to reach your preferred flavor.
+
+1) Take a small tasting portion of the dish.
+
+2) Add salt, pepper, or spices in small increments, then taste again after each adjustment.
+
+3) Repeat steps 2 until the flavor matches your preference, and then proceed to the next step.",,,,,,,
+recipe-23,4,"Transfer to a serving dish, add garnish if using, and serve immediately.","Purpose: Finish and present the dish; transfer, garnish if desired, and serve.
+
+1) Transfer the cooked dish to a serving dish.
+
+2) If using garnish, add it now.
+
+3) Serve immediately and enjoy.",,,,,,,
+recipe-24,1,"Preheat oven to 350°F (175°C). Grease a 9x9 inch baking pan, or line with parchment paper.","Purpose: Preheat the oven and prepare the pan for baking.
+Identify items: oven set to 350°F (175°C); a 9x9 inch baking pan; parchment paper (optional).
+Actions:
+1) Preheat the oven to 350°F (175°C).
+2) Grease a 9x9 inch baking pan, or line with parchment paper.
+Confirmation and recovery:
+- Confirm the oven reads 350°F (175°C) and the pan is greased or lined before proceeding.
+- If the oven will not reach 350°F, retry preheating as needed.
+- If the pan cannot be prepared, use an alternate pan with equivalent capacity and prepare it.",,,,,,,
+recipe-24,2,"In a large bowl, mix melted butter and brown sugar until combined. Beat in egg and vanilla.","Purpose: Combine butter with sugar, then incorporate egg and vanilla to form a cohesive batter.
+Identify items: melted butter (1/2 cup, melted); brown sugar (1 cup, packed); egg (1 large); vanilla extract (1 teaspoon); large bowl.
+Actions:
+1) In a large bowl, mix melted butter and brown sugar until combined.
+2) Beat in the egg and vanilla extract until evenly incorporated.
+Nonvisual cues:
+- The mixture should be smooth and cohesive with no visible lumps.
+Quantities:
+- 1/2 cup unsalted butter, melted
+- 1 cup packed brown sugar
+- 1 large egg
+- 1 teaspoon vanilla extract
+Confirmation and recovery:
+- If the mixture remains grainy or separated, whisk longer until smooth.
+- If egg or vanilla lumps are present, whisk again until fully integrated.",,,,,,,
+recipe-24,3,"Stir in flour, baking powder, and salt, then fold in chocolate chips.","Purpose: Incorporate dry ingredients and evenly distribute chocolate chips.
+Identify items: all-purpose flour (1 cup? not specified in evidence); baking powder (unknown quantity); salt (unknown quantity); semi-sweet chocolate chips (1 cup).
+Actions:
+1) Stir in flour, baking powder, and salt.
+2) Fold in chocolate chips.
+Nonvisual cues:
+- The batter should begin to come together as a cohesive mass; chocolate chips should be evenly distributed.
+Quantities and caveat:
+- The evidence does not provide amounts for flour, baking powder, or salt; confirm exact quantities before continuing to action 2.
+- Chocolate chips: 1 cup (as listed in ingredients).
+Confirmation and recovery:
+- If the dry-ingredient amounts are not known, stop after action 1 to obtain exact quantities before proceeding to action 2.",,,,,,,
+recipe-24,4,"Spread the dough evenly in the prepared pan and bake for 20-25 minutes, until golden brown. Let cool before slicing.","Purpose: Bake the batter in the pan and cut into bars after cooling.
+Identify items: prepared pan; oven; timer set for 20-25 minutes.
+Actions:
+1) Spread the dough evenly in the prepared pan.
+2) Bake for 20-25 minutes, until golden brown.
+Cooling:
+- Let cool before slicing.
+Nonvisual cues:
+- Edges should appear golden brown when baked; use timer as a guide (20-25 minutes).
+Confirmation and recovery:
+- If the bars do not appear golden brown after 25 minutes, continue baking and check again in short intervals; once done, let cool before slicing.",,,,,,,
+recipe-25,1,Preheat oven to 150C. Butter a standard sized cake tin of choice.,"Purpose: Prepare oven and tin for baking.
+Identify: the oven in the kitchen and the standard-sized cake tin.
+
+1) Preheat the oven to 150C and wait until the oven indicates it has reached that temperature.
+
+2) Butter the standard-sized cake tin, coating all inner surfaces.
+
+Confirmation and recovery: If the oven does not reach 150C within a reasonable time, stop and re-check the oven setting. If you cannot butter the tin, stop and reattempt with a different tin.",,,,,,,
+recipe-25,2,"Sift flour, raising agents and spice into a large bowl and stir through sugar.","Purpose: Dry ingredients preparation.
+Identify: a large mixing bowl and a hand-held sifter.
+
+1) Sift flour, raising agents and spice into the large bowl using the sifter.
+
+2) Add the sugar and stir through until the mixture is evenly distributed.
+
+Confirmation: Check there are no dry pockets in the mixture and that the dry ingredients are evenly mixed. If lumps remain, break them up with the spoon.
+
+Recovery: If you cannot complete, pause and re-check identifications or re-sift.",,,,,,,
+recipe-25,3,"Whisk bananas, oil, eggs and vanilla extract until combined.","Purpose: Combine wet ingredients.
+Identify: a bowl containing bananas, oil, eggs and vanilla extract.
+
+1) Whisk the bananas, oil, eggs and vanilla extract in the bowl until combined and the mixture is smooth.
+
+Confirmation: The wet mixture should be uniform with no separation.
+
+Recovery: If separation remains, whisk a bit longer until the mixture is smooth.",,,,,,,
+recipe-25,4,Add to dry ingredients and use wooden spoon to fold through just until combined.,"Purpose: Bring wet and dry ingredients together with minimal mixing.
+Identify: the dry ingredients in their bowl and a wooden spoon.
+
+1) Add the wet mixture to the dry ingredients.
+
+2) Fold with a wooden spoon until just combined. Confirm by touch: the batter should feel smooth and uniform, with no dry flour lumps detectable by touch.
+
+Confirmation: The batter feels smooth and uniform to touch, with no dry flour lumps detected.
+
+Recovery: If batter appears under- or over-mixed, adjust by gentle, brief folding to reach the described state.",,,,,,,
+recipe-25,5,Pour into prepared cake tin and bake for around 50 minutes (check after 40 minutes).,"Purpose: Bake batter to produce a cake.
+Identify: the batter and the prepared cake tin.
+
+1) Pour the batter into the prepared cake tin.
+
+2) Bake in the preheated oven at 150C for about 50 minutes, checking progress after 40 minutes.
+
+Confirmation: The cake batter is in the tin and cooking in the oven; progress will be visible by the timing and oven activity.
+
+Recovery: If the cake has not progressed as expected by 40 minutes, reassess the oven temperature and oven environment before continuing.",,,,,,,
+recipe-25,6,Allow cake to cool in tin for 10 minutes then turn out onto cooling rack. Dust cooled cake with icing sugar if you like.,"Purpose: Cool the cake and complete optional finishing.
+Identify: the cake in the tin, a cooling rack, and optional icing sugar.
+
+1) Cool the cake in the tin for 10 minutes.
+
+2) Turn the cake out onto a cooling rack.
+
+3) If desired, dust the cooled cake with icing sugar.
+
+Confirmation: The cake has been removed from the tin and is resting on a rack; optional icing sugar has been applied if chosen.
+
+Recovery: If the cake sticks to the tin, stop and avoid forcing; consider additional cooling time or gentle edge loosening before attempting to release.",,,,,,,
+recipe-26,1,Preheat the oven to 375°F.,"Purpose: Preheat the oven to 375°F to prepare for baking the Healthy Blueberry Baked Oats.
+
+1) Set the oven temperature to 375°F and start preheating.",,,,,,,
+recipe-26,2,"In a bowl, combine all of the ingredients and mix.","Purpose: To combine all listed ingredients in the bowl and mix until evenly incorporated.
+
+1) In a bowl, add the listed ingredients with their quantities: 2 3/4 cups old fashioned rolled oats; 1 1/2 tbsp chia seeds (optional); 1 tsp baking powder; 1/4 tsp fine salt; 1/2 tsp ground cinnamon; 1/4 tsp ground nutmeg; 1/4 cup maple syrup or honey; 1/2 cup applesauce; 2 large eggs; 1 1/2 cups a2 Milk; 1/4 cup melted unsalted butter or coconut oil; 2 tsp pure vanilla extract; 1 1/4 cups frozen blueberries, do not thaw.
+2) Stir until the mixture is evenly combined.",,,,,,,
+recipe-26,3,Transfer to the prepared dish.,"Purpose: Move the batter from the bowl into the baking dish prepared for cooking.
+
+1) Transfer batter to the prepared dish.",,,,,,,
+recipe-26,4,Bake for 30-35 minutes or until center is set.,"Purpose: Bake the batter until the center is set.
+
+1) Bake in the preheated oven for 30-35 minutes, or until the center is set. Use a timer for 30-35 minutes; check the center is set when the timer ends.",,,,,,,
+recipe-26,5,Let sit for 10 minutes before serving.,"Purpose: Allow the baked oats to rest before serving.
+
+1) Let the dish sit for 10 minutes before serving. Use a timer set to 10 minutes.",,,,,,,
+recipe-26,6,"Top with whipped topping or yogurt and maple syrup, if desired.","Purpose: Add optional toppings to finish and enhance flavor.
+
+1) If desired, top with whipped topping.
+2) If desired, top with yogurt and maple syrup.",,,,,,,
+recipe1-pages-10,1,"Heat a pan over medium high heat. When hot, add the ground beef and onion. As it cooks, crumble the beef.","Purpose: Start building the sauce base by browning beef with onion.
+1. Heat a pan over medium-high heat until hot.
+2. Add 1 pound ground beef and 1/2 small onion to the pan.
+3. Break the beef into small pieces and crumble it as it cooks until browned.
+
+Nonvisual cue: rely on the aroma of browning beef and onion to indicate readiness to proceed to the next step.
+Recovery: if the beef does not brown within a reasonable time, continue cooking on medium-high heat and monitor for browning.",,,,,,,
+recipe1-pages-10,2,"Once browned, turn down the heat. Remove any excess grease.","Purpose: Reduce heat after browning and remove excess grease.
+1. Turn the heat down to medium.
+2. Remove excess grease from the pan.
+
+Nonvisual cue: reduced sizzling as grease is removed.
+Recovery: if grease remains heavy, continue with the next step once you have minimized excess fat.",,,,,,,
+recipe1-pages-10,3,"Add the garlic, Italian seasoning, salt, and pepper to the pan.","Purpose: Season the meat with garlic and herbs for flavor.
+1. Add minced garlic (2 cloves), Italian seasoning (2 teaspoons), salt, and pepper to the pan.
+
+Nonvisual cue: aroma of garlic and herbs developing as seasoning distributes.
+Recovery: if seasonings are not evenly distributed, stir to distribute before proceeding.",,,,,,,
+recipe1-pages-10,4,Pour in the beef broth and deglaze the pan to remove any browned bits.,"Purpose: deglaze with broth to lift browned bits into the sauce.
+1. Pour in 3 cups low-sodium beef broth.
+2. Deglaze the pan by scraping up the browned bits with a wooden spoon until incorporated.
+
+Nonvisual cue: the broth loosens browned bits and combines with the pan liquid.
+Recovery: if browned bits remain stuck, continue deglazing until they loosen.",,,,,,,
+recipe1-pages-10,5,"Add the diced tomatoes, tomato paste, and lasagna noodles.","Purpose: introduce the tomato components and noodles to the simmering base.
+1. Add 28 ounces diced tomatoes.
+2. Add 4 ounces tomato paste.
+3. Break 8 lasagna sheets into pieces and add to the pan.
+
+Nonvisual cue: aroma develops as the tomatoes release steam.
+Recovery: stir to ensure even distribution of tomatoes, paste, and noodles if needed.",,,,,,,
+recipe1-pages-10,6,"Simmer for 20 minutes, stirring occasionally, until the lasagna noodles are cooked.","Purpose: cook the noodles in the sauce until tender.
+1. Bring the mixture to a simmer and cook for 20 minutes, stirring occasionally.
+2. Check that the lasagna noodles are cooked to the desired tenderness before serving.
+
+Nonvisual cue: the timer (20 minutes) is active and you should occasionally stir to prevent sticking.
+Recovery: if noodles are not fully cooked after 20 minutes, continue simmering a few more minutes and test tenderness.",,,,,,,
+recipe1-pages-10,7,"Add the mozzarella cheese, give it a quick toss to incorporate it into the dish, but don’t stir it in. Let sit for 3 minutes. Serve with additional cheese sprinkled on top.","Purpose: finish the dish with melted cheese and a brief rest before serving.
+1. Add 1 cup mozzarella, shredded, and toss quickly to incorporate it into the dish without fully stirring.
+2. Let sit for 3 minutes.
+3. Serve with additional mozzarella sprinkled on top.
+
+Nonvisual cue: cheese melts into the sauce during the 3-minute rest.
+Recovery: if the cheese clumps, stir gently after the 3-minute rest and adjust serving.",,,,,,,
+recipe1-pages-11,1,Grease the baking pan with butter.,"Purpose: Prepare the pan for baking by preventing sticking.
+Identify: You will need a baking pan and butter.
+1. Grease the interior of the baking pan with butter to create a light coating.
+Confirmation: There is a light, even film of butter on the interior of the pan.
+Recovery: If there is no coating, reapply butter and recheck.",,,,,,,
+recipe1-pages-11,2,"Tear the bread into chunks, or cut into cubes, and evenly distribute in the pan.","Purpose: Prepare bread for soaking by creating bite-sized pieces and ensuring even distribution.
+Identify: Bread and pan.
+1. Tear the bread into chunks or cut into cubes.
+2. Evenly distribute the bread across the pan surface.
+Confirmation: Bread pieces are spread across the pan surface with no large gaps.
+Recovery: If bread is clumped, rearrange to achieve more even distribution.",,,,,,,
+recipe1-pages-11,3,Crack the eggs in a big bowl.,"Purpose: Ready eggs for whisking by getting them into a large mixing vessel.
+Identify: Eggs and a large bowl.
+1. Crack the eggs into the large bowl.
+Confirmation: The eggs are in the bowl without shell fragments remaining in the mixture.
+Recovery: If shell fragments are present, remove them and continue.",,,,,,,
+recipe1-pages-11,4,Whisk together using a fork.,"Purpose: Combine eggs and dairy with sugars and vanilla to form a uniform mixture.
+Identify: Eggs, milk, cream, granulated sugar, brown sugar, vanilla; large bowl; fork.
+1. Whisk together the eggs, milk, cream, granulated sugar, brown sugar and vanilla in the large bowl using a fork until well combined.
+Confirmation: The mixture is evenly blended.
+Recovery: If lumps remain, whisk a little longer until smooth.",,,,,,,
+recipe1-pages-11,5,Pour evenly over the bread.,"Purpose: Soak the bread evenly with the egg mixture.
+Identify: Bread in pan; bowl of prepared mixture.
+1. Pour the mixture evenly over the bread in the pan.
+Confirmation: The bread is immersed with the mixture and coverage is even.
+Recovery: If the mixture pools in one area, gently tilt the pan or press bread pieces to redistribute.",,,,,,,
+recipe1-pages-11,6,Cover the pan tightly and store in the fridge until needed (overnight preferably).,"Purpose: Refrigerate the prepared bread-soak mixture to allow soaking overnight.
+Identify: Pan with its cover or lid; fridge.
+1. Cover the pan tightly with a lid or wrap to seal.
+2. Store the pan in the fridge overnight.
+Confirmation: The pan is covered and stored in the refrigerator.
+Recovery: If overnight storage is not possible, extend chill time as allowed by the recipe or proceed with shorter soak if appropriate.",,,,,,,
+recipe1-pages-11,7,"For the topping: Mix the flour, brown sugar, cinnamon, salt and some nutmeg in a separate bowl.","Purpose: Prepare a dry topping by combining flour, brown sugar, cinnamon, salt and nutmeg in a separate bowl.
+Identify: Separate bowl; flour; brown sugar; cinnamon; salt; nutmeg.
+1. Mix flour, brown sugar, cinnamon, salt and nutmeg in the separate bowl.
+Confirmation: The topping ingredients are well combined.
+Recovery: If dry pockets remain, mix a bit longer until evenly distributed.",,,,,,,
+recipe1-pages-11,8,Stir together using a fork.,"Purpose: Combine topping ingredients into a uniform mixture.
+Identify: Topping bowl; fork.
+1. Stir the topping ingredients together in the bowl using a fork until blended.
+Confirmation: The topping is evenly mixed.
+Recovery: If parts remain unmixed, continue stirring until uniform.",,,,,,,
+recipe1-pages-11,9,"Add the butter and with a pastry cutter, blend.","Purpose: Incorporate butter into the topping to create a cohesive mixture.
+Identify: Butter; pastry cutter.
+1. Add the butter to the topping.
+2. Blend with a pastry cutter until the mixture is evenly integrated.
+Confirmation: The butter is fully blended into the topping.
+Recovery: If butter remains in chunks, continue blending until evenly incorporated.",,,,,,,
+recipe1-pages-11,10,Store in a resealable plastic bag in the fridge.,"Purpose: Preserve the prepared topping for later use by refrigeration.
+Identify: Resealable plastic bag; fridge.
+1. Store the topping in a resealable plastic bag in the fridge.
+Confirmation: The topping is stored in a closed bag in the refrigerator.
+Recovery: If the bag leaks, transfer to a new bag and reseal before returning to the fridge.",,,,,,,
+recipe1-pages-12,1,Preheat oven to 350 degrees F (175 degrees C).,"Purpose: Preheat the oven to 350 F (175 C) for baking the casserole.
+Identify: the oven and its bake temperature control.
+Action:
+1) Set the oven to bake at 350 degrees Fahrenheit (175 C) and wait for the oven to indicate it has reached 350 F (beep or preheat indicator).
+
+Recovery: If the oven cannot confirm it has reached 350 F, pause until you can verify the temperature with a readout or thermometer.",,,,,,,
+recipe1-pages-12,2,Grease a 2 quart casserole dish.,"Purpose: Prepare a greased interior to prevent pasta and cheese from sticking.
+Identify: the 2-quart casserole dish.
+Action:
+1) Lightly grease the inside of the 2-quart casserole dish, ensuring a thin, even coating on all interior surfaces.
+
+Recovery: If you cannot grease the dish, pause and verify the dish size and try to apply any available fat to the interior.",,,,,,,
+recipe1-pages-12,3,Bring a large pot of lightly salted water to a boil.,"Purpose: Prepare boiling water for cooking pasta.
+Identify: a large pot with water and added salt.
+Action:
+1) Fill a large pot with water and place it on the stove; add salt to the water (amount not specified), and heat until the water reaches a rolling boil.
+
+Recovery: If the water does not reach a rolling boil, increase heat and recheck until boil is established.",,,,,,,
+recipe1-pages-12,4,Add macaroni and cook for 8 to 10 minutes or until al dente; drain.,"Purpose: Cook pasta to al dente texture for mixing with cheese and sauce.
+Identify: macaroni in boiling water; a pot and a method to drain.
+Action:
+1) Add macaroni to the boiling water.
+2) Cook for 8 to 10 minutes, or until the macaroni is al dente.
+3) Drain the macaroni (into a colander if available).
+
+Recovery: If pasta overcooks or remains undercooked after the time window, follow standard pasta texture checks and adjust cooking time accordingly before draining.",,,,,,,
+recipe1-pages-12,5,Heat the milk in a small saucepan.,"Purpose: Heat 1 1/2 cups of milk for the cheese sauce.
+Identify: 1 1/2 cups milk and a small saucepan.
+Action:
+1) Pour 1 1/2 cups milk into a small saucepan and place on the stove. Heat until the milk is hot (do not boil).",,,,,,,
+recipe1-pages-12,6,"Stir in mustard, Worcestershire sauce, salt, and hot sauce.","Purpose: Flavor the milk with mustard, Worcestershire sauce, salt, and hot sauce to build the cheese sauce base.
+Identify: mustard, Worcestershire sauce, salt, and hot sauce containers.
+Action:
+1) In the hot milk, stir in 1 1/2 teaspoons ground mustard, 1 teaspoon Worcestershire sauce, 3/4 teaspoon salt, and a dash of hot pepper sauce until smooth.",,,,,,,
+recipe1-pages-12,7,Set aside.,"Purpose: Hold the prepared milk-flavor base and set it aside until step 9.
+Identify: the bowl or container holding the mixed milk-flavor base.
+Action:
+1) Set the flavored milk base aside in a separate container, keeping it covered if possible until step 9.",,,,,,,
+recipe1-pages-12,8,Stir in 1 1/2 tablespoons butter and 3 cups cheese into the drained macaroni.,"Purpose: Create a cheesy macaroni base by incorporating butter and cheese into the hot pasta.
+Identify: macaroni (drained), butter, and shredded cheese.
+Action:
+1) Add 1 1/2 tablespoons butter to the drained macaroni and stir until melted.
+2) Add 3 cups shredded cheese and stir until fully blended into the macaroni.",,,,,,,
+recipe1-pages-12,9,Pour the hot milk mixture over the cheese and macaroni.,"Purpose: Combine the hot milk with the cheese-coated macaroni to form a creamy sauce. Identify: the hot milk base from Step 6 and the macaroni with cheese from Step 8.
+Action:
+1) Pour the hot milk mixture over the macaroni and cheese in the bowl and stir to coat evenly.",,,,,,,
+recipe1-pages-12,10,Transfer to prepared baking dish.,"Purpose: Move the combined macaroni, cheese, and milk into the ready baking dish.
+Identify: the prepared baking dish from Step 2.
+Action:
+1) Transfer the mixture to the greased 2-quart casserole dish used in Step 2.",,,,,,,
+recipe1-pages-12,11,Sprinkle remaining 1/2 cup cheddar on top.,"Purpose: Top the dish with extra cheddar cheese for flavor and browning.
+Identify: cheddar cheese reserved for topping.
+Action:
+1) Sprinkle 1/2 cup shredded cheddar evenly over the surface of the filled baking dish.",,,,,,,
+recipe1-pages-12,12,"Combine the bread crumbs with the melted butter, and spread over the top.","Purpose: Prepare a breadcrumb topping and apply it to the casserole top.
+Identify: bread crumbs and melted butter; baking dish top.
+Action:
+1) Mix breadcrumbs with the melted butter until evenly moistened.
+2) Spread the breadcrumb mixture evenly over the top of the casserole.",,,,,,,
+recipe1-pages-12,13,Sprinkle with paprika.,"Purpose: Add a final paprika dusting for color and flavor.
+Identify: paprika shaker or container.
+Action:
+1) Sprinkle a light dusting of paprika over the top of the dish.",,,,,,,
+recipe1-pages-12,14,"Bake in preheated oven for 30 minutes, and then place under the broiler for 1 to 2 minutes.","Purpose: Bake to set the casserole and finish with a brief broil for browning.
+Identify: preheated oven and the casserole dish in the oven, with a broiler element ready.
+Action:
+1) Bake in the preheated oven at 350 F for 30 minutes.
+2) After baking, place under the broiler and broil for 1 to 2 minutes to brown the top.
+
+Recovery: If the top is not browned after the broiler step, monitor closely and extend the broil by short increments only if safe and allowed by your oven; otherwise proceed with serving.",,,,,,,
+recipe1-pages-13,1,Cut the turkey into 1/2-inch pieces. Chop enough of the onion to measure 1/4 cup. Wrap any remaining onion with plastic wrap and refrigerate. Cut the tomatoes into slices.,"Purpose: Prepare turkey, onion and tomato portions for the wraps.
+
+Identify needed items: turkey, onion, plastic wrap, measuring cup, tomatoes. Nonvisual cues: For sizing the turkey, prepare pieces close to 1/2 inch wide by using a 1/2-inch gauge or by measuring with the thumbnail width as a rough guide; ensure pieces are uniform. For the onion, confirm quantity with a 1/4 cup measure and level it with the flat edge; ensure the measured onion fills the cup without overflowing.
+
+Actions:
+1) Cut the turkey into 1/2-inch pieces.
+2) Chop enough onion to fill a 1/4 cup, using a 1/4-cup measure to verify the amount.
+3) Wrap any remaining onion with plastic wrap and refrigerate.
+4) Cut the tomatoes into slices.
+
+Verification and recovery:
+After completing these actions, verify that the turkey pieces are about 1/2 inch, the chopped onion fills 1/4 cup, the remaining onion is wrapped and refrigerated, and the tomatoes are sliced. If any item is not in the expected state, stop and redo the affected action before proceeding to Step 2.",,,,,,,
+recipe1-pages-13,2,"Make the salad kit as directed on the bag, adding the turkey and onion.","Purpose: Assemble the Caesar salad kit with the cooked turkey and onion according to bag directions.
+
+Items here include the Caesar salad kit components and the dressing, cheese, and croutons as listed on the page’s Cook’s Tips. In a large bowl, place 5 cups romaine, 1/2 cup bottled Caesar dressing, 2 tablespoons shredded Parmesan cheese and 1/2 cup seasoned croutons, as directed on the bag. Add the chopped turkey and onion to the bowl and toss until everything is evenly coated with the dressing. Nonvisual cues: For bag components and quantities by touch, rely on cues described in Cook’s Tips image captions: romaine should feel crisp and long; dressing should feel smooth and pourable; Parmesan should feel like fine shreds; croutons should be small dry pieces. To verify quantities by touch, check that the romaine feel corresponds to roughly 5 cups of volume, and that the dressing, cheese, and croutons feel in the amounts listed (1/2 cup dressing, 2 tablespoons cheese, 1/2 cup croutons).
+
+Verification and recovery:
+After tossing, confirm that all kit components are coated with dressing. If some portions are not evenly coated, toss again until coated.",,,,,,,
+recipe1-pages-13,3,"Spoon salad mixture evenly down center of each tortilla to within 2 inches of bottom. Top with tomatoes. Fold up the bottom of the tortilla, then fold over the sides. Secure each with a toothpick if necessary.","Purpose: Assemble the wraps using the prepared salad filling.
+
+Notes: Use eight 10-inch flour tortillas for the wraps. Nonvisual cues: Identify tortillas by their size and smooth texture; they should feel similar in diameter and pliable enough to fold. When folding, perform bottom edge up first, then fold the sides in, keeping the fill contained. If a toothpick is not available, you may skip securing.
+
+Actions:
+1) Spoon the salad mixture evenly down center of each tortilla to within 2 inches of the bottom.
+2) Top with tomatoes.
+3) Fold up the bottom of the tortilla, then fold over the sides.
+4) Secure each with a toothpick if necessary.
+5) Repeat for all tortillas.
+
+Verification and recovery:
+Confirm that each wrap contains the salad filling and is folded and sealed as described. If a toothpick is not available, you may skip securing the wrap.",,,,,,,
+recipe1-pages-14,1,"Sauté the olive oil, garlic, and onion over medium heat in a large nonstick stockpot or Dutch oven.","Purpose: Sauté the olive oil, garlic, and onion to develop flavor for the recipe.
+
+Items needed: 1 teaspoon olive oil, 3 cloves minced garlic, 1/2 cup peeled and diced onion, a large nonstick stockpot or Dutch oven, stove.
+
+Actions:
+1) Place the pot on the stove and set the burner to medium heat.
+2) Add 1 teaspoon olive oil to the pot and swirl to coat the bottom.
+3) Add the minced garlic and the diced onion; sauté, stirring occasionally, until the onion becomes translucent and the garlic is fragrant. Do not let the garlic burn.
+4) If the pan begins to smoke or the garlic starts to brown quickly, reduce the heat to medium-low.
+
+Confirmation and recovery:
+- Confirmation: aromatics are ready when the onion is translucent and the garlic is fragrant.
+- Recovery: if aromatics begin to brown or stick, lower the heat and add a small splash of water or broth to loosen browned bits.",,,,,,,
+recipe1-pages-14,2,"Add the celery and fennel and sauté briefly, then add the tomatoes.","Purpose: soften celery and fennel to build flavor, then introduce tomatoes.
+
+Items needed: celery (1 cup diced), fennel seeds (1 tsp ground fennel seeds), 3 plum tomatoes, cored, seeded, and diced, a large pot.
+
+Actions:
+1) Add 1 cup diced celery and 1 tsp ground fennel seeds to the pot; sauté briefly, stirring to prevent sticking, until they begin to soften.
+2) Add 3 plum tomatoes (cored, seeded, and diced); stir to combine.
+
+Confirmation and recovery:
+- Confirmation: celery and fennel have softened and tomatoes are incorporated with the aromatics.
+- Recovery: if vegetables stick, lower the heat and add a small splash of water or broth to loosen.",,,,,,,
+recipe1-pages-14,3,"Add the broth, chicken, potatoes, and seasonings. Cook at a simmer over medium heat until the chicken is done and the potatoes are tender, about 20-25 minutes.","Purpose: simmer broth, chicken, and potatoes with seasonings until the chicken is cooked through and potatoes are tender.
+
+Items needed: 4 cups low-sodium chicken broth, 2 chicken breasts (diced), 2 potatoes (peeled and diced), pinch of garlic powder, black pepper to taste.
+
+Actions:
+1) Add 4 cups chicken broth, 2 diced chicken breasts, 2 diced potatoes, and the seasonings (pinch of garlic powder and black pepper to taste) to the pot.
+2) Bring to a simmer over medium heat and simmer until the chicken is done and the potatoes are tender, about 20-25 minutes.
+
+Confirmation and recovery:
+- Confirmation: chicken is cooked through and potatoes are tender.
+- Recovery: if not done within 25 minutes, continue simmering and recheck doneness; adjust heat as needed and stir occasionally.",,,,,,,
+recipe1-pages-15,1,"Chill butter, then pulse with flour, salt, and sugar. Add vinegar and ice water until dough comes together. Divide. Chill for one hour.","Purpose: Make a two-crust dough for the pie by combining butter with flour and seasonings, then incorporating vinegar and ice water until the dough forms, dividing, and chilling.
+
+1. Chill the butter until cold.
+2. In a bowl or processor, combine 1 1/2 cups butter (cut into small pieces) with 3 3/4 cups all-purpose flour, 1 1/2 tsp kosher salt, and 2 Tbsp granulated sugar; pulse until the mixture resembles coarse crumbs.
+3. Add 1 1/2 Tbsp apple cider vinegar, chilled, and 6 Tbsp ice water; mix until the dough comes together and holds when pressed.
+4. Divide the dough into two equal portions; shape each into a disk.
+5. Wrap each disk and chill for 1 hour.
+
+Nonvisual cues: The dough should form a cohesive mass when pressed and remain cold to the touch.
+
+Recovery: If the dough does not come together, pause and review ingredient amounts and chilling state before proceeding to division.",,,,,,,
+recipe1-pages-15,2,"Cook onions and carrots in butter until soft. Add garlic and flour, then whisk in wine and simmer.","Purpose: Create a flavorful vegetable base and thickening slurry for the pie filling.
+
+1. In a pot, melt butter and cook 1 medium onion (finely diced) and 2 medium carrots (peeled and diced) in the butter until the vegetables are soft.
+2. Add 4 cloves garlic (minced) and 3 tablespoons all-purpose flour; cook 1 minute while stirring.
+3. Whisk in 3/4 cup white wine (or broth) and simmer until the mixture thickens to a sauce.
+
+Nonvisual cues: The vegetables are tender and the sauce coats the back of a spoon.
+
+Recovery: If onions or carrots do not soften, continue simmering and adjust with a small amount of liquid as needed, ensuring the mixture thickens before proceeding to the next step.",,,,,,,
+recipe1-pages-15,3,"Roll out dough, fill, top with second crust, crimp, and slit.","Purpose: Assemble the pie by lining, filling, sealing, and venting the crust.
+
+1. Roll out the dough from Step 1 to a circle large enough to fit your pie dish.
+2. Spoon and spread the prepared filling from Step 2 (including onions, carrots, garlic, turkey, peas, parsley, thyme, cream, and seasonings as used in the filling) into the crust.
+3. Roll out the second disk of dough and place it over the filling; press the edges to seal with the bottom crust.
+4. Crimp the edges and cut vents in the top crust to allow steam to escape.
+
+Nonvisual cues: The top and bottom crusts are well sealed at the rim and have visible vents on the top.
+
+Recovery: If the dough tears, patch with additional dough and reseal; if the filling shows gaps, adjust edges to prevent leaks before baking.",,,,,,,
+recipe1-pages-15,4,Brush with cream and sprinkle with flaky salt.,"Purpose: Finish the crust with a light glaze and season the top.
+
+1. Brush the top crust with heavy cream (about 2 tablespoons reserved for brushing) to create a glaze.
+2. Sprinkle flaky salt evenly over the brushed surface.
+
+Nonvisual cues: The top crust has an even, light glaze and salt distribution.
+
+Recovery: If the glaze is uneven, redistribute with a gentle brush; avoid pooling cream at edges.",,,,,,,
+recipe1-pages-15,5,Bake at 375°F for about one hour and 15 minutes until golden. Cool 15 minutes before serving.,"Purpose: Bake the assembled pie to doneness and allow it to rest before serving.
+
+1. Preheat and bake the pie at 375°F for 1 hour 15 minutes, or until the top crust is golden and the filling is set.
+2. After baking, allow the pie to cool for 15 minutes before serving.
+
+Nonvisual cues: Oven temperature is 375°F and timer is set for 75 minutes; use the timer to monitor doneness rather than relying on color alone.
+
+Recovery: If the crust browns unevenly or the filling appears underset, rely on the timer and gentle checks for doneness; do not force bake beyond the stated time without evidence.",,,,,,,
+recipe1-pages-1,1,"Whisk together the flour, sugar, baking powder, and salt in a large bowl.","Purpose: to create a uniform dry mix for the pancake batter.
+
+Items you will use: a large mixing bowl; a whisk.
+
+1) In the large bowl, whisk together 1 cup all-purpose flour, 2 tablespoons sugar, 2 teaspoons baking powder, and 1/2 teaspoon salt until evenly dispersed.
+
+2) Confirm the dry ingredients are evenly mixed with no visible pockets of flour.",,,,,,,
+recipe1-pages-1,2,"Whisk together the milk, egg, melted butter, and vanilla extract (if using) in a separate bowl.","Purpose: to create a smooth, evenly combined wet mixture.
+
+Items you will use: a separate mixing bowl; a whisk.
+
+1) In the separate bowl, whisk together 1 cup milk, 1 large egg, 2 tablespoons melted butter, and 1 teaspoon vanilla extract (if using) until smooth.
+
+2) Confirm the wet ingredients are well mixed and free of lumps.",,,,,,,
+recipe1-pages-1,3,Pour the wet ingredients into the dry ingredients and stir until just combined.,"Purpose: to form batter by combining wet and dry ingredients.
+
+Items you will use: the dry ingredient bowl from Step 1; the wet ingredient bowl from Step 2; a spoon or spatula.
+
+1) Pour the wet mixture from Step 2 into the dry mixture from Step 1.
+
+2) Stir gently with a spoon or spatula until just combined; there may be small lumps.
+
+3) Do not overmix. Stop as soon as there are no large pockets of dry flour remaining.",,,,,,,
+recipe1-pages-1,4,Heat a non-stick pan or griddle over medium heat. Scoop 1/4 cup of batter onto the pan for each pancake.,"Purpose: to cook portions of batter into pancakes.
+
+Items you will use: a non-stick pan or griddle; a 1/4 cup batter scoop or measuring cup.
+
+1) Place a non-stick pan or griddle on the stove and heat over medium heat until hot.
+
+2) Use a 1/4 cup measure to scoop batter for each pancake and place portions onto the pan, leaving space between pancakes.",,,,,,,
+recipe1-pages-1,5,Cook until bubbles form on the surface of the pancake and the edges start to dry out. Flip and cook for another 1-2 minutes until golden brown on both sides.,"Purpose: to cook pancakes to doneness.
+
+Items you will use: a spatula for flipping; the pan with batter.
+
+1) Cook the pancake until bubbles appear on the surface and the edges look dry.
+
+2) Flip the pancake with a spatula and cook for 1–2 minutes more, until golden brown on both sides.",,,,,,,
+recipe1-pages-1,6,Repeat with the remaining batter.,"Purpose: to cook all batter into pancakes.
+
+Items you will use: remaining batter; pan and spatula.
+
+1) Repeat steps 4 and 5 with the remaining batter until it is finished.",,,,,,,
+recipe1-pages-2,1,"Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo.","Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,2,Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.,"Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,3,"Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.","Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,4,"Habitant morbi tristique.Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.","Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,5,Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.,"Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,6,"Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.","Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,7,"nibh tristique. Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.","Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-2,8,Donec dictum lectus in ex accumsan sodales.,"Purpose: This step contains no actionable instruction.
+Actions: None.
+Recovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",,,,,,,
+recipe1-pages-3,1,Heat the oven to 160 C,"Purpose: Preheat the oven to 160 C before baking.
+
+1. Set the oven to 160 C using the oven dial or digital control.
+2. Wait for the oven to reach 160 C. If your oven shows a temperature display or indicator, wait until it shows 160 C or until preheating completes. If no readout is available, rely on the manufacturer’s recommended preheat time for your oven.
+3. When the oven indicates 160 C (or preheating completes), proceed to step 2.",,,,,,,
+recipe1-pages-3,2,"Combine butter, brown sugar, white sugar, egg and vanilla, mix thoroughly using a mixer","Purpose: Cream butter and sugars with eggs and vanilla until smooth and well combined.
+
+1. In a mixing bowl, add the butter, brown sugar, white sugar, eggs, and vanilla extract.
+2. Beat with a mixer on medium speed until the mixture is smooth and well combined.",,,,,,,
+recipe1-pages-3,3,"Once combined, add flour and baking soda, mix it again with chocolate bits and a pinch of salt","Purpose: Incorporate dry ingredients and fold in chocolate and salt to form cookie dough.
+
+1. Add flour and baking soda to the creamed mixture.
+2. Mix on low speed until the dry ingredients are just combined.
+3. Fold in chopped chocolate and a pinch of salt until evenly distributed.",,,,,,,
+recipe1-pages-3,4,"Take a scoop of dough, spread it across the trays, make sure it has enough spaces in between","Purpose: Portion dough on trays with adequate spacing for spreading.
+
+1. Use a scoop or spoon to portion dough and place it on prepared baking trays.
+2. Space portions evenly apart on each tray.
+3. If needed, adjust placement to maintain even spacing between portions.",,,,,,,
+recipe1-pages-3,5,Bake for 10-15 minutes until the edge is crispy,"Purpose: Bake cookies until edges are crispy and centers set.
+
+1. Place trays in the preheated oven.
+2. Bake for 10-15 minutes.
+3. Remove cookies from the oven when the edges are crispy and the centers appear set.",,,,,,,
+recipe1-pages-3,6,Let cool for at least 10 minutes on cooling rack,"Purpose: Allow cookies to cool before handling or serving.
+
+1. Transfer cookies to a cooling rack.
+2. Let the cookies cool for at least 10 minutes before handling or serving.",,,,,,,
+recipe1-pages-4,1,"In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.","Purpose: Prepare the pancake batter by combining the dry ingredients.
+
+1. In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt until well combined.
+
+Confirmation: The dry ingredients are evenly mixed with no visible lumps.
+
+Recovery: If lumps persist, whisk briefly in one direction until smooth.",,,,,,,
+recipe1-pages-4,2,"In a separate bowl, whisk together buttermilk, eggs, and vanilla.","Purpose: Prepare the pancake batter by combining the wet ingredients.
+
+1. In a separate bowl, whisk together buttermilk, eggs, and vanilla until smooth.
+
+Confirmation: The wet mixture is smooth and uniform.
+
+Recovery: If small lumps persist, whisk briefly until smooth.",,,,,,,
+recipe1-pages-5,1,Preheat oven to 175°C (350°F) and prepare two 9-inch pans.,"Purpose: Preheat oven to 175°C (350°F) and have two 9-inch pans ready for batter.
+
+1) Preheat the oven to 175°C (350°F). Wait for the oven indicator or timer to confirm it reaches that temperature. If the oven does not reach the target in the expected time, re-check the preheat status and re-try for up to 5 minutes before proceeding.
+2) Have two 9-inch cake pans ready for batter.",,,,,,,
+recipe1-pages-5,2,"Combine the dry ingredients in a bowl. Add milk, oil, eggs, and vanilla to the dry ingredients; mix well.","Purpose: Form batter by combining dry ingredients, then incorporating wet ingredients.
+
+1) In a large bowl, whisk together the dry ingredients with quantities: 2 cups flour; 3/4 cup cocoa powder; 2 cups sugar; 2 tsp baking powder; 1 1/2 tsp baking soda; 1 tsp salt.
+2) In a separate bowl, whisk together the wet ingredients: 1 cup milk; 1/2 cup vegetable oil; 2 eggs; 1 tsp vanilla.
+3) Add the wet ingredients to the dry ingredients and mix until the batter is smooth and evenly combined.",,,,,,,
+recipe1-pages-5,3,Stir in boiling water until batter is smooth. Divide batter into pans and bake for 30–35 minutes. Cool.,"Purpose: Finish batter preparation, bake, and begin cooling.
+
+1) Stir in 1 cup boiling water until the batter is smooth.
+2) Divide the batter evenly between the two prepared pans.
+3) Bake at 175°C (350°F) for 30–35 minutes. Nonvisual cue: perform toothpick test; if the toothpick comes out clean or with a few moist crumbs, the cake is done; if not, bake 3–5 minutes more and re-test.
+4) Remove pans from the oven and cool on a rack until completely cooled.",,,,,,,
+recipe1-pages-5,4,"Beat butter, powdered sugar, cocoa powder, and cream until fluffy.","Purpose: Prepare frosting.
+
+1) In a bowl, beat 1 cup butter, 3 1/2 cups powdered sugar, 1/2 cup cocoa powder, and 1/2 cup heavy cream until fluffy.",,,,,,,
+recipe1-pages-5,5,Frost and assemble the cake.,"Purpose: Finish the cake by frosting and assembling.
+
+1) Frost and assemble the cake. Nonvisual cue: frosting should be even on top and sides; if the frosting appears uneven, re-spread. Recovery: if the cake layers shift, re-stack with a thin layer of frosting and re-apply.",,,,,,,
+recipe1-pages-6,1,"Pour the heavy whipping cream into the mixer bowl. Using the whisk attachment, beat on medium speed until the cream separates into butter and buttermilk. You will notice the following stages: Foamy • Thickened Cream • Whipped Cream • Grainy Whipped Cream • Butter & Buttermilk Separation. Time: Approximately 8–12 minutes.","Purpose: To separate heavy whipping cream into butter and buttermilk.
+
+Required items: heavy whipping cream; mixer with whisk attachment; mixer bowl.
+
+Procedure:
+1) Attach the whisk attachment to the mixer and place the mixer bowl in position.
+2) Pour the heavy whipping cream into the mixer bowl.
+3) Run the mixer on medium speed and beat until separation into butter and buttermilk is complete, approximately 8–12 minutes.
+Nonvisual cues and confirmation:
+- If you cannot see the mixture clearly, listen for a change in sound: the whisk will move more slowly as butter forms and buttermilk pools. You should also feel the mass change as butter forms and pulls away from the liquid. When the mixture no longer has a milk-like feel and forms a cohesive lump, butter and buttermilk have separated.
+Recovery:
+- If separation does not occur within 12 minutes, stop the mixer and verify that the whisk is securely attached and the bowl is suitable for the mixer. Do not proceed to step 2 until separation is achieved.",,,,,,,
+recipe1-pages-6,2,"Place a fine mesh strainer over a bowl. Pour the contents through the strainer. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.","Purpose: Separate butter from the buttermilk and reserve the buttermilk for future use.
+
+Required items: fine mesh strainer; bowl.
+
+Procedure:
+1) Place a fine mesh strainer over a bowl.
+2) Pour the contents from Step 1 through the strainer into the bowl, so the butter stays in the strainer and the buttermilk collects in the bowl. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.
+
+Nonvisual cues:
+- Nonvisually confirm separation: you should feel a lump of butter in the strainer and a liquid buttermilk collecting in the bowl. If you tilt the strainer slightly, the liquid should run freely while butter remains as a solid mass.
+
+Recovery:
+- If the butter does not separate into a lump in the strainer or the buttermilk is not clearly separated, stop and verify the cream separation in Step 1 before retrying.",,,,,,,
+recipe1-pages-6,3,Return the butter to a clean bowl. Cover with ice-cold water and press the butter with a spatula. Drain the cloudy water. Repeat until the water runs mostly clear.,"Purpose: Wash the butter to remove residual buttermilk.
+
+Required items: butter (from Step 2, in a clean bowl); ice-cold water; spatula; clean bowl.
+
+Procedure:
+1) Return the butter to a clean bowl.
+2) Cover the butter with ice-cold water and press the butter with a spatula to wash it.
+3) Drain the cloudy water.
+4) Repeat washing and draining until the water runs mostly clear.
+
+Nonvisual cues:
+- While washing, you should feel the butter become more cohesive as residual liquid is removed; the water will gradually become clearer. If you cannot see, listen for a slight slosh in the water as you agitate. Stop when the water runs clear to your touch or when you no longer feel any milky residue in the butter.
+
+Recovery:
+- The washing is complete when the water runs mostly clear. If the water remains cloudy after multiple washes, stop and verify that the butter was formed correctly in Step 1 and that you are using fresh ice-cold water.",,,,,,,
+recipe1-pages-6,4,Stir in sea salt if desired. Mix into the butter.,"Purpose: Season the butter, if desired, and incorporate the salt evenly.
+
+Required items: sea salt (optional); butter.
+
+Nonvisual cues:
+- Feel the butter for even salt distribution; it should become uniformly smooth as salt is integrated.
+- If you cannot visually confirm, listen for a subtle hum from the mixer and feel the texture for uniform consistency.
+- If salt distribution seems uneven, stop and mix for a few more seconds, then recheck by feeling for uniform texture.
+
+Procedure:
+1) If desired, add sea salt to the butter.
+2) Mix until the salt is evenly incorporated.
+
+Recovery:
+- If salt does not appear evenly distributed, continue mixing until incorporation is even. If you chose not to add salt, proceed to the next step.",,,,,,,
+recipe1-pages-6,5,"Transfer to a butter crock, butter dish, or airtight container. Refrigerate any extra butter not being used immediately.","Purpose: Store butter for later use.
+
+Required items: butter; storage container such as a butter crock, butter dish, or airtight container.
+
+Procedure:
+1) Transfer the butter to a butter crock, butter dish, or airtight container.
+2) Refrigerate any extra butter not used immediately.
+
+Recovery:
+- Ensure the container is closed and placed in the refrigerator.",,,,,,,
+recipe1-pages-7,1,Preheat oven to 350 degrees F (175 degrees C). Grease and flour a 9x9 inch pan or line a muffin pan with paper liners.,"Purpose: Preheat the oven and prepare the baking pan for batter.
+1. Preheat the oven to 350°F (175°C). If your oven has a preheat indicator, wait for it to signal that the oven has reached 350°F; if you have an oven thermometer, verify the reading shows 350°F before proceeding.
+2. Prepare the pan: If using a 9x9 inch pan, grease the pan lightly with fat and flour it to coat all surfaces. If using a muffin pan, line the cups with paper liners.
+
+Confirmation and recovery: Confirm the oven has reached 350°F and the pan is prepared as described before continuing with the recipe. If the oven will not reach 350°F, stop and verify the appliance or try again after addressing the cause. If the pan cannot be prepared as described, stop and complete the required pan preparation before proceeding.",,,,,,,
+recipe1-pages-8,1,"In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.","Purpose: Prepare the dry ingredient base for the batter.
+
+Required items: 2 cups all-purpose flour; 3 tablespoons sugar; 2 teaspoons baking powder; 1/2 teaspoon baking soda; 1/2 teaspoon salt.
+
+In a large bowl, whisk together 2 cups all-purpose flour, 3 tablespoons sugar, 2 teaspoons baking powder, 1/2 teaspoon baking soda, and 1/2 teaspoon salt until well combined.
+
+Recovery: If any lumps of dry flour remain after whisking, whisk briefly again to finish mixing.
+
+Confirmation: The dry ingredients are evenly distributed with no large pockets of unmixed flour.",,,,,,,
+recipe1-pages-8,2,"In a separate bowl, whisk together buttermilk, eggs, and vanilla.","Purpose: Combine wet ingredients to form the liquid portion of the batter.
+
+Required items: 2 1/4 cups buttermilk; 2 large eggs; 1 teaspoon vanilla extract.
+
+In a separate bowl, whisk together 2 1/4 cups buttermilk, 2 large eggs, and 1 teaspoon vanilla extract until just combined.
+
+Recovery: If the ingredients do not fully incorporate, whisk briefly again to finish.
+
+Confirmation: The wet ingredients are smooth and uniformly mixed with no separation.",,,,,,,
+recipe1-pages-9,1,"Whisk together soy sauce, honey, oil, ginger, and water in a small bowl. Set aside.","Purpose: Prepare the sauce for later use.
+
+Identify items: small bowl, 2 tablespoons low-sodium soy sauce, 2 tablespoons honey, 1 teaspoon olive oil, 1/2 teaspoon ground ginger, 1 tablespoon water.
+
+Actions:
+1) In the small bowl, whisk together 2 tablespoons low-sodium soy sauce, 2 tablespoons honey, 1 teaspoon olive oil, 1/2 teaspoon ground ginger, and 1 tablespoon water until smooth. Set aside.
+2) Confirm the mixture is smooth and uniform. If needed, whisk briefly again.
+
+Recovery: If you spill any sauce, wipe the area and start over with the same ingredients if needed.",,,,,,,
+recipe1-pages-9,2,"Season chicken with salt and pepper. Heat oil in a 10"" skillet over medium-high heat 30 seconds. Add chicken and saut e9 until cooked through, about 4 minutes.","Purpose: Brown and cook the chicken until it is cooked through.
+
+Identify items: salt shaker, pepper, chicken, 10-inch skillet, oil.
+
+Actions:
+1) Season the chicken with salt and pepper.
+2) In a 10-inch skillet, heat a small amount of oil over medium-high heat for 30 seconds. Use a timer to track the 30 seconds.
+3) Add the chicken to the hot skillet and sauté until cooked through, about 4 minutes.
+
+Recovery: If the chicken is not cooked through after about 4 minutes, continue cooking in 30-second increments until done. If the oil begins to smoke, reduce the heat and continue cooking with care.",,,,,,,
+recipe1-pages-9,3,"Add onions, broccoli, and garlic to skillet. Cook, stirring occasionally, one minute until vegetables are crisp-tender.","Purpose: Add vegetables and cook briefly to crisp-tender.
+
+Identify items: onions, broccoli, garlic, skillet.
+
+Actions:
+1) Add onions, broccoli, and garlic to the skillet.
+2) Cook, stirring occasionally, for 1 minute, until vegetables are crisp-tender.
+
+Recovery: If the vegetables are not crisp-tender after 1 minute, continue cooking in 15–30 second increments until the desired crisp-tender texture is reached.",,,,,,,
+recipe1-pages-9,4,"Add cashews and sauce. Cook until mixture comes to a light boil, then reduce heat to low and simmer 3 minutes. Enjoy on a medium plate with cooked rice.","Purpose: Finish the dish by adding cashews and sauce, bringing to a light boil, then simmering.
+
+Identify items: cashews, sauce, skillet, rice.
+
+Actions:
+1) Add cashews to the skillet.
+2) Add the sauce from Step 1 to the skillet.
+3) Cook until the mixture comes to a light boil.
+4) Reduce heat to low and simmer 3 minutes.
+5) Serve on a medium plate with cooked rice.
+
+Recovery: If the sauce does not come to a light boil, adjust the heat and continue simmering until the 3-minute simmer completes.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,1,"Put the cream, cream stabiliser, vanilla, and sugar or icing sugar in a bowl. Beat for 2 minutes on high until soft peaks form (or a little longer if you want stiff peaks).","Purpose: Whip cream with stabiliser and sugar to soft peaks (and optionally stiff peaks).
+
+1) Place the cream, cream stabiliser powder, vanilla, and sugar (or icing sugar) in a bowl.
+2) Beat on high with an electric mixer for 2 minutes, or a little longer if you want stiff peaks, until soft peaks form.
+
+Nonvisual cues: Use a bowl and mixer; you will feel the mix thickening as peaks form.
+
+If you want stiffer peaks, continue beating briefly after soft peaks appear until stiff peaks form.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,2,Holds its structure for up to 3 days in the fridge.,"Purpose: Store whipped cream for later use.
+
+Nonvisual cues: The fridge environment.
+
+1) Store the whipped cream in the fridge for up to 3 days.
+
+Feedback and recovery: None.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,3,"Place the cream, mascarpone, and icing sugar or sugar and vanilla in a bowl. Beat until it is the stiffness you are after (1 1/2 minutes if you want soft peaks (kind of dollops) or 2 minutes for stiff peaks (for piping)).","Purpose: Beat to reach the stiffness you are after using the mascarpone method.
+
+1) Place the cream, mascarpone, and icing sugar or sugar and vanilla in a bowl.
+2) Beat for 1 1/2 minutes for soft peaks or 2 minutes for stiff peaks; continue beating briefly if needed to reach the desired stiffness.
+
+Nonvisual cues: Ingredients and bowl are identified; you’ll hear the mixer and feel the mix thickening as it reaches stiffness.
+
+If stiffness is not reached in the specified time, continue beating briefly until the desired stiffness is achieved.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,4,Holds its structure for up to 3 days in the fridge.,"Purpose: Store the stabilised whipped cream for later use.
+
+Nonvisual cues: The fridge environment; use refrigeration to preserve texture.
+
+1) Store the whipped cream in the fridge for up to 3 days.
+
+Feedback and recovery: None.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,5,Place the water in a small bowl and sprinkle the gelatin over. Mix to dissolve then leave for 5 minutes to bloom - it will turn into a rubbery lump.,"Purpose: Bloom the gelatin for setting stabilisation.
+
+1) Place water in a small bowl.
+2) Sprinkle gelatin over the water.
+3) Mix to dissolve.
+4) Leave for 5 minutes to bloom — it will turn into a rubbery lump.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,6,Microwave for 10 to 15 seconds to melt. Stir in 1 tbsp cream to cool it down.,"Purpose: Melt the gelatin and begin cooling before adding to whipped cream.
+
+1) Microwave the gelatin mixture 10 to 15 seconds to melt.
+2) Stir in 1 tablespoon cream to cool it down.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,7,"Put the cream, vanilla, and sugar or icing sugar in a bowl. Beat for 1 minute until quite foamy, then add the gelatine liquid. Keep beating until it is the stiffness you are after - about 30 seconds for soft peaks, or 1 minute for stiff peaks (for piping)).","Purpose: Create a foamy stabilized whipped cream using gelation liquid to reach the desired stiffness.
+
+1) Put the cream, vanilla, and sugar (or icing sugar) in a bowl.
+2) Beat for 1 minute until quite foamy.
+3) Add the gelatin liquid.
+4) Keep beating until it is the stiffness you are after — about 30 seconds for soft peaks, or 1 minute for stiff peaks (for piping).",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,8,"Use immediately as you would regular cream (eg decorating cakes, piping, spreading).","Purpose: Use stabilised whipped cream immediately.
+
+Nonvisual cues: It should be ready for immediate use in decorating or piping.
+
+1) Use immediately as you would regular cream (e.g., decorating cakes, piping, spreading).
+
+Feedback and recovery: None.",,,,,,,
+Stabilised whipped cream - RecipeTin Eats,9,"Keep for use later - immediately transfer into a piping bag or bowl for use the next day. Important: DO NOT STIR before use, it breaks the cream and makes it watery.","Purpose: Store stabilised whipped cream for later use and avoid stirring before use.
+
+1) Transfer to a piping bag or bowl for use the next day.
+2) Do not stir before use.",,,,,,,
+Thai Dipping Sauce - Nam Jim Jaew - RecipeTin Eats,1,Mix all the ingredients together until the sugar is dissolved.,"Purpose: Dissolve the sugar by mixing all ingredients. In a mixing bowl, combine tamarind puree (1 tbsp), fish sauce (2 tbsp), lime juice (2 tbsp), brown sugar or palm sugar (2 tbsp), hot water (1 tbsp), garlic (1 tsp, finely minced), green onion (1 1/2 tbsp, finely minced), eschalots (1 tbsp, finely minced), and red Birds Eye chilli (1/2 to 2 tsp, seeds removed, finely minced, optional); stir until the sugar is dissolved. If any sugar crystals remain, continue stirring until dissolved.",,,,,,,
+Thai Dipping Sauce - Nam Jim Jaew - RecipeTin Eats,2,Set aside for 30 minutes or longer to let the flavours meld.,Purpose: Let the flavours meld. Transfer the mixture to a container and set a timer for 30 minutes (or longer) to let the flavours meld.,,,,,,,
+Thai Dipping Sauce - Nam Jim Jaew - RecipeTin Eats,3,"Substitute with an extra squeeze of lime juice plus a teaspoon of ketchup (thickens and is the right colour, and the lime adds extra sour. This is my secret sub for Pad Thai too. Works so well!)","Purpose: Adjust as a substitution to enhance sourness and thickness. Add an extra squeeze of lime juice and 1 teaspoon ketchup to the sauce; this thickens and gives the right colour, and increases sourness.",,,,,,,
+Thai Dipping Sauce - Nam Jim Jaew - RecipeTin Eats,4,"Eschalots - Also known as French onions, called \u001cshallots\u001d in the US. The ones that look like baby onions, they are not as harsh as regular onions, and also finer so good when you want little bits in sauces. Not to be confused with what some people in Australia call \u001cshallots\u001c ie the long green onions.",Purpose: Informational content only. No action required.,,,,,,,
+Thai Dipping Sauce - Nam Jim Jaew - RecipeTin Eats,5,"Spiciness - This sauce is often spicy in Thailand but it doesn't mean it has to be! Feel free to skip the chilli. You can also use dried chili flakes. To control the spiciness, start with less and add more to taste.","Purpose: Control spiciness. Adjust the spiciness to taste by starting with less chili (fresh or dried flakes) or skipping it, then adding more gradually until the heat matches your preference.",,,,,,,
+Thai Dipping Sauce - Nam Jim Jaew - RecipeTin Eats,6,Storage - Keeps for 2 days in the fridge. Not suitable for freezing (fresh flavours lost!).,Purpose: Store the sauce safely. Transfer to a fridge-safe container and refrigerate for up to 2 days; do not freeze.,,,,,,,
+White Christmas Rocky Road - RecipeTin Eats,1,"Grease a 20cm/8"" square pan with butter. Line the pan with baking paper (parchment paper) with overhang to make it easier to lift out later.","Purpose: Prepare the pan for the rocky road by greasing and lining so the finished slab can be removed easily.
+
+Actions:
+1) Grease the 20 cm (8 inch) square pan with butter.
+2) Line the pan with baking paper (parchment paper), leaving an overhang to lift out later.
+
+Confirmation and recovery:
+- Check that the parchment lies flat and provides an overhang for lifting.
+- If the parchment lifts, tears or wrinkles, reline the pan with fresh parchment.",,,,,,,
+White Christmas Rocky Road - RecipeTin Eats,2,Set aside 8 or so of the nicest glacé cherries. Finely chop about 1 tablespoon of the pistachios.,"Purpose: Reserve toppings for topping and prep add-ins.
+
+Actions:
+1) Set aside about 8 glacé cherries.
+2) Finely chop about 1 tablespoon pistachios.
+
+Confirmation and recovery:
+- Ensure cherries are set aside and pistachios are finely chopped.
+- If pistachios are not finely chopped, continue chopping.",,,,,,,
+White Christmas Rocky Road - RecipeTin Eats,3,"Place chocolate and oil in a heatproof bowl. Microwave in 30 second increments, stirring in between, until melted and smooth.","Purpose: Melt the chocolate with oil until smooth.
+
+Actions:
+1) Place chocolate and 2 tablespoons grapeseed oil in a heatproof bowl.
+2) Microwave in 30-second increments, stirring between intervals, until melted and smooth.
+
+Confirmation and recovery:
+- Confirm the mixture is melted and smooth before proceeding.
+- If not melted after the increments, continue microwaving in 30-second bursts, stirring between each, until smooth.",,,,,,,
+White Christmas Rocky Road - RecipeTin Eats,4,Stir the Add-ins into the melted chocolate. Pour the chocolate mixture into the pan and spread it evenly.,"Purpose: Combine add-ins with melted chocolate and spread into pan.
+
+Actions:
+1) Stir the glacé cherries and pistachios into the melted chocolate until evenly distributed.
+2) Pour the chocolate mixture into the prepared pan and spread it evenly across the base.
+
+Confirmation and recovery:
+- Ensure the top surface is even.
+- If uneven, use a spatula to level the surface.",,,,,,,
+White Christmas Rocky Road - RecipeTin Eats,5,Top the surface with the reserved glacé cherries. Sprinkle chopped pistachios over the top.,"Purpose: Add decorative and flavor toppings to the surface.
+
+Actions:
+1) Top the surface with the reserved glacé cherries.
+2) Sprinkle chopped pistachios over the top.
+
+Confirmation and recovery:
+- Confirm toppings are visible and evenly placed.
+- If distribution is uneven, adjust with clean fingers or a spatula.",,,,,,,
+White Christmas Rocky Road - RecipeTin Eats,6,Refrigerate the pan for 3 hours or until firm. Lift out of the pan using the paper overhang.,"Purpose: Chill until firm and enable removal from the pan.
+
+Actions:
+1) Refrigerate the pan for 3 hours or until firm.
+2) Lift the slab out of the pan using the parchment overhang.
+
+Confirmation and recovery:
+- The slab should be firm and release cleanly when lifted by the overhang.
+- If not firm after 3 hours, continue chilling until firm and then attempt removal again.",,,,,,,

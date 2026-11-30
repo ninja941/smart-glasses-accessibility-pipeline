@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Heat and mash - Place ingredients in a small saucepan over medium heat. As it heats up, the raspberries will release liquid. Once the liquid is simmering and the raspberries soften, mash them up with a fork.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions and never states a high-level purpose such as 'make raspberry coulis'."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) place ingredients in a small saucepan over medium heat; (2) mash raspberries with a fork after liquid simmers and berries soften."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identifiable from this step text; all objects are ordinary visual cues."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Heats until liquid simmers, raspberries soften, then mashes. No quantities given but sequence and conditions are specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Simmer for 3 minutes. Puree with stick blender (you can do this in the saucepan if the head of the stick blender is submerged, else, transfer mixture to a jug).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose such as 'make a smooth coulis'."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) simmer for 3 minutes; (2) puree with stick blender, either in saucepan or in a jug after transfer."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identifiable from this step text; all objects are ordinary visual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies simmer time and method for puréing; lacks exact blade speeds or puree texture guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery steps."
+            }
+          },
+          "3": {
+            "step_text": "Strain into a bowl (optional), pressing out as much coulis as you can. Discard seeds.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; implies removing seeds."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) strain into a bowl (optional); (2) press to extract as much coulis as possible and discard seeds."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identifiable from this step text; straining is a common visual cue but not described as nonvisual."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Provides an optional strain and a defined end state (seeds discarded); lacks details on acceptable seeds amount or final consistency."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery instructions if seeds remain."
+            }
+          },
+          "4": {
+            "step_text": "Cool fully on the counter then refrigerate until required, it will thicken. Once cool, you can thin with a little water if needed. Typically served cold, but it can also be used warm!",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Intended to describe cooling and chilling to thicken and usage temperature."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) cool fully on the counter; (2) refrigerate until required; (3) optional thinning with water after cooling."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identifiable from this step text; references are temperature and storage actions."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies cooling and chilling; mentions thinning if needed and typical serving temp but lacks precise timing for refrigeration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit verification of thickness or taste, nor recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear with no explicit checkpoints; resumability is partial."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and containers remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.625,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.25,
+            "step_atomicity": 0.4583
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4761",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5369",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

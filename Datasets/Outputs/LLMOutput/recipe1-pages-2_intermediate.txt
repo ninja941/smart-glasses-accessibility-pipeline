@@ -1,0 +1,1338 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Habitant morbi tristique.Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "nibh tristique. Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that the step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction provides a recovery path directing to the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues are provided or required in the transformed step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is non-actionable; no atomic actions to decompose."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    }
+  ],
+  "summary": "Eight transformed records evaluated. All preserve original meaning (source_fidelity = pass) but blind usability fails due to reliance on an image for executable steps. All ammo dimensions show IE/EPS/FRS addressed; NVC/SA not_applicable. Overall accepted = false because blind_usability failures prevent usable guidance."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Habitant morbi tristique.Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "nibh tristique. Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step contains no executable actions to decompose; no atomic actions present."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues or tactile guidance are provided to identify or manipulate elements."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery path directs user to consult the recipe image for actionable steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    }
+  ],
+  "summary": "Eight transformed steps were evaluated. Each step declares there is no actionable content in the text and directs the user to follow the Directions in the recipe image. Blind usability is not achievable from the textual step alone since it relies on an image, so all steps fail on that dimension. IE, EPS, and FRS improvements are addressed for all steps, while NVC is not addressed and SA is not applicable because no decomposition is required. Overall, step_pass is false for all steps, indicating further revisions are needed to provide nonvisual guidance and executable actions."
+}
+
+Revision 2/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Habitant morbi tristique.Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales. Pellentesque habitant morbi tristique.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "nibh tristique. Nunc nulla velit, feugiat vitae ex quis, lobortis porta leo. Donec dictum lectus in ex.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Donec dictum lectus in ex accumsan sodales.",
+      "final_instruction": "Purpose: This step contains no actionable instruction.\nActions: None.\nRecovery: To execute the avocado toast, follow the Directions shown in the accompanying recipe image (page 1), starting with Step 1 in that Directions list.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states that this step has no actionable content and no defined outcome."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies that there are no execution details to perform any action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a recovery path by directing the user to consult the recipe image for actionable steps."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 2/2 — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction explicitly states there is no actionable content or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The transformation decomposes the step into Purpose/Actions/Recovery within the same record."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "No execution details are provided; the step is non-actionable."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance directs to consult the recipe image for actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cue guidance is provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    }
+  ],
+  "summary": "Eight transformed records were produced aligning with source steps 1-8. Each record preserves the original meaning (no actionable content in the text, directing to the recipe image for directions) but fails blind usability due to reliance on non-accessible image directions. All AMMO dimensions IE, SA, EPS, and FRS are addressed; NVC remains not_addressed. Since blind_usability is fail for all steps, step_pass is false for every record and the overall acceptance is false."
+}

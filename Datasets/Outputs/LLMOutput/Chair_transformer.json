@@ -1,0 +1,215 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Insert and push each wheel into the base.",
+      "final_instruction": "Purpose: Create a stable rolling base.\n\n1) Identify the large five‑spoke, star‑shaped base with a raised center hub (Wheel Base, 5). Lay it flat on a stable surface with the raised center hub facing up.\n2) Identify one of the five small double‑wheel casters with a short straight stem on top (Wheels, 6). There are five wheels total.\n3) Trace each spoke of the star base to its rounded outer tip. At or near each tip, confirm there is a round receiving opening or socket by touch before inserting anything. Do not proceed at a tip where you cannot confirm an opening.\n4) For each of the five wheels: hold the rounded wheel body (not the short stem), align the stem straight into a confirmed socket, and press straight down until the stem bottoms out or cannot go farther under firm hand pressure.\n5) Confirmation: Tug each wheel gently outward; it should feel retained. Set the base on its wheels and press lightly around the rim; it should sit level with no wheel loose.\n6) Recovery: If a wheel will not start, re‑confirm you are at a socket on a spoke tip, square the stem so it is perpendicular to the base, and press again. If it still will not seat or a socket cannot be located, stop and obtain visual confirmation of the socket locations to avoid damage. Do not hammer or force the stem.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the step purpose: “Create a stable rolling base.”"
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for both items: a five‑spoke base with a raised hub (Wheel Base, 5) and small casters with short stems (Wheels, 6), plus where to feel for sockets at spoke tips."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified orientation (hub up), quantity (five wheels), where to insert (confirmed sockets at spoke tips), and the motion (press straight until the stem bottoms out)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added checks (gentle tug on each wheel and level sit of the base) and safe recovery (re‑confirm socket, square the stem, avoid forcing)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Remove the red protective cap on the top of the base if present. Insert the hydraulic lift cylinder into the center of the base.",
+      "final_instruction": "Purpose: Prepare the base to accept the lift post and seat assembly.\n\n1) With the star‑shaped base set flat and the raised center hub facing up (Wheel Base, 5), feel at the center for any loose protective cap or plug covering the opening. If present, lift it straight off and set it aside.\n2) Identify the long smooth round post with stepped diameters (Hydraulic Lift Cylinder, 10). Hold it near the middle for control.\n3) Lower one end of the cylinder straight into the center opening of the hub on the base until it seats and stands upright. Keep fingers clear of the gap between the cylinder and hub while lowering.\n4) Confirmation: When lightly wiggled side‑to‑side, the cylinder should feel centered in the hub and should not lift out easily under its own weight.\n5) Recovery: If the cylinder will not enter, re‑check that the central opening is clear of any cap or debris and that you are lowering straight down. If it still resists or rocks excessively after insertion, stop and seek visual confirmation to avoid damaging the hub or cylinder.\nNote: The instructions later refer to inserting the “top” of the cylinder into the control unit. This step does not specify which end is the “top” by touch; if you need to verify that orientation now, obtain confirmation before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: preparing the base to accept the lift and seat assembly."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Gave tactile identifiers for the base’s central hub/cap and the long stepped cylinder (Hydraulic Lift Cylinder, 10)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified base orientation (hub up), cap removal by touch if present, straight‑down insertion into the center opening, and finger‑safety during lowering. Also noted the unresolved top‑end orientation explicitly."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided nonvisual checks (centered feel, not lifting out easily) and recovery actions (clear cap/debris, straighten insertion, seek confirmation if resistance persists)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Place the telescoping cover over the hydraulic lift cylinder.",
+      "final_instruction": "Purpose: Shroud the lift cylinder.\n\n1) Identify the short hollow cylindrical sleeve with a wide open rim (Telescoping Cover, 11).\n2) Locate the upright cylinder already seated in the base (Hydraulic Lift Cylinder, 10).\n3) Hold the cover by its side wall, center its hollow opening over the cylinder, and lower it straight down so the cover surrounds the cylinder. Do not force it; it should slide freely.\n4) Confirmation: The cover should rest around the cylinder and move freely up and down a small amount without binding.\n5) Recovery: If the cover snags, lift it back off, check that nothing is caught between the cover and the cylinder, and try again with the cover kept vertical.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: shrouding the lift cylinder."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification for the telescoping cover as a hollow sleeve (Telescoping Cover, 11) and referenced the already‑installed cylinder by touch."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the alignment (center hollow over cylinder) and motion (lower straight down, do not force)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a nonvisual confirmation (free sliding without binding) and recovery guidance if it snags."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Remove the pre-assembled bolts and washer from the seat back with the hex wrench.",
+      "final_instruction": "Purpose: Free the backrest’s mounting points and collect the hardware for re‑use.\n\n1) Identify the tall back panel with a rounded top and long side wings (Backrest, 1). Place it face down on a clean, padded surface to protect upholstery and expose the side attachment areas.\n2) Identify the small L‑shaped driver (Hex Wrench, 12). Seat its working end fully into each bolt’s hex socket before turning.\n3) Along the left and right side attachment areas of the backrest, remove the pre‑assembled bolts and their washers with the hex wrench. Keep all removed bolts and washers together in a small container for the next step.\n4) Confirmation: By touch, each side attachment area should present open threaded holes with no bolts remaining.\n5) Recovery: If a bolt is hard to turn, re‑seat the hex wrench fully, use the longer arm for more leverage, and apply steady pressure. If it still will not move, stop to avoid stripping the socket and obtain assistance.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: freeing mounting points and saving hardware for re‑use."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided tactile identification of the backrest (Backrest, 1) and the hex wrench (Hex Wrench, 12), and where to feel for the side attachment areas."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified protecting the surface, fully seating the wrench in the socket, removing bolts from both sides, and storing hardware for re‑use."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a tactile check (open threaded holes) and recovery guidance for stuck bolts without inventing tools or torque."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Remove the protective foam covers from the brackets of the seat base. Position the backrest carefully between the brackets. Insert all 4 bolts (2 on each side) and bring to a loose fit with the hex wrench. Tighten each bolt simultaneously until all are snug.",
+      "final_instruction": "Purpose: Attach the backrest to the seat base securely and evenly.\n\n1) Identify the wide padded seat with two upright rear brackets (Seat Base, 2). At the rear brackets, remove any foam covers by pulling them straight off and set them aside.\n2) Identify the tall back panel with the long side wings (Backrest, 1). Lift and position the backrest between the two rear brackets on the seat base, aligning the side mounting holes in the backrest with the bracket holes. Support the backrest so it stays centered while you start hardware.\n3) Retrieve the four bolts and washers removed in earlier steps. Start all four bolts—two on each side—by hand through the brackets into the backrest to avoid cross‑threading. Then use the hex wrench (Hex Wrench, 12) to bring each bolt to a loose fit; do not tighten fully yet.\n4) Tighten the four bolts in an alternating pattern (a few turns per bolt, switching sides) until all are snug and the backrest remains centered.\n5) Confirmation: The backrest should not shift when pushed from side to side, and both bracket interfaces should feel flush without gaps.\n6) Recovery: If a bolt will not start by hand, back it out, realign the backrest so the holes are matched, and try again. If the backrest will not stay centered while tightening, loosen slightly, re‑center by touch at both brackets, and re‑tighten evenly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: attaching the backrest securely and evenly."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated the compound instruction into ordered actions: uncover brackets, position backrest, start all 4 bolts loosely, then tighten in an alternating pattern."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the seat base by its upright rear brackets (Seat Base, 2) and the backrest by its tall panel with side wings (Backrest, 1), plus where the mounting holes are felt."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified quantity (four bolts, two per side), start‑by‑hand to avoid cross‑threading, and alternating tightening to keep the backrest centered."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided tactile confirmation (no side play, flush bracket interfaces) and recovery steps for misalignment or bolts that won’t start."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Install the side covers and tighten the bolts to secure them in place. (Place the cover designated \u001cR\u001d on the side of the chair with the lever.)",
+      "final_instruction": "Purpose: Cover the exposed side mechanism and secure the trim pieces.\n\nNonvisual selection method: The covers are a mirrored pair. On the lever side, place each cover in turn without inserting the bolt. The correct cover will sit flush along its edges and its single hole will align cleanly over the threaded hole by touch; the wrong cover will not sit flush or the hole will feel off‑center. After confirming the right‑side cover by touch, proceed.\n\n1) Identify the pair of long, thin mirrored trim pieces, each with one mounting hole near one end, plus two short bolts (Side Covers & Bolts, 7).\n2) Identify the chair side with the tactile lever on the mechanism; this is the lever side to receive the “R” cover.\n3) Place the confirmed right‑side cover on the lever side, aligning its single mounting hole with the threaded hole on the mechanism. Start its bolt by hand through the cover into the thread.\n4) Place the remaining cover on the opposite side in the same way and start its bolt by hand.\n5) Tighten both cover bolts until seated and secure. The bolt‑head drive type is not specified; confirm the correct driver by feel before tightening to avoid damage. Keep fingers clear of lever travel while tightening.\n6) Confirmation: Each cover should sit flush against the side mechanism and should not rock or shift when pressed.\n7) Recovery: If a bolt will not start by hand, re‑align the cover so the hole is centered over the thread, then try again. If you cannot confirm which cover is “R,” pause installation until identification is verified.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the side covers by their mirrored shapes and single mounting holes (Side Covers & Bolts, 7) and used the tactile lever as a landmark for the lever side. Noted that the “R” marking may not be tactile and must be confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified starting bolts by hand through the cover hole into the threaded hole, then tightening to seated; also warned to verify the correct driver type by touch since it’s unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a flush/doesn’t‑rock confirmation and recovery for misalignment or inability to identify the ‘R’ cover."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: to cover the side mechanism and secure the trim."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Rest the chair on the seat back. Remove the 4 pre-mounted bolts and washers from the underside.",
+      "final_instruction": "Purpose: Expose and free the underside mounting points for the control unit.\n\n1) Identify the chair assembly by its tall back panel (Backrest, 1) and the wide padded seat with armrests (Seat Base, 2). Place a protective blanket on the floor.\n2) With control of the weight, carefully tip the chair so it rests on the backrest on the protected surface. Keep fingers away from gaps under the seat.\n3) On the underside of the seat, locate the four pre‑mounted bolts with their washers. Remove all four and keep the bolts and washers together for re‑use.\n4) Confirmation: Feel for four open mounting holes on the underside where the bolts were removed; nothing should remain threaded in those locations.\n5) Recovery: The tool type for these bolts is not specified. Before turning, confirm the head style by touch and seat the appropriate driver fully. If a bolt will not turn, stop to avoid stripping and obtain assistance.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explained the purpose: to free the underside mounting points."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Described tactile identification of the chair orientation using the backrest and seat base, and where to find the four pre‑mounted bolts underneath."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added protective setup, safe tipping, collecting hardware for re‑use, and an explicit note to confirm the correct driver since the head type is unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a tactile confirmation (four open holes) and a recovery note for stuck bolts without inventing tools."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Align the multi-tilt control unit with the holes on the underside of the chair, making sure the \u001cfront\u001d arrow is pointing towards the front of the chair. Insert the bolts and washers and tighten all bolts simultaneously.",
+      "final_instruction": "Purpose: Attach the control unit to the underside of the seat in the correct orientation.\n\nNonvisual orientation method: Before starting bolts, place the control unit loosely against the seat underside in each of the two possible orientations. Move both side levers through their range by touch. Choose the orientation where both levers move freely without contacting the rear backrest brackets and without rubbing the seat edge; this is the front‑facing orientation. Once confirmed by touch, continue.\n\n1) Identify the under‑seat mechanism with a flat mounting plate, four corner tabs/holes, and a raised central round socket for the lift post (Multi‑Tilt Control Unit, 8).\n2) With the chair still resting on the backrest (from Step 7) and the seat underside exposed (Seat Base, 2), align the four mounting holes in the control unit’s tabs with the four holes in the seat underside.\n3) While maintaining the confirmed front orientation, insert the four bolts with their washers through the control unit tabs into the seat underside. Start all four bolts by hand to avoid cross‑threading.\n4) Tighten the four bolts evenly in an alternating pattern (a few turns per bolt, switching corners) until the plate sits flat and all bolts are snug.\n5) Confirmation: Run your fingers around the plate edge; it should feel flush against the seat underside, and the side levers should move freely without rubbing the seat.\n6) Recovery: If a bolt will not start, back it out, re‑align the holes, and try again. If front orientation cannot be confirmed nonvisually, pause and obtain confirmation before tightening.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Tactilely identified the control unit by its mounting plate, corner tabs, and central round socket (Multi‑Tilt Control Unit, 8) and clarified the seat’s front relative to the rear brackets; acknowledged the printed arrow may not be tactile and must be confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified hole‑to‑hole alignment, starting all four bolts by hand, and tightening in an alternating pattern until the plate sits flat."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added tactile confirmation (plate flush, levers move freely) and recovery for misalignment or unresolved front orientation."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated the purpose: correct‑orientation attachment of the control unit to the seat underside."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Insert top of the hydraulic lift cylinder into the mounting hole on the control unit, then place the chair upright.",
+      "final_instruction": "Purpose: Join the seat assembly to the lift and set the chair upright.\n\n1) Identify the upright round socket at the center of the mounted control unit (Multi‑Tilt Control Unit, 8). Keep fingers clear of the socket rim.\n2) Identify the lift post already installed in the base (Hydraulic Lift Cylinder, 10). Guide the top end straight into the control unit’s central socket and press down until it stops. Do not place fingers between the socket and the post while seating.\n3) Confirmation: The post should feel captured in the socket; if you tip the seat slightly, the post should not slip out easily.\n4) Carefully rotate and lift the chair to an upright position, controlling the weight by holding the seat at both sides.\n5) Recovery: If the post does not stay engaged, lift the seat back down, re‑seat the post straight into the socket, and try again. If it still will not hold, obtain assistance to inspect the fit before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added the purpose: to join the seat to the lift and set the chair upright."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the tactile features to use: the control unit’s central socket (Multi‑Tilt Control Unit, 8) and the top of the lift post (Hydraulic Lift Cylinder, 10)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified keeping fingers clear, inserting the post straight into the central socket, and then setting the chair upright with controlled handling."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a nonvisual engagement check (post feels captured and does not slip out easily) and recovery steps if it does not stay engaged."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Score fat (cut right in), rub meat with 2 tsp salt, and 3 tsp on fat cap. Roast on rack at 140°C/285°F (120°C fan) until the internal temperature is 48°C / 118°F (~70 minutes - 1 1/2 hrs). Rest 30 minutes, brown fat cap quickly under very hot oven grill/broiler (3 min max). Serve immediately!",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step explicitly communicates a intended outcome (roast until the internal temperature is 48°C/118°F and then proceed with resting and browning)."
+            },
+            "action_count": {
+              "value": 7,
+              "cot": "(1) Score fat; (2) rub meat with 2 tsp salt; (3) rub fat cap with 3 tsp salt; (4) roast on rack at 140°C/285°F until internal temp 48°C/118°F; (5) rest 30 minutes; (6) brown fat cap under very hot grill (3 min max); (7) serve immediately."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: meat; fat cap; salt; rack; oven."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Exact temperatures and timings are given for roasting and browning; explicit completion conditions (reach internal temp; rest time; browning) are provided."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "An outcome check is provided (internal temperature) but there is no recovery guidance if the target temp is not reached."
+            }
+          },
+          "2": {
+            "step_text": "Preheat the oven to 140°C/285°F (120°C fan-forced).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Preheat oven to 140°C/285°F (120°C fan-forced)."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: oven; temperature control/setting."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Exact temperature specified; completion when oven reaches that temperature."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Pat excess moisture off the surface of the rump cap with paper towels.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Pat excess moisture off the rump cap surface with paper towels."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: rump cap; paper towels."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some detail is given (pat moisture) but not a clear completion criterion such as 'until dry.'"
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Score the fat cap with 2.5cm / 1\\\\\" diamonds - cut well into the fat but don't cut into the meat. (But not a disaster if you do, unlike pork crackling!)",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Score the fat cap with 2.5cm / 1\\\\\" diamonds."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifact: fat cap."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Precise pattern and size of scoring; depth is not strictly specified beyond 'well into the fat.'"
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Rub salt - Rub the meat surface with 2 teaspoons of the salt and half the pepper (ie underside and sides). Then rub the remaining 3 teaspoons of salt and pepper into the fat cap.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Rub meat surface with 2 tsp salt and half the pepper; (2) rub remaining 3 tsp salt and pepper into the fat cap."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: meat surface; salt; pepper; fat cap."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Detailed ingredient amounts and distribution; includes underside/sides and fat cap."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Place the beef on a rack set on a tray. Insert an oven-safe meat thermometer into the middle of the thickest part of the beef, if using.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Place beef on rack; (2) insert thermometer into thickest part if using."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: beef; rack; tray; thermometer."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Two actions with conditional thermometer use; location for insertion specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "7": {
+            "step_text": "Roast until the internal temperature is 48°C / 118°F, between 70 to 90 minutes (it varies! Note 3)",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Roast until the specified internal temperature is reached."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Roast until internal temp reaches 48°C/118°F within 70-90 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No new nonvisual artifacts introduced in this step."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Temperature goal is explicit but time window is wide (70-90 minutes) indicating variability."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance; note mentions variability but no remediation steps."
+            }
+          },
+          "8": {
+            "step_text": "Remove from the oven and leave on the counter for 30 - 40 minutes to rest (do not cover). The internal temperature will climb to 56°C / 132.8°F which is perfect medium rare. (Note 4 for other doneness)",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Resting intended to raise internal temperature to a target doneness."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Rest for 30-40 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifact: counter."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Rest duration and predicted temperature change are specified; no covering allowed."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "9": {
+            "step_text": "Halfway through the resting time, preheat the oven grill / broiler as high as it will go. Arrange the shelf so the surface of the fat cap will be 12cm / 5\\\\\" from the heat element.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Preheat grill/broiler; (2) position rack at 12 cm from heat element."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: grill/broiler; shelf; fat cap."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Distance to heat element specified; high heat specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "10": {
+            "step_text": "Grill rump cap for 2 - 3 minutes until the fat cap is golden and a bit crisp. Keep a close eye on it, it can burn quickly, and remove after 3 minutes even if not golden enough else you risk a band of overcooked beef.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Grill to crisp the fat cap and finish via direct heat."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Grill for 2-3 minutes; remove after 3 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Artifacts: grill/broiler; fat cap."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear end condition (golden/crisp) and explicit timer bounds; cautions included."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "11": {
+            "step_text": "The beef is ready to serve - there is no need to rest again.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Indicates completion and readiness to serve."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Serve the beef."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No new nonvisual artifacts introduced."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No guidance on plating or serving details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with conditional actions (e.g., thermometer usage; resting; variable roasting times). Some checkpoints exist (target temps/times) but overall state after interruption may be unclear."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to rump cap, fat cap, rack, oven, thermometer, and steps remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.7273,
+            "feedback_recovery": 0.0455,
+            "nonvisual_cues": 0.9091,
+            "step_purpose": 0.4545,
+            "step_atomicity": 0.7857
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.1429,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5560",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5939",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

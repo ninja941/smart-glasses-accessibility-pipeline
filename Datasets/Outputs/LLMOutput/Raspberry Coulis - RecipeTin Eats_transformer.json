@@ -1,0 +1,80 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Heat and mash - Place ingredients in a small saucepan over medium heat. As it heats up, the raspberries will release liquid. Once the liquid is simmering and the raspberries soften, mash them up with a fork.",
+      "final_instruction": "Purpose: Start raspberry coulis by heating raspberries until liquid releases and mashing to break them down.\n\n1. Place ingredients in a small saucepan over medium heat.\n\n2. As the mixture heats and the raspberries release liquid, continue until the liquid is simmering and the raspberries soften, then mash them with a fork.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for Step 1 by introducing a stated aim to start raspberry coulis (heating and mashing)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified execution: heat to a medium heat, wait for simmer and raspberry softness before mashing."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple completion check: confirm liquids simmer and raspberries soften before mashing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Simmer for 3 minutes. Puree with stick blender (you can do this in the saucepan if the head of the stick blender is submerged, else, transfer mixture to a jug).",
+      "final_instruction": "Purpose: Complete the cooking by simmering and puréeing to a smooth sauce.\n\n1. Simmer the mixture for 3 minutes.\n\n2. Purée with a stick blender. If the head of the stick blender is submerged in the saucepan, blend there; otherwise transfer the mixture to a heat-safe jug and blend until smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for Step 2 to finish the coulis by simmering and puréeing."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified simmer duration (3 minutes) and puree method (stick blender, submerged or transferred to jug)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion expectation: achieve a smooth puree; step describes purée to ensure smooth texture."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Strain into a bowl (optional), pressing out as much coulis as you can. Discard seeds.",
+      "final_instruction": "Purpose: Strain the mixture to remove seeds and obtain a smooth coulis (optional).\n\n1. Strain the mixture into a bowl (optional).\n\n2. Press to extract as much coulis as possible and discard seeds.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for Step 3 to strain and seed removal to achieve smooth coulis."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the two actions: optional straining and pressing to extract as much coulis as possible, discarding seeds."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a defined final state (seeds discarded) for the step; no seeds left in the coulis given."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Cool fully on the counter then refrigerate until required, it will thicken. Once cool, you can thin with a little water if needed. Typically served cold, but it can also be used warm!",
+      "final_instruction": "Purpose: Cool and refrigerate the coulis to thicken, with optional thinning after cooling.\n\n1. Cool fully on the counter.\n\n2. Refrigerate until required.\n\n3. Once cool, thin with a little water if needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for Step 4 to cool and refrigerate to thicken, with thinning if needed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified cooling on the counter, refrigeration until needed, and thinning with water after cooling if needed."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a completion guidance that the sauce thickens on cooling and can be thin enough with water if needed; no precise timing or doneness criteria provided."
+        }
+      ]
+    }
+  ]
+}

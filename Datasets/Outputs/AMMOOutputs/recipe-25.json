@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat oven to 150C. Butter a standard sized cake tin of choice.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (preheat; butter) and never states a high-level purpose such as 'prepare oven and tin for baking.'"
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) preheat the oven to 150C; (2) butter the cake tin."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual identifiers named in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Temperature and tin preparation are specified; completion criteria (reaching 150C and buttering the tin) are not explicitly defined as a check in the text."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of oven temperature or tin readiness, and no recovery guidance if done incorrectly."
+            }
+          },
+          "2": {
+            "step_text": "Sift flour, raising agents and spice into a large bowl and stir through sugar.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only actions; no explicit purpose such as 'combine dry ingredients.'"
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) sift flour, raising agents and spice into a large bowl; (2) stir through sugar."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: bowl and sifter are nonvisually identifiable by touch; spice and sugar are named ingredients."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Dry ingredients and method are given, but quantities are missing; some execution details are left to guess."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance if dry ingredients are not fully mixed."
+            }
+          },
+          "3": {
+            "step_text": "Whisk bananas, oil, eggs and vanilla extract until combined.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; only action to combine wet ingredients."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk wet ingredients until combined."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "NV: bananas, oil, eggs, vanilla extract; whisk; bowl. No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or whisk speed; 'until combined' is somewhat subjective."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of proper incorporation or recovery steps if separation occurs."
+            }
+          },
+          "4": {
+            "step_text": "Add to dry ingredients and use wooden spoon to fold through just until combined.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond combining wet and dry ingredients."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add wet mixture to dry ingredients; (2) fold with wooden spoon until just combined."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: wooden spoon; dry ingredients. No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "'Just until combined' is vague; no exact stiffness or texture guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance if batter is under/over-mixed."
+            }
+          },
+          "5": {
+            "step_text": "Pour into prepared cake tin and bake for around 50 minutes (check after 40 minutes).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit baking goal stated beyond baking until done."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) pour batter into prepared tin; (2) bake for around 50 minutes, check after 40."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: timing cue 40, 50 minutes; tin. No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Baking duration given; no temperature stated in this step (assumes prior). 'Check after 40' provides a check point but lacks completion criteria."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if toothpick/skewer test indicates not done."
+            }
+          },
+          "6": {
+            "step_text": "Allow cake to cool in tin for 10 minutes then turn out onto cooling rack. Dust cooled cake with icing sugar if you like.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; describes cooling and optional decoration."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) cool in tin for 10 minutes; (2) turn out onto cooling rack; (3) dust with icing sugar if desired."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: cooling rack; timers (10 minutes); icing sugar option. No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Cooldown and turning out are described; no explicit doneness or timing beyond 10 minutes."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or guidance if cake sticks or falls."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential; some state checkpoints exist (bake duration, cooling), but no explicit recovery path after interruption."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terminology remains consistent: dry ingredients, wet ingredients, batter, cake tin, cooling rack."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.5556
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4043",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4855",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

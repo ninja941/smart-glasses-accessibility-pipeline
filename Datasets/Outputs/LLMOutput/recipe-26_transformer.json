@@ -1,0 +1,98 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat the oven to 375°F.",
+      "final_instruction": "Purpose: Preheat the oven to 375°F to prepare for baking the Healthy Blueberry Baked Oats.\n\n1) Set the oven temperature to 375°F and start preheating.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit purpose: preheating to 375°F for baking."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the exact preheating action: set oven to 375°F and begin preheating."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "In a bowl, combine all of the ingredients and mix.",
+      "final_instruction": "Purpose: To combine all listed ingredients in the bowl and mix until evenly incorporated.\n\n1) In a bowl, add the listed ingredients with their quantities: 2 3/4 cups old fashioned rolled oats; 1 1/2 tbsp chia seeds (optional); 1 tsp baking powder; 1/4 tsp fine salt; 1/2 tsp ground cinnamon; 1/4 tsp ground nutmeg; 1/4 cup maple syrup or honey; 1/2 cup applesauce; 2 large eggs; 1 1/2 cups a2 Milk; 1/4 cup melted unsalted butter or coconut oil; 2 tsp pure vanilla extract; 1 1/4 cups frozen blueberries, do not thaw.\n2) Stir until the mixture is evenly combined.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction provides explicit purpose and lists all ingredients with their quantities."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction enumerates all ingredients with exact quantities and directs mixing until evenly combined."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Transfer to the prepared dish.",
+      "final_instruction": "Purpose: Move the batter from the bowl into the baking dish prepared for cooking.\n\n1) Transfer batter to the prepared dish.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the purpose of the action: moving batter to the dish."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves the core action and references the already prepared dish."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bake for 30-35 minutes or until center is set.",
+      "final_instruction": "Purpose: Bake the batter until the center is set.\n\n1) Bake in the preheated oven for 30-35 minutes, or until the center is set. Use a timer for 30-35 minutes; check the center is set when the timer ends.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Includes nonvisual cues: timer usage (30-35 minutes) and center-set doneness as the check."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the bake duration and the center-set criterion."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a clear completion criterion (center set) but does not specify a recovery path if not achieved within the window."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Let sit for 10 minutes before serving.",
+      "final_instruction": "Purpose: Allow the baked oats to rest before serving.\n\n1) Let the dish sit for 10 minutes before serving. Use a timer set to 10 minutes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds an explicit purpose: resting before serving."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies a 10-minute rest with a timer."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Top with whipped topping or yogurt and maple syrup, if desired.",
+      "final_instruction": "Purpose: Add optional toppings to finish and enhance flavor.\n\n1) If desired, top with whipped topping.\n2) If desired, top with yogurt and maple syrup.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit purpose: optional finishing toppings."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves both topping options without specifying amounts."
+        }
+      ]
+    }
+  ]
+}

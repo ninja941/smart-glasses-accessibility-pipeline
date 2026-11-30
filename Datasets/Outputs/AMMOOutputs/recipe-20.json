@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Take all ingredients out of the refrigerator 30 minutes before starting.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (take ingredients out) and never states a high-level purpose such as 'prepare ingredients for cheesecake'. "
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) take ingredients out of the refrigerator for 30 minutes before starting."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues or visual identifiers beyond generic action."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions 30 minutes before starting, but does not specify completion criteria beyond being out of the refrigerator."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Crush the cookies into fine crumbs. Mix with softened butter until smooth. Line the bottom of the pan with parchment paper and grease the sides with butter. Press the cookie mixture firmly into the bottom using the back of a glass. Bake for 5-10 minutes at 180-200\u0000b0C.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose; describes crust preparation steps."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) crush cookies; (2) mix with softened butter until smooth; (3) line pan with parchment and grease; (4) press crust into pan; (5) bake 5-10 minutes at 180-200°C."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues provided; artifacts named but not identified as nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies crust ingredients, tools, timing, and temperature ranges. Completion criteria are implied by baking duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if crust is under/overbaked or not set."
+            }
+          },
+          "3": {
+            "step_text": "Mix the cream cheese with sugar. Add the eggs one at a time, beating them into the mixture. Stir in the cream and mix gently to avoid creating air bubbles. Add vanilla to taste.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated; describes filling ingredients and mixing steps."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) mix cream cheese with sugar; (2) add eggs one at a time and beat; (3) stir in cream; (4) mix gently to avoid air bubbles; (5) add vanilla."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues provided; artifacts named but not identified as nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Quantities and equipment are not specified; essential particulars are missing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance provided."
+            }
+          },
+          "4": {
+            "step_text": "Let the baked crust cool down. Pour in the cheese mixture and level the surface. Place a baking tray filled with water on the bottom of the oven (for a water bath). Bake for 10 minutes at 200\u0000b0C. Then reduce the temperature to 110\u0000b0C and bake for 1 hour.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit bake/dessert-specific purpose stated beyond general cheesecake assembly."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) cool crust; (2) pour cheese mixture and level; (3) set up water bath; (4) bake 10 minutes at 200°C; (5) lower to 110°C and bake 1 hour."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues provided; artifacts named but not identified as nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Provides times and temperatures; does not specify doneness criteria beyond bake steps."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if crust or filling over/undercooks."
+            }
+          },
+          "5": {
+            "step_text": "Open the oven door and leave the cheesecake inside until completely cooled. Only then, place it in the refrigerator overnight to stabilize.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated; describes cooling and chilling process."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) cool from oven with door open until completely cooled; (2) refrigerate overnight to stabilize."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 3,
+              "cot": "NV: oven, cheesecake, refrigerator."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies cooling duration concept (until cooled) and overnight refrigeration; lacks objective completion signals."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification step or recovery guidance if not fully cooled or not stabilizing."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Sequence is linear but lacks explicit checkpoints or state indicators between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terminology remains consistent across steps: crust, cheese, cheesecake; no ambiguous references."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.4,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.8,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.42
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3220",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4268",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

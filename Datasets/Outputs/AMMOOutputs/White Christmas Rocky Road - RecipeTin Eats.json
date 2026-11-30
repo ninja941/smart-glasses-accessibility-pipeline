@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Grease a 20cm/8\" square pan with butter. Line the pan with baking paper (parchment paper) with overhang to make it easier to lift out later.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (grease; line with parchment) and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "Two independently executable units: (1) grease the pan with butter; (2) line the pan with baking parchment/paper."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues provided in this step beyond the listed materials."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Greasing and parchment lining are specified, but no quantities or safety notes."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Set aside 8 or so of the nicest glacé cherries. Finely chop about 1 tablespoon of the pistachios.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) set aside cherries; (2) finely chop pistachios."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: glacé cherries; pistachios. No visual-only cues required."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Quantities approximate; chopping texture not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery steps if cherries/pistachios are not prepared."
+            }
+          },
+          "3": {
+            "step_text": "Place chocolate and oil in a heatproof bowl. Microwave in 30 second increments, stirring in between, until melted and smooth.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) place chocolate and oil in bowl; (2) microwave in 30-second increments with stirring until melted."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV artifacts: chocolate; oil; microwave."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Method described; no exact wattage/temperature provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification step or recovery guidance if not melted properly."
+            }
+          },
+          "4": {
+            "step_text": "Stir the Add-ins into the melted chocolate. Pour the chocolate mixture into the pan and spread it evenly.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) stir Add-ins into melted chocolate; (2) pour into pan and spread evenly."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: add-ins (glacé cherries, pistachios); pan; melted chocolate."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Spreading evenly is mentioned but no exact technique is described."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if uneven."
+            }
+          },
+          "5": {
+            "step_text": "Top the surface with the reserved glacé cherries. Sprinkle chopped pistachios over the top.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "To top with cherries and pistachios as a decorative and flavor topping."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) place cherries on top; (2) sprinkle pistachios over the top."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: reserved glacé cherries; chopped pistachios."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No measurements for toppings; no layering details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on verifying topping placement or recovery if misapplied."
+            }
+          },
+          "6": {
+            "step_text": "Refrigerate the pan for 3 hours or until firm. Lift out of the pan using the paper overhang.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "To chill until firm and enable pan removal using the overhanging parchment."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) refrigerate for 3 hours; (2) lift out using parchment overhang."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: refrigeration; parchment paper overhang; pan."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times are specified; doneness is defined as firm; method to remove is given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on what to do if not firm after 3 hours."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with a clear final outcome, but no explicit mid-task checkpoints."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain stable: pan, parchment, add-ins, and toppings are consistently named."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5833,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.3333,
+            "step_atomicity": 0.5
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4686",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5315",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Mix the crushed chocolate biscuits with melted butter until combined. Press the mixture into a dessert tray or glass cups. Chill for 10 minutes.",
+      "final_instruction": "Purpose: form a biscuit crust for the dessert by mixing crushed chocolate biscuits with melted butter, then pressing into a tray or glass cups and chilling. \n\nItems you will need (based on the recipe): 2 cups chocolate biscuits (crushed); 4 tbsp melted butter.\n\nSteps:\n1. In a bowl, combine 2 cups crushed chocolate biscuits with 4 tablespoons melted butter until the mixture is evenly combined.\n2. Press the crumb mixture into the bottom of a dessert tray or into glass cups to form a crust.\n3. Chill in the refrigerator for 10 minutes to set the crust.\n\nRecovery/verification: If the crust mixture does not hold together after mixing, re-stir briefly to combine fully before pressing. After chilling, the crust should hold its shape when pressed lightly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for Step 1 to clarify the intended outcome (form a crust)."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Introduced exact quantities from the source image (2 cups biscuits, 4 tbsp butter) and clarified the sequence (mix, press, chill) in discrete actions."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Presented as three discrete, numbered actions to preserve atomicity of Step 1."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple completion check: re-stir if not fully combined before pressing; ensure crust is chilled after pressing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Heat milk in a pan over medium heat. Add chocolate chips, cocoa powder, and sugar. Stir until smooth and creamy. Add vanilla extract and mix well.",
+      "final_instruction": "Purpose: prepare a smooth chocolate filling by heating milk and blending in chocolate chips, cocoa powder, sugar, and vanilla. \n\nItems you will need: 1 cup milk; 1 cup chocolate chips; 2 tbsp sugar; 1 tbsp cocoa powder; 1 tsp vanilla extract.\n\nSteps:\n1. Heat 1 cup milk in a pan over medium heat.\n2. Add 1 cup chocolate chips, 2 tablespoons sugar, and 1 tablespoon cocoa powder; stir until the mixture is smooth and creamy.\n3. Add 1 teaspoon vanilla extract; mix well.\n\nRecovery/verification: If the mixture is not smooth after stirring, continue stirring until smooth before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added precise quantities and preserved the action sequence without introducing new temperatures or timings."
+        },
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a clear purpose for Step 2 to explain the intended result."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a completion check: ensure the mixture is smooth and creamy after stirring."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Pour the chocolate filling over the biscuit base. Let it cool for at least 1 hour until set.",
+      "final_instruction": "Purpose: layer the dessert by pouring the chocolate filling over the biscuit base and allowing it to cool until set. \n\nSteps:\n1. Pour the chocolate filling over the biscuit base.\n2. Let it cool for at least 1 hour until set.\n\nRecovery/verification: If the filling has not set after 1 hour, continue cooling until firm before moving to the next step.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a purpose describing the layering action."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved the time guideline (at least 1 hour) and the completion condition (until set); no new temperatures are introduced."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check to verify the filling is set before proceeding; provides safe continuation guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Top with whipped cream, drizzle chocolate syrup, and sprinkle chocolate shavings on top.",
+      "final_instruction": "Purpose: finish the dessert with toppings to enhance texture and presentation. \n\nItems you will need: whipped cream; chocolate syrup; chocolate shavings.\n\nSteps:\n1. Top the set dessert with whipped cream.\n2. Drizzle chocolate syrup over the top.\n3. Sprinkle chocolate shavings on top.\n\nRecovery/verification: If toppings are uneven, adjust the dollops or drizzle to distribute toppings more evenly before serving.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Introduced explicit topping actions and named toppings; quantities or distribution specifics are not provided in the source."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Serve chilled and enjoy every creamy, chocolatey bite! Perfect with coffee or tea.",
+      "final_instruction": "Purpose: serve the dessert chilled for best texture and enjoyment. \n\nSteps:\n1. Serve the dessert chilled.\n\nRecovery/verification: If the dessert has warmed, briefly refrigerate again before serving.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved the serving instruction 'serve chilled' and provided minimal guidance for maintaining serving temperature."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Combine the dry ingredients in a large bowl: all-purpose flour, sugar, baking powder, and salt.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) combine dry ingredients in a large bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: all-purpose flour, sugar, baking powder, salt (identifiable by touch/smell/label) and a large bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Identifies which ingredients and container; lacks quantities and mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance if powders are not fully combined."
+            }
+          },
+          "2": {
+            "step_text": "Add milk, melted butter, egg, and vanilla extract to the dry ingredients, and mix until a dough forms.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond mixing wet and dry ingredients."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add wet ingredients to dry ingredients; (2) mix until a dough forms."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: milk, melted butter, egg, vanilla extract, dry ingredients, and mixing vessel."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mentions ingredients and that dough forms, but no amounts or mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of dough texture or recovery steps if dough does not form."
+            }
+          },
+          "3": {
+            "step_text": "Roll out the dough to an even thickness.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit baking-related goal stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) roll out dough to even thickness."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: dough and rolling surface or tool (implied) identifiable by touch."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "States to roll to even thickness but provides no target thickness or check for evenness."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of thickness or recovery guidance if uneven."
+            }
+          },
+          "4": {
+            "step_text": "Cut the rolled dough into donut rings.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond forming donuts."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) cut rolled dough into donut rings."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: rolled dough; donut ring cutter or circular cutters (implied) identifiable by touch."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No sizing guidance for rings or cutting method details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery steps if shapes are misshapen."
+            }
+          },
+          "5": {
+            "step_text": "Heat oil for frying and fry the donuts until golden.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit goal beyond cooking the donuts."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) heat oil for frying; (2) fry donuts until golden."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: oil for frying; fryer or pan; donuts."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Donuts are fried until golden but no temperature or duration specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No doneness verification method explained beyond color; no recovery steps if under/overcooked."
+            }
+          },
+          "6": {
+            "step_text": "Glaze or dust with powdered sugar after the donuts have cooled.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit outcome beyond finishing the donuts."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) glaze or dust with powdered sugar; note: cooling is a timing condition, not an independent action."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: powdered sugar or glaze; cooling process implied."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No details on glaze consistency, cooling duration, or application method."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if glaze fails to set."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with some implied states (dough, rolled, cut, fried, cooled) but no explicit checkpoints."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain consistent across steps (dry ingredients → wet ingredients → dough → donuts; no renaming)."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.8333
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4204",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4971",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

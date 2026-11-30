@@ -1,0 +1,604 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "doc_id": "15 Minute Sausage Meatballs - RecipeTin Eats",
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Brown meatballs for 3-4 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists an action (browning) and does not state a high-level purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) brown meatballs for 3-4 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Only a time duration is specified; heat level and doneness targets are not provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Add garlic and cook for last 15 seconds.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add garlic; (2) cook for last 15 seconds."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details are specified (time), but heat level and doneness criteria are not fully given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Reduce stock by half and simmer for 1 minute.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) reduce stock by half; (2) simmer for 1 minute."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Includes time and a quantity action but lacks heat level guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Add the remaining ingredients and simmer for 4 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add remaining ingredients; (2) simmer for 4 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Remaining ingredients are not named; heat level not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Serve.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Serve."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) serve."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No plating/portioning guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Brown meatballs – Heat the oil in a large non-stick pan over high heat.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) heat the oil."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Heat level specified as high; no temperature given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "7": {
+            "step_text": "Add the meatballs and stir for 4-5 minutes until lightly browned but still raw inside.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add the meatballs; (2) stir for 4-5 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Includes time and a completion cue; internal doneness not verifiable nonvisually."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "8": {
+            "step_text": "Add garlic and stir for just 15 seconds until light golden.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add garlic; (2) stir for 15 seconds."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Includes a time requirement; color cue is visual and not verifiable nonvisually."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "9": {
+            "step_text": "Add cooked pasta with 1/2 cup of the pasta cooking water into the pan with meatballs. Toss over medium heat for 1 - 2 minutes until the sauce is stuck to the pasta and it's stained red, rather than pooled in the base of the pan. Divide between bowls and enjoy!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) add pasta with pasta water; (2) toss for 1-2 minutes; (3) divide between bowls."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time guidance provided; visual color cue (stained red) may not be verifiable nonvisually."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance."
+            }
+          },
+          "10": {
+            "step_text": "Sausages - Not all sausages are made equal! Splotchy bits of meat inside typical mean more meat, less fillers (I aim for 80%+ meat, look at the ingredient label). Save the economical uniform pink ones for the weekend fundraiser sausage sizzle. :)",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) evaluate sausage meat content from label; (2) save pink sausages for fundraiser."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Limited actionable detail; mainly guidance about choosing sausages."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "11": {
+            "step_text": "The recipe calls for 700g/1.4lb which might sound like a lot but if you think about making regular meatballs, the default starts with 500g/1lb mince then you add breadcrumbs, egg etc to fill it out. 500g/1lb sausages is a little short to serve 4, and way too much sauce too!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) consider adjusting quantities (700g vs 500g) to scale."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No specific artifacts named."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Informational guidance; lacks precise actionable steps."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit verification or recovery guidance."
+            }
+          },
+          "12": {
+            "step_text": "Cut so the pieces are uniform in size so they cook up into \\\"meatballs\\\" rather than \\\"meat-cylinders\\\". Don't worry if they get a bit smeary and wonky when you cut, they will self-fix into meatball shapes when cooking!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) cut pieces uniformly."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No artifacts named."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Clear instruction to cut uniformly; reassurance about shaping."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit verification or recovery guidance."
+            }
+          },
+          "13": {
+            "step_text": "Chicken stock/broth rather than water gives the sauce a flavour boost to compensate for not simmering slowly for 20 minutes. You can substitute with water if you have the time to allow the same to develop flavour! (Very low simmer 20 minutes, return the meatballs in for the last 7 minutes or so).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) use stock instead of water; (2) optionally substitute with water; (3) simmer very low for 20 minutes, return meatballs for last 7 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some specifics provided (timing) but heat levels and quantities are not detailed."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit verification or recovery guidance."
+            }
+          },
+          "14": {
+            "step_text": "Pro tip: pork sausages are juiciest and fry up the most golden while beef sausages brown more nicely, but gosh this is tasty with good chicken sausages!!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) consider sausage type based on guidance."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "General advice; not a specific procedural step."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance."
+            }
+          },
+          "15": {
+            "step_text": "Passata - Pureed pure tomatoes, sometimes labelled \\\\\"tomato puree\\\\\" in the US (here's a photo of Mutti tomato passata sold at Walmart). Widely available in Australian shops these days, alongside pasta sauces. Excellent for making thick, smooth sauces without simmering time to break down tomato chunks. More on tomato passata here.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) use passata."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No quantities or process details beyond using passata."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance."
+            }
+          },
+          "16": {
+            "step_text": "Pan size - If planning to toss with pasta, you will need a very big pan, the one I use is 30cm/12\\\\\" wide, 7cm / 2.5\\\\\" deep. Else, put the drained pasta back into the pasta cooking pot and then pour the meatballs + sauce in to toss.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) choose a very big pan if tossing with pasta; (2) or transfer pasta back to pot and toss with meatballs + sauce."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Provides two pathways; otherwise limited details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance."
+            }
+          },
+          "17": {
+            "step_text": "Nutrition per serving assuming 4 servings, meatballs and sauce only. Nutrition for sausages based on the pork British Sausages brand sold at Australian grocery stores. Nutrition: Calories: 371cal | Carbohydrates: 15g | Protein: 28g | Fat: 23g | Saturated Fat: 8g | Polyunsaturated Fat: 4g | Monounsaturated Fat: 15g | Cholesterol: 65mg | Sodium: 1977mg | Potassium: 977mg | Fiber: 3g | Sugar: 8g | Vitamin A: 413IU | Vitamin C: 20mg | Calcium: 96mg | Iron: 4mg",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) present nutrition per serving."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual or visual artifacts specified."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Nutrition data presented; no procedural steps."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered; however, several steps reference prior actions or conditional pathways (e.g., Step 9, Step 16), which could complicate restarting after an interruption."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and equipment remain stable across steps; terminology is consistent."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.2941,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.7157
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3253",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4291",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Chill butter, then pulse with flour, salt, and sugar. Add vinegar and ice water until dough comes together. Divide. Chill for one hour.",
+      "final_instruction": "Purpose: Make a two-crust dough for the pie by combining butter with flour and seasonings, then incorporating vinegar and ice water until the dough forms, dividing, and chilling.\n\n1. Chill the butter until cold.\n2. In a bowl or processor, combine 1 1/2 cups butter (cut into small pieces) with 3 3/4 cups all-purpose flour, 1 1/2 tsp kosher salt, and 2 Tbsp granulated sugar; pulse until the mixture resembles coarse crumbs.\n3. Add 1 1/2 Tbsp apple cider vinegar, chilled, and 6 Tbsp ice water; mix until the dough comes together and holds when pressed.\n4. Divide the dough into two equal portions; shape each into a disk.\n5. Wrap each disk and chill for 1 hour.\n\nNonvisual cues: The dough should form a cohesive mass when pressed and remain cold to the touch.\n\nRecovery: If the dough does not come together, pause and review ingredient amounts and chilling state before proceeding to division.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds an explicit purpose for the action set: to produce a two-crust dough and chill it for later assembly."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction decomposes the action into five discrete steps, matching the original step’s atomic actions."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction includes nonvisual cues by describing dough cohesion and cold handling as cues for progress."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides explicit quantities for ingredients and clarifies the expected texture cue (dough comes together) and the preparation method (pulse or mix until cohesive)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction defines a completion check (dough forms a cohesive mass) and provides a safe stop/recovery note if it fails to come together."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Cook onions and carrots in butter until soft. Add garlic and flour, then whisk in wine and simmer.",
+      "final_instruction": "Purpose: Create a flavorful vegetable base and thickening slurry for the pie filling.\n\n1. In a pot, melt butter and cook 1 medium onion (finely diced) and 2 medium carrots (peeled and diced) in the butter until the vegetables are soft.\n2. Add 4 cloves garlic (minced) and 3 tablespoons all-purpose flour; cook 1 minute while stirring.\n3. Whisk in 3/4 cup white wine (or broth) and simmer until the mixture thickens to a sauce.\n\nNonvisual cues: The vegetables are tender and the sauce coats the back of a spoon.\n\nRecovery: If onions or carrots do not soften, continue simmering and adjust with a small amount of liquid as needed, ensuring the mixture thickens before proceeding to the next step.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction states a clear purpose for step 2: to build a base and thickened sauce for the filling."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction retains the two-action atomic structure as in the original step."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction adds nonvisual cues describing tenderness and sauce coating as progress cues."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides quantities for onion, carrot, garlic, flour, and wine/broth, and specifies the thickening outcome."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a completion cue (sauce thickens) and a basic recovery note if softening or thickening is not achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Roll out dough, fill, top with second crust, crimp, and slit.",
+      "final_instruction": "Purpose: Assemble the pie by lining, filling, sealing, and venting the crust.\n\n1. Roll out the dough from Step 1 to a circle large enough to fit your pie dish.\n2. Spoon and spread the prepared filling from Step 2 (including onions, carrots, garlic, turkey, peas, parsley, thyme, cream, and seasonings as used in the filling) into the crust.\n3. Roll out the second disk of dough and place it over the filling; press the edges to seal with the bottom crust.\n4. Crimp the edges and cut vents in the top crust to allow steam to escape.\n\nNonvisual cues: The top and bottom crusts are well sealed at the rim and have visible vents on the top.\n\nRecovery: If the dough tears, patch with additional dough and reseal; if the filling shows gaps, adjust edges to prevent leaks before baking.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the purpose as assembling and sealing the pie with a top crust."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves the four atomic actions from the source."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction describes nonvisual cues for sealing and venting, aiding nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the use of both dough disks, the filling composition, and edge sealing steps; it conveys the required sequence without inventing alternate methods."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides recovery guidance for tears and gaps in the crust and sealing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Brush with cream and sprinkle with flaky salt.",
+      "final_instruction": "Purpose: Finish the crust with a light glaze and season the top.\n\n1. Brush the top crust with heavy cream (about 2 tablespoons reserved for brushing) to create a glaze.\n2. Sprinkle flaky salt evenly over the brushed surface.\n\nNonvisual cues: The top crust has an even, light glaze and salt distribution.\n\nRecovery: If the glaze is uneven, redistribute with a gentle brush; avoid pooling cream at edges.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction establishes the purpose: to glaze and season the crust."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction retains the two actions from the source."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction includes nonvisual cues about even glaze and salt distribution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the amount of cream for brushing (about 2 tablespoons) and ensures even coverage."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a basic recovery for uneven glaze."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Bake at 375°F for about one hour and 15 minutes until golden. Cool 15 minutes before serving.",
+      "final_instruction": "Purpose: Bake the assembled pie to doneness and allow it to rest before serving.\n\n1. Preheat and bake the pie at 375°F for 1 hour 15 minutes, or until the top crust is golden and the filling is set.\n2. After baking, allow the pie to cool for 15 minutes before serving.\n\nNonvisual cues: Oven temperature is 375°F and timer is set for 75 minutes; use the timer to monitor doneness rather than relying on color alone.\n\nRecovery: If the crust browns unevenly or the filling appears underset, rely on the timer and gentle checks for doneness; do not force bake beyond the stated time without evidence.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction explicitly states baking and resting to completion as the purpose."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves two actions from the original step."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction notes nonvisual verification using timer and stated temperature."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction retains exact temperature and duration; specifies the completion criterion as the top crust being golden and the filling set."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides nonvisual recovery guidance based on timer and doneness verification."
+        }
+      ]
+    }
+  ]
+}

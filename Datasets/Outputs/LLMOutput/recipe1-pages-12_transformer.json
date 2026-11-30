@@ -1,0 +1,382 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 350 degrees F (175 degrees C).",
+      "final_instruction": "Purpose: Preheat the oven to 350 F (175 C) for baking the casserole.\nIdentify: the oven and its bake temperature control.\nAction:\n1) Set the oven to bake at 350 degrees Fahrenheit (175 C) and wait for the oven to indicate it has reached 350 F (beep or preheat indicator).\n\nRecovery: If the oven cannot confirm it has reached 350 F, pause until you can verify the temperature with a readout or thermometer.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for preheating and tied the action to a ready state before proceeding."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included nonvisual cue guidance (indicator/beep) to confirm preheat completion."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the required device-state outcome (preheated at 350 F) within the single action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided completion criteria and a recovery note if confirmation is not available."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved a single atomic action consistent with the original step1 action_count."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Grease a 2 quart casserole dish.",
+      "final_instruction": "Purpose: Prepare a greased interior to prevent pasta and cheese from sticking.\nIdentify: the 2-quart casserole dish.\nAction:\n1) Lightly grease the inside of the 2-quart casserole dish, ensuring a thin, even coating on all interior surfaces.\n\nRecovery: If you cannot grease the dish, pause and verify the dish size and try to apply any available fat to the interior.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified purpose as to prevent sticking."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Described a tactile interior (inside surfaces) for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added guidance to achieve a thin, even interior coating."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added completion cue (even coating) and a recovery option if greasing cannot be completed."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintains a single action for the step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Bring a large pot of lightly salted water to a boil.",
+      "final_instruction": "Purpose: Prepare boiling water for cooking pasta.\nIdentify: a large pot with water and added salt.\nAction:\n1) Fill a large pot with water and place it on the stove; add salt to the water (amount not specified), and heat until the water reaches a rolling boil.\n\nRecovery: If the water does not reach a rolling boil, increase heat and recheck until boil is established.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified purpose as water for boiling pasta."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Names the large pot and presence of salted water as nonvisual cues."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies the steps to reach a rolling boil and notes salt addition is unspecified."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a verification that boiling has begun before proceeding."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Action count remains atomic (one action for this step)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add macaroni and cook for 8 to 10 minutes or until al dente; drain.",
+      "final_instruction": "Purpose: Cook pasta to al dente texture for mixing with cheese and sauce.\nIdentify: macaroni in boiling water; a pot and a method to drain.\nAction:\n1) Add macaroni to the boiling water.\n2) Cook for 8 to 10 minutes, or until the macaroni is al dente.\n3) Drain the macaroni (into a colander if available).\n\nRecovery: If pasta overcooks or remains undercooked after the time window, follow standard pasta texture checks and adjust cooking time accordingly before draining.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Made explicit the intended al dente texture and its purpose."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Explicitly references visible items (macaroni, pot, drain) for nonvisual orientation."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the provided times and doneness criteria; clarifies drain method."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Adds a basic completion check for doneness and a drain step as a recovery point."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Action_count matches the original three actions within this step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Heat the milk in a small saucepan.",
+      "final_instruction": "Purpose: Heat 1 1/2 cups of milk for the cheese sauce.\nIdentify: 1 1/2 cups milk and a small saucepan.\nAction:\n1) Pour 1 1/2 cups milk into a small saucepan and place on the stove. Heat until the milk is hot (do not boil).",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified purpose as preparing the milk for the cheese sauce."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies the milk amount and the saucepan for nonvisual reference."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Adds a concrete action to measure and heat the specified amount."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a completion cue (milk is hot) to indicate readiness for the next step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action preserved for step 5."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Stir in mustard, Worcestershire sauce, salt, and hot sauce.",
+      "final_instruction": "Purpose: Flavor the milk with mustard, Worcestershire sauce, salt, and hot sauce to build the cheese sauce base.\nIdentify: mustard, Worcestershire sauce, salt, and hot sauce containers.\nAction:\n1) In the hot milk, stir in 1 1/2 teaspoons ground mustard, 1 teaspoon Worcestershire sauce, 3/4 teaspoon salt, and a dash of hot pepper sauce until smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Specifies the purpose of adding flavor to the milk for the sauce."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Names each condiment with amounts to support nonvisual selection."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides explicit quantities and order for safe execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion cue (mixture is smooth) implied by 'until smooth'."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action maintained for this step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Set aside.",
+      "final_instruction": "Purpose: Hold the prepared milk-flavor base and set it aside until step 9.\nIdentify: the bowl or container holding the mixed milk-flavor base.\nAction:\n1) Set the flavored milk base aside in a separate container, keeping it covered if possible until step 9.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as holding the mixture for later use."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Defines the container context for nonvisual guidance."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies to set aside rather than discard."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a simple completion check (set aside)."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action preserved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Stir in 1 1/2 tablespoons butter and 3 cups cheese into the drained macaroni.",
+      "final_instruction": "Purpose: Create a cheesy macaroni base by incorporating butter and cheese into the hot pasta.\nIdentify: macaroni (drained), butter, and shredded cheese.\nAction:\n1) Add 1 1/2 tablespoons butter to the drained macaroni and stir until melted.\n2) Add 3 cups shredded cheese and stir until fully blended into the macaroni.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the goal of creating a cheesy macaroni base."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Specifies ingredients and their state for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Quantities provided; two actions separated to maintain clarity."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion check implied by 'stir until blended'."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Expanded to two actions within the single step; still aligns with original action_count of 2."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Pour the hot milk mixture over the cheese and macaroni.",
+      "final_instruction": "Purpose: Combine the hot milk with the cheese-coated macaroni to form a creamy sauce. Identify: the hot milk base from Step 6 and the macaroni with cheese from Step 8.\nAction:\n1) Pour the hot milk mixture over the macaroni and cheese in the bowl and stir to coat evenly.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as forming a creamy sauce."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies the source components (milk base, macaroni and cheese) for nonvisual reference."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides a concrete single action to combine components."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion cue is implied by mixing until evenly coated."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action maintained."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "Transfer to prepared baking dish.",
+      "final_instruction": "Purpose: Move the combined macaroni, cheese, and milk into the ready baking dish.\nIdentify: the prepared baking dish from Step 2.\nAction:\n1) Transfer the mixture to the greased 2-quart casserole dish used in Step 2.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified purpose as moving to the baking dish for baking."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "References the 2-quart dish from Step 2 for nonvisual continuity."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies target container explicitly."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion cue: transfer complete and dish is filled."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action preserved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "11",
+      "original_instruction": "Sprinkle remaining 1/2 cup cheddar on top.",
+      "final_instruction": "Purpose: Top the dish with extra cheddar cheese for flavor and browning.\nIdentify: cheddar cheese reserved for topping.\nAction:\n1) Sprinkle 1/2 cup shredded cheddar evenly over the surface of the filled baking dish.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States goal of topping for flavor and browning."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies the topping ingredient."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides a precise quantity and distribution intent."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion cue: even layer of cheddar on top."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action preserved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "12",
+      "original_instruction": "Combine the bread crumbs with the melted butter, and spread over the top.",
+      "final_instruction": "Purpose: Prepare a breadcrumb topping and apply it to the casserole top.\nIdentify: bread crumbs and melted butter; baking dish top.\nAction:\n1) Mix breadcrumbs with the melted butter until evenly moistened.\n2) Spread the breadcrumb mixture evenly over the top of the casserole.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as breadcrumb topping application."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Names breadcrumb and butter as nonvisual references."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides two actions with clear sequencing and spread intent."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion cue: topping is evenly spread."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintains two actions within the step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "13",
+      "original_instruction": "Sprinkle with paprika.",
+      "final_instruction": "Purpose: Add a final paprika dusting for color and flavor.\nIdentify: paprika shaker or container.\nAction:\n1) Sprinkle a light dusting of paprika over the top of the dish.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "States the dipping purpose for color/flavor."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identifies paprika as the nonvisual topping."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides a precise, single action with quantity implied (light dusting)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Completion cue: light paprika layer visible to user guidance."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action maintained."
+        }
+      ]
+    },
+    {
+      "source_step_id": "14",
+      "original_instruction": "Bake in preheated oven for 30 minutes, and then place under the broiler for 1 to 2 minutes.",
+      "final_instruction": "Purpose: Bake to set the casserole and finish with a brief broil for browning.\nIdentify: preheated oven and the casserole dish in the oven, with a broiler element ready.\nAction:\n1) Bake in the preheated oven at 350 F for 30 minutes.\n2) After baking, place under the broiler and broil for 1 to 2 minutes to brown the top.\n\nRecovery: If the top is not browned after the broiler step, monitor closely and extend the broil by short increments only if safe and allowed by your oven; otherwise proceed with serving.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the two-stage baking and browning purpose."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "References the oven and broiler as nonvisual cues for execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specifies explicit times for baking and broiling and confirms dual oven functions."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a recovery approach if browning is not achieved."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Single action per line is maintained, with the two actions described in sequence."
+        }
+      ]
+    }
+  ]
+}

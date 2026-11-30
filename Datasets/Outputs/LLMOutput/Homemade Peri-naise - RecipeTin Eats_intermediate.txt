@@ -1,0 +1,172 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Mix - For both versions, mix ingredients in a bowl and refrigerate for at least 30 minutes before using to let the flavours meld, if you can.",
+      "final_instruction": "Purpose: To prepare Peri-naise by mixing ingredients for both versions and refrigerating to let flavors meld.\n\nItems you will need (ingredients with quantities):\n- Peri Peri Sauce Version: 3 tbsp Peri Peri Sauce; 3/4 cup mayonnaise\n- Dry Spice Version: 3/4 cup mayonnaise; 1 tsp smoked paprika; 1/2 tsp garlic powder; 1/2 tsp onion powder; 1/4 tsp cayenne pepper; 1/2 tsp white sugar; 1 tbsp lemon juice; 1/4 tsp cooking salt\n\nActions:\n1. In a mixing bowl, combine 3 tbsp Peri Peri Sauce and 3/4 cup mayonnaise for the Peri Peri Sauce version; whisk until smooth.\n2. In a second mixing bowl, combine 3/4 cup mayonnaise, 1 tsp smoked paprika, 1/2 tsp garlic powder, 1/2 tsp onion powder, 1/4 tsp cayenne pepper, 1/2 tsp white sugar, 1 tbsp lemon juice, and 1/4 tsp cooking salt; whisk until smooth.\n3. Place each mixture in the fridge and refrigerate for at least 30 minutes before using to let flavors meld.\n\nNonvisual cues: Use a mixing bowl for each version and refrigerate in the fridge for at least 30 minutes before use.\n\nConfirmation and recovery: After refrigeration, the mixtures should be cold and ready for use. If you cannot refrigerate, proceed to Step 2 as available, noting that flavors may meld less.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clearly states the purpose of the step as preparing Peri-naise and melding flavors through refrigeration."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Step 1 is broken into three explicit actions: one for the Peri Peri version mixing, one for the Dry Spice version mixing, and one for refrigeration."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues are incorporated (bowl for mixing; fridge for chilling) to support identification and execution without visuals."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides concrete ingredient identities and exact quantities for both versions, and explicit mixing steps with a refrigeration requirement."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check in the form of a confirmation that the mixtures are cold and ready after at least 30 minutes of refrigeration."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Use for burgers and wraps, dipping (like fries, crunchy tenders, popcorn chicken), drizzling on salad and rice bowls etc. See list of suggested recipes in post!",
+      "final_instruction": "Purpose: To describe how to use the finished Peri-naise from Step 1.\n\nActions:\n1. Use the finished Peri Peri Sauce Version for burgers and wraps.\n2. Use the finished Dry Spice Version for dipping foods such as fries, crunchy tenders, and popcorn chicken.\n3. Drizzle either finished sauce on salad and rice bowls as a finishing touch.\n\nNote: The step references uses listed in the original; both versions can be used for these applications as appropriate.\n\nConfirmation and recovery: None provided in the source; proceed with using the sauces as desired.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified concrete uses for both versions (burgers/wraps, dipping, and drizzling) with action-oriented guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Storage - The Peri Peri Sauce version will keep 5 days in the fridge, the dry spices one will keep for at least a week. Not suitable for freezing.",
+      "final_instruction": "Purpose: To store the two finished Peri-naise versions safely.\n\nActions:\n1. Store the Peri Peri Sauce version in the fridge for 5 days.\n2. Store the Dry Spice version in the fridge for at least 1 week.\n3. Do not freeze either version.\n\nConfirmation and recovery: None provided in the source; storage durations are as stated and freezing is not recommended.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Preserves the original storage durations and freezing warning as explicit directives."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Keeps explicit, unambiguous storage durations and freezing guidance in the instruction."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction clearly states the purpose of the step as preparing Peri-naise and melding flavors through refrigeration."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step 1 is broken into three explicit actions: one for the Peri Peri version mixing, one for the Dry Spice version mixing, and one for refrigeration."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues are incorporated (bowl for mixing; fridge for chilling) to support identification and execution without visuals."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides concrete ingredient identities and exact quantities for both versions, and explicit mixing steps with a refrigeration requirement."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a completion check in the form of a confirmation that the mixtures are cold and ready after at least 30 minutes of refrigeration."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "Original deficits for this step did not require intent clarification."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Original deficits for this step did not require action decomposition beyond listing uses."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "Original deficits for this step did not require nonvisual cues; no new nonvisual guidance added."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clarified concrete uses for both versions (burgers/wraps, dipping, and drizzling) with action-oriented guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Original deficits for this step did not require feedback or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Preserves the original storage durations and freezing warning as explicit directives."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No assembly or control actions beyond storing."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues were required for storage step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Keeps explicit, unambiguous storage durations and freezing guidance in the instruction."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No feedback or recovery guidance is required for storage step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted for all three steps. All AMMO deficits for step 1 were addressed; step 2 and step 3 addressed EPS-related needs and preserved core intent, with other dimensions marked not_applicable where not required by the original AMMO judgments."
+}

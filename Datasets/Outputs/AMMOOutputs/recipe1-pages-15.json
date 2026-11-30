@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Chill butter, then pulse with flour, salt, and sugar. Add vinegar and ice water until dough comes together. Divide. Chill for one hour.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (chill; pulse; add vinegar and ice water; divide; chill) and never states a high-level purpose such as 'make dough'."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) chill butter; (2) pulse with flour, salt, and sugar; (3) add vinegar and ice water until dough comes together; (4) divide; (5) chill for one hour."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "Artifacts: butter, flour, salt, sugar, vinegar, ice water (NV). No visual-only cues required."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Instructions specify steps and order but omit quantities, equipment (processor vs by-hand), and exact texture cues."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery steps if dough does not come together."
+            }
+          },
+          "2": {
+            "step_text": "Cook onions and carrots in butter until soft. Add garlic and flour, then whisk in wine and simmer.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond performing the cooking steps."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) cook onions and carrots in butter until soft; (2) add garlic and flour, whisk in wine and simmer."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "Artifacts: onions, carrots, butter, garlic, flour, wine (NV). No visual-only cues specified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some steps are specified, but amounts, exact simmering time, and equipment are not."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance if onions/carrots do not soften or if sauce is underdeveloped."
+            }
+          },
+          "3": {
+            "step_text": "Roll out dough, fill, top with second crust, crimp, and slit.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated beyond forming the pie еди."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) roll out dough; (2) fill; (3) top with second crust; (4) crimp and slit."
+            },
+            "nonvisual_cues": {
+              "n_nv": 5,
+              "n_vis": 0,
+              "cot": "Artifacts: dough, rolling surface/pin, filling, second crust, crimping/slitting tools or fingers (NV). No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Does not specify filling amount, sealing method, or slit pattern."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance if dough tears or sealing fails."
+            }
+          },
+          "4": {
+            "step_text": "Brush with cream and sprinkle with flaky salt.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit goal such as 'glaze and season the crust'."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) brush with cream; (2) sprinkle with flaky salt."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: cream, flaky salt, brush (NV). No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies actions but not quantities or coverage details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or guidance if the glaze or seasoning is uneven."
+            }
+          },
+          "5": {
+            "step_text": "Bake at 375°F for about one hour and 15 minutes until golden. Cool 15 minutes before serving.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step includes baking until golden as an explicit completion condition."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) bake at 375°F for about 1h15m; (2) cool 15 minutes before serving."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: oven temperature 375°F and timer duration; cooling time is a timer."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Includes temperature and total bake time and cooling period; doneness criterion is 'until golden'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if cake does not reach golden doneness; no explicit check beyond 'until golden'."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear with some implicit state (dough chilling, fillings) but no explicit checkpoints to resume from."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Ingredient names and step references remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.6,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.2,
+            "step_atomicity": 0.39
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4566",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5230",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

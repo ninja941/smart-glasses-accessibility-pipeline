@@ -1,0 +1,355 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Put the cream, cream stabiliser, vanilla, and sugar or icing sugar in a bowl. Beat for 2 minutes on high until soft peaks form (or a little longer if you want stiff peaks).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step forms soft peaks as the intended outcome."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) put ingredients in a bowl; (2) beat for 2 minutes on high."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: bowl and mixer as identifiable nonvisual cues; ingredients are not nonvisual identifiers."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times and peak targets are specified; equipment (bowl, mixer) implied."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "Outcome check is implicit (soft peaks or stiffer peaks); no recovery guidance if peaks aren’t reached."
+            }
+          },
+          "2": {
+            "step_text": "Holds its structure for up to 3 days in the fridge.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Storage duration constitutes the purpose of this step."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) store the whipped cream in the fridge for up to 3 days."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual identifiers explicitly named beyond fridge context."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Only storage duration; no handling or storage conditions beyond time."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Place the cream, mascarpone, and icing sugar or sugar and vanilla in a bowl. Beat until it is the stiffness you are after (1 1/2 minutes if you want soft peaks (kind of dollops) or 2 minutes for stiff peaks (for piping)).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Beat until the mixture reaches the desired stiffness (soft or stiff peaks)."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) put ingredients in a bowl; (2) beat for specified time to reach desired stiffness."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: cream, mascarpone, icing sugar/sugar, vanilla; bowl."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times and peak targets are provided; method implied."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if peaks don’t form as described."
+            }
+          },
+          "4": {
+            "step_text": "Holds its structure for up to 3 days in the fridge.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Storage duration constitutes the purpose of this step."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) store the whipped cream in the fridge for up to 3 days."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual identifiers explicitly named beyond fridge context."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Only storage duration; no further details beyond time."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Place the water in a small bowl and sprinkle the gelatin over. Mix to dissolve then leave for 5 minutes to bloom - it will turn into a rubbery lump.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Bloom the gelatin as part of the setting component."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) place water in a bowl; (2) sprinkle gelatin; (3) mix to dissolve; (4) let bloom for 5 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: water, gelatin, small bowl."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Timing and blooming described; dissolution step included."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if gelatin doesn’t bloom."
+            }
+          },
+          "6": {
+            "step_text": "Microwave for 10 to 15 seconds to melt. Stir in 1 tbsp cream to cool it down.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit overarching goal beyond melting gelatin and cooling."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) microwave gelatin mixture 10-15 seconds; (2) stir in 1 tbsp cream."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: microwave, cream quantity."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Times provided; cooling method implied; no exact temperatures."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if mixture overheats or remains too hot."
+            }
+          },
+          "7": {
+            "step_text": "Put the cream, vanilla, and sugar or icing sugar in a bowl. Beat for 1 minute until quite foamy, then add the gelatine liquid. Keep beating until it is the stiffness you are after - about 30 seconds for soft peaks, or 1 minute for stiff peaks (for piping)).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Beat to reach a foamy texture and then reach desired stiffness."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) put ingredients in a bowl; (2) beat 1 minute; (3) add gelatine liquid; (4) continue beating to target stiffness."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: cream, vanilla, sugar; bowl; gelatine liquid."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times and peak targets provided; sequence defined."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if stiffness not achieved."
+            }
+          },
+          "8": {
+            "step_text": "Use immediately as you would regular cream (eg decorating cakes, piping, spreading).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Immediate use is intended."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) use the prepared whipped cream immediately."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts specified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Usage guidance provided but no details on stabilization or storage post-use."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance beyond immediate use."
+            }
+          },
+          "9": {
+            "step_text": "Keep for use later - immediately transfer into a piping bag or bowl for use the next day. Important: DO NOT STIR before use, it breaks the cream and makes it watery.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Store for later use and preserve texture by not stirring."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) transfer to piping bag or bowl; (2) do not stir before use."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: piping bag; bowl."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Explicit instruction not to stir before use; time horizon next day."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance provided."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with storage and use states; some checkpoints are implied but not explicit."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain consistent; ingredients and tools named are stable across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.7222,
+            "feedback_recovery": 0.0556,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.8889,
+            "step_atomicity": 0.6111
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.6022",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.6269",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

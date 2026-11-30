@@ -1,0 +1,293 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Heat a pan over medium high heat. When hot, add the ground beef and onion. As it cooks, crumble the beef.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (heating pan, adding beef and onion, crumbling) and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) heat the pan; (2) add ground beef and onion; (3) crumble the beef as it cooks."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: pan heat, ground beef, onion (NV). No explicit visual-only cues; no sounds or timers specified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or exact timings; some procedural detail is provided (medium high heat, crumble as it cooks)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Once browned, turn down the heat. Remove any excess grease.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated beyond continuing the cooking process."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) turn down the heat; (2) remove excess grease."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: browning of meat (NV cue) and grease removal via pan contents."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Lacks guidance on how to know grease is removed or how low to turn the heat."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery steps."
+            }
+          },
+          "3": {
+            "step_text": "Add the garlic, Italian seasoning, salt, and pepper to the pan.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No stated goal other than adding seasonings."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) add garlic, Italian seasoning, salt, and pepper."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: garlic, Italian seasoning, salt, pepper (NV). No visual-only cues specified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No amounts or order beyond adding the listed seasonings."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Pour in the beef broth and deglaze the pan to remove any browned bits.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit outcome stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) pour beef broth; (2) deglaze the pan."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: beef broth (NV). Deglazing requires tactile/sound cues not described."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No amount of broth or method for deglazing provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Add the diced tomatoes, tomato paste, and lasagna noodles.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit goal stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) add diced tomatoes; (2) add tomato paste; (3) add lasagna noodles."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: diced tomatoes, tomato paste, lasagna noodles (NV). No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or cooking order beyond adding ingredients."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Simmer for 20 minutes, stirring occasionally, until the lasagna noodles are cooked.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome: \"until the lasagna noodles are cooked.\""
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) simmer for 20 minutes, stirring occasionally."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: timer (20 minutes) for NV; stirring instruction is nonvisual."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time is specified, but what counts as \"cooked\" for noodles is not defined."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance if noodles are under/overcooked."
+            }
+          },
+          "7": {
+            "step_text": "Add the mozzarella cheese, give it a quick toss to incorporate it into the dish, but don’t stir it in. Let sit for 3 minutes. Serve with additional cheese sprinkled on top.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit final serving or outcome statement beyond mixing cheese and sitting."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) add mozzarella and toss to incorporate; (2) let sit for 3 minutes; (3) serve with additional cheese sprinkled on top."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: mozzarella cheese (NV); timer for 3 minutes (NV). No visual-only cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Tossing/incorporating, resting time, and serving are described but quantities and exact texture expectations are not."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequentially described with clear next-step actions; some state details (doneness, sauce consistency) are not specified."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Consistent terminology: ingredients and actions maintain clear references across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.1429,
+            "step_atomicity": 0.5714
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4188",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4960",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

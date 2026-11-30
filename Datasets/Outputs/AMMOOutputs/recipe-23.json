@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Gather and prep all ingredients as needed (wash, chop, measure). This helps the cooking process run smoothly.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "This helps the cooking process run smoothly."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "1 unit: gather and prep all ingredients."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: (1) ingredients to wash/chop/measure; (2) measuring tools."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some guidance is given (wash, chop, measure) but no amounts or timing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Follow the main cooking method for the recipe (bake, sauté, boil, grill, etc.), combining ingredients in the correct order and cooking until done.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Implicitly aims to cook the dish according to the main method and complete cooking."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "1 unit: perform the main cooking method in correct order until done."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: main cooking method (e.g., bake, sauté, boil, grill)."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Very high-level; lacks times, temperatures, or exact order details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Taste the dish and adjust seasoning with salt, pepper, or spices as desired.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit goal: taste and adjust seasoning."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "1 unit: taste and adjust seasoning."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: seasonings (salt, pepper, spices) assessable nonvisually."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No guidance on how to judge adequacy or how to adjust beyond generic 'as desired'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance; no objective check described."
+            }
+          },
+          "4": {
+            "step_text": "Transfer to a serving dish, add garnish if using, and serve immediately.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) transfer to serving dish; (2) add garnish (if using); (3) serve immediately."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: serving dish; garnish (optional)."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some specifics provided (transfer, garnish optional, serve immediately) but lacks details on how to transfer or what constitutes 'immediately'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential but no explicit checkpoints indicating current batter state or remaining steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terminology remains consistent across steps (ingredients, cooking method, dish, garnish)."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.25,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.75,
+            "step_atomicity": 0.8333
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3849",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4717",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

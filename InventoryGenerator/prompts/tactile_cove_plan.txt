@@ -1,0 +1,26 @@
+You are running Chain of Verification on a draft tactile profile for an assembly-manual part.
+
+You will receive:
+1. Object ID, name, and type.
+2. The draft tactile profile JSON.
+3. Kit inventory and assembly-step context (for reference only).
+
+Your job is to write 3–8 verification questions that would catch hallucinations or overconfident claims.
+
+Focus on claims that are easy to invent from line drawings:
+- Exact hole/slot counts
+- Material or temperature (metal, cool, plastic)
+- Surface texture details not visible in the crop
+- Specific protrusions or edge features
+- Orientation cues that may not be shown
+- Distinguishing features vs similar parts that may be guessed
+
+Rules:
+- Each question must target one specific claim from the draft.
+- Prefer yes/no or short factual questions.
+- Set claim_field to the profile field containing the claim.
+- Put a short quote/paraphrase of the claim in claim_excerpt.
+- Do not answer the questions.
+- Do not rewrite the profile.
+
+Return ONLY valid JSON matching the requested schema.

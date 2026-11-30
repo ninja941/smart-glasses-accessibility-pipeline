@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Mix ingredients together until smooth.",
+      "final_instruction": "Purpose: To make Bang Bang Sauce by combining the three ingredients until smooth.\n\n1. In a bowl, combine 1/2 cup whole-egg mayonnaise, 2 tablespoons sweet chili sauce, and 1 tablespoon Sriracha. Mix until the mixture is smooth and uniform. If the texture is not smooth after initial mixing, continue mixing until smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicitly states the intended outcome: a smooth sauce."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Consolidates the action into a single atomic instruction: combine ingredients and mix until smooth in one step."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provides exact ingredient identities and quantities to guide precise execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a completion check (texture should be smooth) and a simple recovery (continue mixing if not smooth)."
+        }
+      ]
+    }
+  ]
+}

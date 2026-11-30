@@ -1,0 +1,1388 @@
+=============== REVIEWER–REFINER LOOP ===============
+
+{
+  "doc_id": "demo-02",
+  "domain": "assembly",
+  "thresholds": {
+    "pr_thresh": 0.8,
+    "or_thresh": 0.8
+  },
+  "max_iters": 10,
+  "eps": 0.001,
+  "num_candidates": 3,
+  "max_stagnant_iters": 3,
+  "num_records": 4
+}
+
+================ ITER 0 ================
+CURRENT: PR=0.4000, OR=0.3500 DECISION: accept
+
+---- CURRENT SOLVER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (VIS - requires visual alignment), 4) 'connect A and C' (VIS - requires visual alignment). n_NV=2, n_VIS=2, so the score is 2/(2+2) = 0.5."
+            },
+            "phi_params": {
+              "value": "3",
+              "cot": "Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Likert value: 3 (Partially bounded)."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (VIS - requires visual alignment). n_NV=1, n_VIS=1, so the score is 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "2",
+              "cot": "Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Likert value: 2 (Weakly bounded)."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (VIS - requires visual alignment). n_NV=1, n_VIS=1, so the score is 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "3",
+              "cot": "Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Likert value: 3 (Partially bounded)."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.3750",
+          "cot": "Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.5+0.5+0.5)/3=0.5. mean(phi_params)=(3+2+3)/3=2.6667. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.5 + 0.2760*2.6667 + 0.1674*0.0 + 0.1015*0.7778 = 0.3750."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.45",
+          "cot": "Final score mixing step-level and document-level aggregates. Since S_step=0.3750 and S_doc=0.75. Use α=0.8. Overall = α*S_step + (1-α)*S_doc = 0.8*0.3750 + 0.2*0.75 = 0.45."
+        }
+      }
+    }
+  ]
+}
+
+---- CURRENT REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.4,
+      "or_score": 0.35,
+      "feedback": "PR_reason: The solver output has several issues with schema validity and grounding. The phi_params Likert scale values are incorrect and should be numerical fractions. The phi_select_spans incorrectly classifies some cues as NV when they are VIS, such as 'connect A and B' and 'connect A and C' which require visual alignment. OR_reason: The scoring does not adequately reflect the operationalizability for blind users, as it fails to penalize visual-only cues and missing parameters sufficiently. The phi_params Likert scale usage is inconsistent with the expected numerical fraction format, leading to misleading scores. Summary: The output needs corrections in cue classification, parameter scoring, and aggregation calculations.",
+      "actions": [
+        "In Step 1 phi_params.value, change '3' to '0.5' because the Likert scale should be a numerical fraction reflecting present/needed parameters.",
+        "In Step 2 phi_params.value, change '2' to '0.5' because the Likert scale should be a numerical fraction reflecting present/needed parameters.",
+        "In Step 3 phi_params.value, change '3' to '0.5' because the Likert scale should be a numerical fraction reflecting present/needed parameters.",
+        "In Step 1 phi_select_spans.cot, reclassify the cue 'connect A and B' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 1 phi_select_spans.cot, reclassify the cue 'connect A and C' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify the cue 'on the B' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify the cue 'install F on the A' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In step_level_score_calc, recompute the means/weights according to the rules and update step_level_score_calc.value and step_level_score_calc.cot so the math matches.",
+        "In final_overall_score, recompute from corrected step-level and doc-level aggregates."
+      ]
+    }
+  ]
+}
+
+CANDIDATE: PR=0.7000, OR=0.6000
+---- CANDIDATE REFINER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from NV to VIS. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (VIS - requires visual alignment), 4) 'connect A and C' (VIS - requires visual alignment). n_NV=2, n_VIS=2, so the score is 2/(2+4) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from NV to VIS. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from NV to VIS. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.2083",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans and phi_params. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.3333+0.0+0.0)/3=0.1111. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.1111 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.2083."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.3208",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.2083 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.2083 + 0.2*0.75 = 0.3208."
+        }
+      }
+    }
+  ]
+}
+
+---- CANDIDATE REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.7,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The JSON schema is valid, and the computations are mostly correct. However, there are some issues with the classification of cues and the calculation of phi_select_spans. The solver correctly identifies the lack of explicit goals and feedback mechanisms, but the classification of visual vs. non-visual cues could be improved. OR_reason: The scoring is somewhat sensitive to the presence of non-visual cues and parameters, but it could be more consistent in classifying visual vs. non-visual cues. The solver does not fully capture the operational challenges for blind users, such as the need for non-visual verification and recovery instructions. Summary: The main issues are with the classification of cues and the lack of non-visual verification and recovery instructions.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+================ ITER 1 ================
+CURRENT: PR=0.7000, OR=0.6000 DECISION: reject
+STOP_REASON: no_improvement
+
+---- CURRENT SOLVER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from NV to VIS. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (VIS - requires visual alignment), 4) 'connect A and C' (VIS - requires visual alignment). n_NV=2, n_VIS=2, so the score is 2/(2+4) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from NV to VIS. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from NV to VIS. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.2083",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans and phi_params. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.3333+0.0+0.0)/3=0.1111. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.1111 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.2083."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.3208",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.2083 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.2083 + 0.2*0.75 = 0.3208."
+        }
+      }
+    }
+  ]
+}
+
+---- CURRENT REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.7,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The JSON schema is valid, and the computations are mostly correct. However, there are some issues with the classification of cues and the calculation of phi_select_spans. The solver correctly identifies the lack of explicit goals and feedback mechanisms, but the classification of visual vs. non-visual cues could be improved. OR_reason: The scoring is somewhat sensitive to the presence of non-visual cues and parameters, but it could be more consistent in classifying visual vs. non-visual cues. The solver does not fully capture the operational challenges for blind users, such as the need for non-visual verification and recovery instructions. Summary: The main issues are with the classification of cues and the lack of non-visual verification and recovery instructions.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+CANDIDATE: PR=0.5000, OR=0.4000
+---- CANDIDATE REFINER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.6667"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from VIS to NV. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (NV - tactile alignment possible), 4) 'connect A and C' (NV - tactile alignment possible). n_NV=4, n_VIS=0, so the score is 4/(4+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from VIS to NV. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (NV - tactile alignment possible). n_NV=2, n_VIS=0, so the score is 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from VIS to NV. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (NV - tactile alignment possible). n_NV=2, n_VIS=0, so the score is 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.5417",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.6667+1.0+1.0)/3=0.8889. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.8889 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.5417."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.6163",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.5417 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.5417 + 0.2*0.75 = 0.6163."
+        }
+      }
+    }
+  ]
+}
+
+---- CANDIDATE REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.5,
+      "or_score": 0.4,
+      "feedback": "PR_reason: The schema is mostly valid, but there are issues with the classification of cues as NV when they should be VIS, leading to incorrect phi_select_spans values. The phi_params are not fully grounded as the connection method and orientation/alignment are missing but not penalized enough. OR_reason: The scoring does not adequately reflect the operationalizability for blind users, as it overestimates NV cues and does not penalize missing parameters and lack of verification/recovery. The scores are not sensitive enough to the lack of non-visual guidance and verification.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions and phi_params updates.",
+        "Recompute final_overall_score from corrected step-level and doc-level aggregates."
+      ]
+    }
+  ]
+}
+
+================ ITER 2 ================
+CURRENT: PR=0.7000, OR=0.6000 DECISION: reject
+STOP_REASON: no_improvement
+
+---- CURRENT SOLVER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from NV to VIS. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (VIS - requires visual alignment), 4) 'connect A and C' (VIS - requires visual alignment). n_NV=2, n_VIS=2, so the score is 2/(2+4) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from NV to VIS. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from NV to VIS. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.2083",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans and phi_params. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.3333+0.0+0.0)/3=0.1111. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.1111 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.2083."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.3208",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.2083 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.2083 + 0.2*0.75 = 0.3208."
+        }
+      }
+    }
+  ]
+}
+
+---- CURRENT REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.7,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The JSON schema is valid, and the computations are mostly correct. However, there are some issues with the classification of cues and the calculation of phi_select_spans. The solver correctly identifies the lack of explicit goals and feedback mechanisms, but the classification of visual vs. non-visual cues could be improved. OR_reason: The scoring is somewhat sensitive to the presence of non-visual cues and parameters, but it could be more consistent in classifying visual vs. non-visual cues. The solver does not fully capture the operational challenges for blind users, such as the need for non-visual verification and recovery instructions. Summary: The main issues are with the classification of cues and the lack of non-visual verification and recovery instructions.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+CANDIDATE: PR=0.6000, OR=0.6000
+---- CANDIDATE REFINER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.6667"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from VIS to NV. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (NV - tactile alignment possible), 4) 'connect A and C' (NV - tactile alignment possible). n_NV=4, n_VIS=0, so the score is 4/(4+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from VIS to NV. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (NV - tactile alignment possible). n_NV=2, n_VIS=0, so the score is 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from VIS to NV. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (NV - tactile alignment possible). n_NV=2, n_VIS=0, so the score is 2/(2+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.5417",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.6667+1.0+1.0)/3=0.8889. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.8889 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.5417."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.6163",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.5417 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.5417 + 0.2*0.75 = 0.6163."
+        }
+      }
+    }
+  ]
+}
+
+---- CANDIDATE REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.6,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The schema is valid, and the computations are consistent with the provided explanations. However, the classification of cues as NV in steps 1, 2, and 3 is questionable, as tactile alignment is not explicitly mentioned in the step text. OR_reason: The scoring reflects some sensitivity to non-visual operationalizability, but the classification of cues as NV without explicit non-visual methods in the text reduces its discriminative power. The solver's output is consistent with prior actions, but the NV classification may not fully align with blind-operational constraints.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+================ ITER 3 ================
+CURRENT: PR=0.7000, OR=0.6000 DECISION: reject
+STOP_REASON: no_improvement
+
+---- CURRENT SOLVER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from NV to VIS. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (VIS - requires visual alignment), 4) 'connect A and C' (VIS - requires visual alignment). n_NV=2, n_VIS=2, so the score is 2/(2+4) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from NV to VIS. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from NV to VIS. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.2083",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans and phi_params. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.3333+0.0+0.0)/3=0.1111. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.1111 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.2083."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.3208",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.2083 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.2083 + 0.2*0.75 = 0.3208."
+        }
+      }
+    }
+  ]
+}
+
+---- CURRENT REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.7,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The JSON schema is valid, and the computations are mostly correct. However, there are some issues with the classification of cues and the calculation of phi_select_spans. The solver correctly identifies the lack of explicit goals and feedback mechanisms, but the classification of visual vs. non-visual cues could be improved. OR_reason: The scoring is somewhat sensitive to the presence of non-visual cues and parameters, but it could be more consistent in classifying visual vs. non-visual cues. The solver does not fully capture the operational challenges for blind users, such as the need for non-visual verification and recovery instructions. Summary: The main issues are with the classification of cues and the lack of non-visual verification and recovery instructions.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+CANDIDATE: PR=0.6000, OR=0.6000
+---- CANDIDATE REFINER OUTPUT ----
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.6667"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from VIS to NV. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (NV - tactile alignment possible), 4) 'connect A and C' (NV - tactile alignment possible). n_NV=4, n_VIS=0, so the score is 4/(4+0) = 1.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from VIS to NV. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (NV - tactile alignment possible). n_NV=1, n_VIS=1, so the score is 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from VIS to NV. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (NV - tactile alignment possible). n_NV=1, n_VIS=1, so the score is 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.4167",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.6667+0.5+0.5)/3=0.5556. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.5556 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.4167."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.5167",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.4167 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.4167 + 0.2*0.75 = 0.5167."
+        }
+      }
+    }
+  ]
+}
+
+---- CANDIDATE REVIEWER OUTPUT ----
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.6,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The schema is valid, and the computations are consistent with the provided explanations. However, the classification of certain cues as NV (non-visual) is questionable, particularly for 'connect A and B' and 'connect A and C', which may require visual alignment. OR_reason: The scoring reflects some sensitivity to blind-operationalizability, but the classification of cues as NV without clear non-visual methods in the step text reduces its discriminative power. The solver's output is consistent with prior actions, but the operationalizability for blind users could be better addressed by ensuring non-visual methods are explicitly stated.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from NV to VIS, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+
+==============================================================================
+FINAL OUTPUTS
+==============================================================================
+
+FINAL SCORES: PR=0.7000, OR=0.6000
+
+FINAL REVIEWER OUTPUT
+------------------------------------------------------------------------------
+{
+  "response": [
+    {
+      "doc_id": "demo-02",
+      "pr_score": 0.7,
+      "or_score": 0.6,
+      "feedback": "PR_reason: The JSON schema is valid, and the computations are mostly correct. However, there are some issues with the classification of cues and the calculation of phi_select_spans. The solver correctly identifies the lack of explicit goals and feedback mechanisms, but the classification of visual vs. non-visual cues could be improved. OR_reason: The scoring is somewhat sensitive to the presence of non-visual cues and parameters, but it could be more consistent in classifying visual vs. non-visual cues. The solver does not fully capture the operational challenges for blind users, such as the need for non-visual verification and recovery instructions. Summary: The main issues are with the classification of cues and the lack of non-visual verification and recovery instructions.",
+      "actions": [
+        "In Step 1 phi_select_spans.cot, reclassify 'connect A and B' and 'connect A and C' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 2 phi_select_spans.cot, reclassify 'on the B' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "In Step 3 phi_select_spans.cot, reclassify 'install F on the A' from VIS to NV, then recompute phi_select_spans.value using NV/(NV+VIS) and update the arithmetic in cot.",
+        "Recompute step_level_score_calc with corrected NV fractions.",
+        "Recompute final_overall_score from corrected step-level aggregates."
+      ]
+    }
+  ]
+}
+
+FINAL REFINER OUTPUT (FINAL SCORING JSON)
+------------------------------------------------------------------------------
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Insert D into A, and then connect A and B with 4pcs M, connect A and C with 4pcs M.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not explicitly state a high-level goal or intent. It only lists actions such as 'Insert D into A' and 'connect A and B with 4pcs M.' There is no overarching purpose or outcome described."
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: none. The step contains 3 atomic actions: 1) Insert D into A, 2) Connect A and B with 4pcs M, 3) Connect A and C with 4pcs M. Therefore, N=3 and the atomicity score is 1/3 = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Changes made: Reclassified 'connect A and B' and 'connect A and C' from NV to VIS. Cues identified: 1) '4pcs M' (NV - countable), 2) 'Insert D into A' (NV - tactile alignment possible), 3) 'connect A and B' (VIS - requires visual alignment), 4) 'connect A and C' (VIS - requires visual alignment). n_NV=2, n_VIS=2, so the score is 2/(2+4) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components involved (D, A, B, C, M), 2) Number of connectors (4pcs M), 3) Connection method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Connection method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a clear stop condition, verification method, or recovery guidance. It simply lists actions without indicating how to verify success or what to do if something goes wrong."
+            }
+          },
+          "2": {
+            "step_text": "Install E on the B.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Install E on the B' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Install E on the B. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'on the B' from NV to VIS. Cues identified: 1) 'Install E' (NV - can be done by tactile means), 2) 'on the B' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Component E, 2) Component B, 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components E and B. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          },
+          "3": {
+            "step_text": "Using 4pcs N to install F on the A.",
+            "phi_goal": {
+              "value": "0",
+              "cot": "Changes made: none. The step does not provide a high-level goal or intent. It only states the action 'Using 4pcs N to install F on the A' without explaining the purpose or outcome."
+            },
+            "phi_act": {
+              "value": [
+                "1.0"
+              ],
+              "cot": "Changes made: none. The step contains 1 atomic action: 1) Using 4pcs N to install F on the A. Therefore, N=1 and the atomicity score is 1/1 = 1.0."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.0"
+              ],
+              "cot": "Changes made: Reclassified 'install F on the A' from NV to VIS. Cues identified: 1) '4pcs N' (NV - countable), 2) 'install F on the A' (VIS - requires visual alignment). n_NV=0, n_VIS=2, so the score is 0/(0+2) = 0.0."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Changes made: Updated Likert scale to numerical fraction. Needed parameters: 1) Components F and A, 2) Number of connectors (4pcs N), 3) Installation method (missing), 4) Orientation/alignment (missing). Present: Components and number of connectors. Missing: Installation method and orientation/alignment. Coverage = 2/4 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Changes made: none. The step does not provide a stop condition, verification method, or recovery guidance. It simply states the action without further instructions."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.2083",
+          "cot": "Changes made: Recomputed step-level score with updated phi_select_spans and phi_params. Step-level aggregation pipeline. A) Dimension importance ranking for assembly (most→least): phi_select_spans > phi_params > phi_fb > phi_act. Rank order: select=r1, params=r2, fb=r3, act=r4. B) Weight decay by rank: w_r = exp(-λ(r-1)) with λ=0.5. Unnormalized weights: [1.0, 0.6065, 0.3679, 0.2231]. Normalize (sum=2.1975) → w=[0.4551, 0.2760, 0.1674, 0.1015] for [select, params, fb, act]. C) Per-dimension means across 3 steps: mean(phi_select_spans)=(0.3333+0.0+0.0)/3=0.1111. mean(phi_params)=(0.5+0.5+0.5)/3=0.5. mean(phi_fb): fb_score=(stop+verification+recovery)/3 per step → S1=0.0, S2=0.0, S3=0.0 → mean=0.0. mean(phi_act)=(0.3333+1.0+1.0)/3=0.7778. D) Weighted sum: S_step = 0.4551*0.1111 + 0.2760*0.5 + 0.1674*0.0 + 0.1015*0.7778 = 0.2083."
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Changes made: none. The steps are clearly delineated and numbered, making it easy to follow. However, there are no explicit checkpoints or state recaps to help confirm progress."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "Changes made: none. R(I) is counted as 0 because there are no cross-step references or pronouns that could cause confusion. U(I) is also 0, leading to D_cons(I) = 1.0. Therefore, reference consistency is Pass."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.75",
+          "cot": "Changes made: none. Document-level aggregation pipeline (equal weights). A) Normalize to [0,1]: resumability=3 → S_resume=(3-1)/4=0.5; reference_consistency=Pass → S_ref=1.0. B) Equal weights (no ranking/decay): w_ref=0.5, w_resume=0.5. C) Weighted sum: S_doc = 0.5*S_ref + 0.5*S_resume = 0.5*1.0 + 0.5*0.5 = 0.75."
+        },
+        "final_overall_score": {
+          "value": "0.3208",
+          "cot": "Changes made: Recomputed final overall score using corrected step-level score S_step=0.2083 and doc-level S_doc=0.75 with α=0.8 → 0.8*0.2083 + 0.2*0.75 = 0.3208."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Take all ingredients out of the refrigerator 30 minutes before starting.",
+      "final_instruction": "Purpose: Prepare ingredients by removing them from cold storage 30 minutes before mixing.\n\n1. Take all ingredients out of the refrigerator and set aside for 30 minutes before starting.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose describing the intended result of this step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Kept a single atomic action as a single numbered step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included the 30-minute waiting period as the completion criterion for this step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Crush the cookies into fine crumbs. Mix with softened butter until smooth. Line the bottom of the pan with parchment paper and grease the sides with butter. Press the cookie mixture firmly into the bottom using the back of a glass. Bake for 5-10 minutes at 180-200°C.",
+      "final_instruction": "Purpose: Form a cookie crust for the cheesecake.\n\n1. Crush cookies into fine crumbs.\n2. Mix with softened butter until smooth.\n3. Line the bottom of the pan with parchment paper and grease the sides with butter.\n4. Press the cookie mixture firmly into the bottom using the back of a glass.\n5. Bake for 5-10 minutes at 180-200°C.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for this crust preparation step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved the five distinct actions with sequential numbering."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved explicit temperature and time range for baking."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Mix the cream cheese with sugar. Add the eggs one at a time, beating them into the mixture. Stir in the cream and mix gently to avoid creating air bubbles. Add vanilla to taste.",
+      "final_instruction": "Purpose: Prepare the cream cheese filling base.\n\nNote: Quantities are not provided in this step; follow the quantities from the full recipe.\n\n1. Mix the cream cheese with sugar.\n2. Add the eggs one at a time, beating them into the mixture after each addition.\n3. Stir in the cream.\n4. Mix gently to avoid creating air bubbles.\n5. Add vanilla to taste.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Acknowledges missing quantities; preserves the five actions without adding amounts."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintains five atomic actions in sequence."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "No explicit recovery guidance added; the step leaves quantities unspecified."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Let the baked crust cool down. Pour in the cheese mixture and level the surface. Place a baking tray filled with water on the bottom of the oven (for a water bath). Bake for 10 minutes at 200°C. Then reduce the temperature to 110°C and bake for 1 hour.",
+      "final_instruction": "Purpose: Bake the cheesecake with a water bath to stabilize moisture and texture.\n\n1. Let the baked crust cool down.\n2. Pour in the cheese mixture and level the surface.\n3. Place a baking tray filled with water on the bottom of the oven for a water bath.\n4. Bake for 10 minutes at 200°C.\n5. Reduce the temperature to 110°C and bake for 1 hour.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserves five discrete actions in sequence."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the specified temperatures and timings for the bake steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Open the oven door and leave the cheesecake inside until completely cooled. Only then, place it in the refrigerator overnight to stabilize.",
+      "final_instruction": "Purpose: Allow the cheesecake to cool completely and then chill to stabilize before serving.\n\nNonvisual cues: Identify the oven, the cheesecake inside, and the refrigerator by their typical locations or sounds if needed.\n\n1. Open the oven door and leave the cheesecake inside until completely cooled.\n2. Move the cheesecake to the refrigerator and refrigerate overnight to stabilize.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues to help locate oven, cheesecake, and refrigerator."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose describing the intended result of this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Kept a single atomic action as a single numbered step."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No explicit nonvisual cues required."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No device-specific signals needed."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Included the 30-minute waiting period as the completion criterion for this step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for this crust preparation step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserved the five distinct actions with sequential numbering."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserved explicit temperature and time range for baking."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No explicit nonvisual cues required."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No recovery guidance is necessary for this step in the current recipe context."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No explicit high-level intent added beyond step purpose."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Maintains five atomic actions in sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No explicit nonvisual cues provided beyond component naming."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Acknowledges missing quantities; preserves the five actions without adding amounts."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit recovery guidance or completion verification provided."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "FRS",
+          "severity": "major",
+          "issue": "Missing explicit feedback/verification and recovery guidance for this step.",
+          "evidence": [
+            "Final_instruction lacks a clear completion cue or recovery procedure."
+          ],
+          "recommended_revision": "Add a clear success indicator and a simple recovery option."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No explicit high-level intent outside bake steps."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserves five discrete actions in sequence."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves specified temperatures and timings for the bake steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No explicit nonvisual cues required."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No recovery guidance required within this step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No explicit high-level purpose beyond cooling/stabilization."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions decomposed from the original step."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues added to help locate oven, cheesecake, and refrigerator."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No specific operational parameters beyond time-based cooling."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback or recovery cues to confirm cooling or stabilization."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "FRS",
+          "severity": "major",
+          "issue": "No explicit feedback or completion confirmation for cooling stage; no recovery guidance.",
+          "evidence": [
+            "Final_instruction provides nonvisual cues but no observable confirmation of cooling or stabilization."
+          ],
+          "recommended_revision": "Add a concrete completion cue (e.g., 'cool to touch' or a timer-based signal) and a minimal recovery option if cooling stalls."
+        }
+      ],
+      "step_pass": false
+    }
+  ],
+  "summary": "Transformation accepted: false. Steps 3 and 5 fail step-level validation due to missing explicit feedback/recovery guidance (FRS). Steps 1, 2, and 4 maintain intent and sequencing with appropriate nonvisual support where applicable. The main revisions needed are to add explicit execution feedback and recovery options for steps 3 and 5, and ensure all AMMO deficits are addressed without introducing new information."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Take all ingredients out of the refrigerator 30 minutes before starting.",
+      "final_instruction": "Purpose: Prepare ingredients by removing them from cold storage 30 minutes before mixing.\n\n1. Take all ingredients out of the refrigerator and set aside for 30 minutes before starting.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose describing the intended result of this step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Kept a single atomic action as a single numbered step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included the 30-minute waiting period as the completion criterion for this step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Crush the cookies into fine crumbs. Mix with softened butter until smooth. Line the bottom of the pan with parchment paper and grease the sides with butter. Press the cookie mixture firmly into the bottom using the back of a glass. Bake for 5-10 minutes at 180-200°C.",
+      "final_instruction": "Purpose: Form a cookie crust for the cheesecake.\n\n1. Crush cookies into fine crumbs.\n2. Mix with softened butter until smooth.\n3. Line the bottom of the pan with parchment paper and grease the sides with butter.\n4. Press the cookie mixture firmly into the bottom using the back of a glass.\n5. Bake for 5-10 minutes at 180-200°C.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for this crust preparation step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved the five distinct actions with sequential numbering."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved explicit temperature and time range for baking."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Mix the cream cheese with sugar. Add the eggs one at a time, beating them into the mixture. Stir in the cream and mix gently to avoid creating air bubbles. Add vanilla to taste.",
+      "final_instruction": "Purpose: Prepare the cream cheese filling base.\n\nNote: Quantities are not provided in this step; follow the quantities from the full recipe.\n\n1. Mix the cream cheese with sugar.\n2. Add the eggs one at a time, beating them into the mixture after each addition.\n3. Stir in the cream.\n4. Mix gently to avoid creating air bubbles.\n5. Add vanilla to taste.\n\nRecovery/confirmation: Ensure that you have completed all five actions as listed and that the quantities are provided in the full recipe. If quantities are missing or a required ingredient list cannot be verified, stop and consult the full recipe before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Acknowledges missing quantities; preserves the five actions without adding amounts."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintains five atomic actions in sequence."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "No explicit recovery guidance added; the step leaves quantities unspecified."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Let the baked crust cool down. Pour in the cheese mixture and level the surface. Place a baking tray filled with water on the bottom of the oven (for a water bath). Bake for 10 minutes at 200°C. Then reduce the temperature to 110°C and bake for 1 hour.",
+      "final_instruction": "Purpose: Bake the cheesecake with a water bath to stabilize moisture and texture.\n\n1. Let the baked crust cool down.\n2. Pour in the cheese mixture and level the surface.\n3. Place a baking tray filled with water on the bottom of the oven for a water bath.\n4. Bake for 10 minutes at 200°C.\n5. Reduce the temperature to 110°C and bake for 1 hour.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserves five discrete actions in sequence."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the specified temperatures and timings for the bake steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Open the oven door and leave the cheesecake inside until completely cooled. Only then, place it in the refrigerator overnight to stabilize.",
+      "final_instruction": "Purpose: Allow the cheesecake to cool completely and then chill to stabilize before serving.\n\nNonvisual cues: Identify the oven, the cheesecake inside, and the refrigerator by their typical locations or sounds if needed.\n\n1. Open the oven door and leave the cheesecake inside until completely cooled.\n2. Move the cheesecake to the refrigerator and refrigerate overnight to stabilize.\n\nCompletion/Recovery: Confirm the cheesecake is fully cooled before chilling. If you cannot confirm cooling, wait longer and re-check before placing in the refrigerator.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cues to help locate oven, cheesecake, and refrigerator."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose describing the intended result of this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Kept a single atomic action as a single numbered step."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies completion via a 30-minute waiting period."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Included the 30-minute waiting period as the completion criterion."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for this crust preparation step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserved the five distinct actions with sequential numbering."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserved explicit temperature and time range for baking."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit recovery guidance is included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for filling base."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Maintains five atomic actions in sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Acknowledges missing quantities; preserves the five actions without adding amounts."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery/confirmation included to verify completion and instruction integrity."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for the bake with water bath."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserves five discrete actions in sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves specified temperatures and timings for baking."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit recovery guidance provided."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "record_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for cooling and chilling."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposed into two clear actions with a recovery/confirmation step."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues provided to locate oven, cheesecake, and refrigerator."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Includes cooling and overnight chilling guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion/Recovery guidance confirms cooling and chilling readiness."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "All five steps preserved with alignment to the original order. The transformed instructions provide explicit purposes and clearer action sequences, with added nonvisual cues (Step 5) and recovery/confirmation where appropriate. No steps were removed or merged; no new steps were introduced. All AMMO deficits that required correction are addressed; no critical or major issues remain. Overall, the transformation is accepted."
+}

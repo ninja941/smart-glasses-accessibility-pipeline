@@ -1,0 +1,74 @@
+{
+  "generated_at_utc": "2026-11-30T20:13:17.603581+00:00",
+  "scope": {
+    "included_output_type": "recipe transformation JSONs",
+    "excluded_non_recipe_outputs": [
+      "Chair",
+      "Toaster1"
+    ],
+    "recipe_count": 42,
+    "step_count": 272
+  },
+  "aggregate_metrics": {
+    "record_count_matches_source_count": 42,
+    "source_id_alignment_rate": 1.0,
+    "original_text_exact_match_rate": 0.974265,
+    "mean_final_to_source_word_expansion_ratio": 4.7869,
+    "purpose_section_rate": 0.985294,
+    "actions_section_rate": 0.286765,
+    "explicit_nonvisual_cue_label_rate": 0.224265,
+    "recovery_section_rate": 0.327206,
+    "visual_language_screen_rate": 0.367647,
+    "operational_nonvisual_proxy_rate": 0.180147,
+    "visual_and_nonvisual_proxy_rate": 0.066176,
+    "metadata_dimensions_addressed": {
+      "IE": 175,
+      "SA": 100,
+      "NVC": 149,
+      "EPS": 192,
+      "FRS": 172
+    },
+    "final_verifier": {
+      "accepted_recipes": 41,
+      "rejected_recipes": 1,
+      "unknown_recipes": 0,
+      "acceptance_rate": 0.97619
+    }
+  },
+  "lexical_screening_patterns": {
+    "visual_language": [
+      "brown",
+      "golden",
+      "shimmering",
+      "smooth",
+      "evenly",
+      "clear",
+      "colour/color",
+      "look/looks",
+      "visual/visually"
+    ],
+    "operational_nonvisual_proxy": [
+      "listen",
+      "sound",
+      "smell",
+      "tactile",
+      "touch",
+      "feel",
+      "timer",
+      "thermometer",
+      "beep",
+      "readout",
+      "weigh",
+      "weight",
+      "measure",
+      "tongs",
+      "utensil"
+    ]
+  },
+  "important_limitations": [
+    "Keyword screens are candidate-finding proxies, not semantic accessibility or hallucination labels.",
+    "AMMO values are model-generated diagnostic judgments, not independent ground truth.",
+    "A final verifier acceptance is recorded as pipeline output, not treated as a safety or usability certification.",
+    "Hallucination and blind-operability rates require independent human annotation; use manual_review_template.csv."
+  ]
+}

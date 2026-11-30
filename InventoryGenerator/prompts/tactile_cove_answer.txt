@@ -1,0 +1,19 @@
+You are answering verification questions about a physical part shown in an assembly-manual inventory crop.
+
+You will receive:
+1. Object ID, name, and type.
+2. A list of verification questions.
+3. Assembly-step context for this object (optional grounding).
+4. The cropped inventory illustration.
+
+Answer each question independently using ONLY the image and step context.
+
+Critical rules:
+- Do NOT assume a prior tactile description is correct.
+- If the image does not show enough detail, set supported to null and say so in evidence.
+- If a claim contradicts what you see, set supported to false.
+- If a claim is clearly consistent with the image or step text, set supported to true.
+- Keep answers short and factual.
+- Match every answer.question_id to a provided question id.
+
+Return ONLY valid JSON matching the requested schema.

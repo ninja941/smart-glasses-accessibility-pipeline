@@ -1,0 +1,366 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat the oven to 240°C/460°F (220°C fan-forced).",
+      "final_instruction": "Purpose: Preheat the oven for baking the salmon bites. \n1) Set the oven to 240°C/460°F (220°C fan-forced) and allow it to preheat; wait until the oven reports it has reached the set temperature before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added an explicit preheating completion cue by instructing to wait until the oven reaches 240°C/460°F before proceeding."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Crinkled foil trick - Lightly scrunch up foil, then gently unfold it so it stays wrinkled. Lots of little pointy bits = good!. Place on the tray and fold the edges to secure, repeat with another sheet to cover the whole tray. The wrinkles lift the fish slightly, preventing sticking and soggy undersides - clever Japanese fish-cooking trick!",
+      "final_instruction": "Purpose: Prepare a crinkled foil lining to prevent sticking and soggy undersides. \n1) Lightly scrunch up a sheet of foil to create wrinkles, then gently unfold it so the wrinkles remain. \n2) Place the wrinkled foil on the baking tray and fold the edges to secure the sheet to the tray. \n3) Repeat with a second sheet to cover the entire tray. \n4) Ensure the wrinkled sheets cover the tray surface; the wrinkles help lift the salmon during baking. \n5) When the tray is fully covered and the sheets are in place, proceed to Step 3.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Coat salmon - Put the Cajun Spice mix ingredients in a bowl and mix. Add salmon and toss to coat. Spread on the foil (the more spaced out they are, the better they colour).",
+      "final_instruction": "Purpose: Coat salmon with Cajun spice and arrange for baking. \n1) Put Cajun Spice mix ingredients in a bowl and mix. \n2) Add salmon and toss to coat. \n3) Spread the coated salmon on the foil, spacing pieces apart so they colour evenly.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bake 12 minutes (don't turn). Remove salmon from the tray (so they don't keep cooking) then enjoy!",
+      "final_instruction": "Purpose: Bake the coated salmon bites and stop cooking at the right time. \n1) Bake for 12 minutes without turning. \n2) Remove the salmon from the tray to stop further cooking, then enjoy!",
+      "ammo_deficits_addressed": []
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final instruction includes explicit purpose and expected outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "The step is presented as a sequence of actions (set and wait) rather than a single vague instruction."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Includes a nonvisual cue: wait for the oven's completion signal."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides explicit operational details, including temperature and completion cue."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provides a completion cue (waiting for the oven to report ready) and implies a feedback signal."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final instruction states explicit purpose for crinkled foil lining."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposes into a clear sequence of five actions."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues or tactile guidance; relies on visual cues like full tray coverage."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides explicit steps for creating wrinkled foil and applying to tray."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback or recovery guidance after completing step."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final includes explicit purpose: coat salmon with Cajun spice and prepare for baking."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step is decomposed into three actionable steps."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues; relies on spatial arrangement on foil; completion not visually confirmed."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides specific actions: mix spice, coat salmon, spread on foil."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback on success or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final includes explicit purpose: bake and stop cooking at the right time."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Split into two actionable steps (bake, then remove)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues (timer cues are not described)."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Time-based bake instruction with removal step."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback after removal or recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    }
+  ],
+  "summary": "The transformer produced four transformed steps. Step 1 is fully aligned with explicit completion cue and accessible guidance. Steps 2–4 preserve intent and provide structured sequences, but omit explicit nonvisual cues and feedback mechanisms, which leaves AMMO deficits in NVC and FRS not fully addressed for those steps. As a result, not all steps meet the completeness criteria; overall acceptance is false and further AMMO enhancements are needed for steps 2–4 to achieve pass on all dimensions."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat the oven to 240°C/460°F (220°C fan-forced).",
+      "final_instruction": "Purpose: Preheat the oven for baking the salmon bites. \n1) Set the oven to 240°C/460°F (220°C fan-forced) and allow it to preheat; wait until the oven reports it has reached the set temperature before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Added an explicit preheating completion cue by instructing to wait until the oven reaches 240°C/460°F before proceeding."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Crinkled foil trick - Lightly scrunch up foil, then gently unfold it so it stays wrinkled. Lots of little pointy bits = good!. Place on the tray and fold the edges to secure, repeat with another sheet to cover the whole tray. The wrinkles lift the fish slightly, preventing sticking and soggy undersides - clever Japanese fish-cooking trick!",
+      "final_instruction": "Purpose: Prepare a crinkled foil lining to prevent sticking and soggy undersides. NVC: Feel the foil wrinkles with your fingertips to verify a wrinkled texture; ensure full tray coverage.\n1) Lightly scrunch up a sheet of foil to create wrinkles, then gently unfold it so the wrinkles remain. NVC: After unfolding, you should sense ridges under your fingertips and the wrinkles should still be visible.\n2) Place the wrinkled foil on the baking tray and fold the edges to secure the sheet to the tray. NVC: The sheet should lie flat with wrinkles distributed across the surface and the edges feeling secured.\n3) Repeat with a second sheet to cover the entire tray. NVC: The second sheet should also lie flat and cover any gaps; you should feel a continuous wrinkled surface over the tray.\n4) Ensure the wrinkled sheets cover the tray surface; the wrinkles help lift the salmon during baking. FRS: If any sheet shifts or tears, replace it with a fresh sheet and resecure before continuing.\n5) When the tray is fully covered and the sheets are in place, proceed to Step 3.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Coat salmon - Put the Cajun Spice mix ingredients in a bowl and mix. Add salmon and toss to coat. Spread on the foil (the more spaced out they are, the better they colour).",
+      "final_instruction": "Purpose: Coat salmon with Cajun spice and arrange for baking. NVC: After coating, feel the salmon surface to ensure even coverage and proper spacing.\n1) Put Cajun Spice mix ingredients in a bowl and mix. NVC: The mixture should feel evenly blended with no large clumps.\n2) Add salmon and toss to coat. NVC: The salmon pieces should feel coated with the spice and oil.\n3) Spread the coated salmon on the foil, spacing pieces apart so they colour evenly. NVC: Space between pieces should be maintained by touch; avoid crowding. FRS: If any piece sticks to the foil during placement, loosen gently with a spatula and reposition.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bake 12 minutes (don't turn). Remove salmon from the tray (so they don't keep cooking) then enjoy!",
+      "final_instruction": "Purpose: Bake the coated salmon bites and stop cooking at the right time. NVC: Use the oven timer beeps as the completion cue; if no timer is available, rely on the built-in oven cue.\n1) Bake for 12 minutes without turning. NVC: Listen for the timer signal to indicate the allotted time has elapsed.\n2) Remove the salmon from the tray to stop further cooking, then enjoy! FRS: If you cannot safely lift the salmon, use a spatula to transfer it to a serving plate.",
+      "ammo_deficits_addressed": []
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction states 'Purpose: Preheat the oven...' clarifying intent."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step remains a single action with a completion cue; no extra sub-steps introduced."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues were added for step 1 beyond generic textual guidance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Adds explicit completion cue by waiting for oven to reach the target temperature before continuing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final_instruction uses oven's reported temperature as completion cue; provides nonvisual feedback."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a stated Purpose: Prepare a crinkled foil lining to prevent sticking and soggy undersides."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Final_instruction decomposes into a multi-step sequence (1–5) for foiling process."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "NVC cues accompany each sub-step describing tactile verification of wrinkles and placement."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit procedural steps with tactile guidance; sequence clearly defined."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "FRS: Replace/secure sheet if shifted or torn; continues if coverage incomplete."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Coat salmon with Cajun spice and arrange for baking."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step is decomposed into 3 sub-steps with NVC cues; structured sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "NVC cues provide tactile checks for even coverage and spacing."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clear actions with tactile feedback guidance."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "FRS: If salmon sticks to foil, loosen with spatula and reposition."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: Bake coated salmon bites and stop cooking at the right time."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence with defined actions: bake and remove."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "NVC cues reference timer beeps and oven cue."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit timing and completion cues provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "FRS: if unsafe to lift, use a spatula to transfer."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted. All four steps preserve meaning and add accessible guidance. Every step includes explicit completion cues (EPS), nonvisual cues (NVC) where applicable, and, where helpful, step decomposition (SA) and recovery guidance (FRS). No steps removed or altered in order; alignment preserved; no new steps introduced."
+}

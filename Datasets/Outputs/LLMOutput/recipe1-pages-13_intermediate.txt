@@ -1,0 +1,284 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Cut the turkey into 1/2-inch pieces. Chop enough of the onion to measure 1/4 cup. Wrap any remaining onion with plastic wrap and refrigerate. Cut the tomatoes into slices.",
+      "final_instruction": "Purpose: Prepare turkey, onion and tomato portions for the wraps.\n\nIdentify needed items: turkey, onion, plastic wrap, measuring cup, tomatoes.\n\nActions:\n1) Cut the turkey into 1/2-inch pieces.\n2) Chop enough onion to fill a 1/4 cup, using a 1/4-cup measure to verify the amount.\n3) Wrap any remaining onion with plastic wrap and refrigerate.\n4) Cut the tomatoes into slices.\n\nVerification and recovery:\nAfter completing these actions, verify that the turkey pieces are about 1/2 inch, the chopped onion fills 1/4 cup, the remaining onion is wrapped and refrigerated, and the tomatoes are sliced. If any item is not in the expected state, stop and redo the affected action before proceeding to Step 2.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "The final instruction adds a explicit completion check: it specifies the expected outcomes for each sub-action (turkey size, onion quantity, wrap/refrigeration, and tomato slices) and provides a recovery rule if not met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Make the salad kit as directed on the bag, adding the turkey and onion.",
+      "final_instruction": "Purpose: Assemble the Caesar salad kit with the cooked turkey and onion according to bag directions.\n\nItems here include the Caesar salad kit components and the dressing, cheese, and croutons as listed on the page’s Cook’s Tips. In a large bowl, place 5 cups romaine, 1/2 cup bottled Caesar dressing, 2 tablespoons shredded Parmesan cheese and 1/2 cup seasoned croutons, as directed on the bag. Add the chopped turkey and onion to the bowl and toss until everything is evenly coated with the dressing.\n\nVerification and recovery:\nAfter tossing, confirm that all kit components are coated with dressing. If some portions are not evenly coated, toss again until coated.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "The final instruction specifies exact bag-based quantities (romaine, dressing, Parmesan, croutons) and instructs tossing until everything is evenly coated with the dressing, addressing the lack of specificity in the original step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Spoon salad mixture evenly down center of each tortilla to within 2 inches of bottom. Top with tomatoes. Fold up the bottom of the tortilla, then fold over the sides. Secure each with a toothpick if necessary.",
+      "final_instruction": "Purpose: Assemble the wraps using the prepared salad filling.\n\nNotes: Use eight 10-inch flour tortillas for the wraps.\n\nActions:\n1) Spoon the salad mixture evenly down center of each tortilla to within 2 inches of the bottom.\n2) Top with tomatoes.\n3) Fold up the bottom of the tortilla, then fold over the sides.\n4) Secure each with a toothpick if necessary.\n5) Repeat for all tortillas.\n\nVerification and recovery:\nConfirm that each wrap contains the salad filling and is folded and sealed as described. If a toothpick is not available, you may skip securing the wrap.",
+      "ammo_deficits_addressed": []
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final instruction clarifies the intended outcome (preparation for wraps)."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Decomposes into an explicit sequence with actions and verification."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues or tactile guidance for sizing turkey pieces; only item identification is listed."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides specific sizes and measurement references (1/2-inch turkey pieces, 1/4 cup onion) and actions."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes verification and recovery steps."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "Missing nonvisual cues for identifying and sizing items (turkey pieces, onion quantity) in this step.",
+          "evidence": [
+            "Final_instruction lacks tactile or nonvisual guidance for sizing turkey pieces."
+          ],
+          "recommended_revision": "Add nonvisual cues or tactile references to sizing turkey pieces and confirming onion quantity."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified as assembling the Caesar kit with turkey/onion per bag directions."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Explicit actions including placing romaine in bowl and tossing with kit components; includes adding turkey/onion."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues for bag components or quantities."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Quantities provided for kit components and tossing until coated."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Verification step to confirm components coated with dressing."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual cues for identifying bag components or quantities.",
+          "evidence": [
+            "Final_instruction lists quantities but provides no tactile cues."
+          ],
+          "recommended_revision": "Incorporate tactile or audio cues for bag components and quantities."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated as assembling the wraps."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Multiple actions including filling, topping, folding, sealing; notes about repeating for all tortillas."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues for identifying tortillas or folding steps."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clear steps with quantities (eight tortillas) and folding directions."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Verification and optional recovery guidance provided."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual cues for locating or handling tortillas and folding steps.",
+          "evidence": [
+            "Final_instruction notes eight tortillas but no tactile cues."
+          ],
+          "recommended_revision": "Add nonvisual cues for tortilla handling and wrap folding."
+        }
+      ],
+      "step_pass": false
+    }
+  ],
+  "summary": "Three transformed steps were evaluated. All preserve the original actions and intent but none provide usable nonvisual cues (NVC deficits remain), causing blind usability to fail for all steps. As a result, step_pass is false for each record. Revisions needed include adding tactile or auditory cues and explicit nonvisual guidance for identifying and handling ingredients and controls (especially turkey sizing, bag components, and tortillas) to align with AMMO NVC requirements while preserving the original action order and outcomes."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Cut the turkey into 1/2-inch pieces. Chop enough of the onion to measure 1/4 cup. Wrap any remaining onion with plastic wrap and refrigerate. Cut the tomatoes into slices.",
+      "final_instruction": "Purpose: Prepare turkey, onion and tomato portions for the wraps.\n\nIdentify needed items: turkey, onion, plastic wrap, measuring cup, tomatoes. Nonvisual cues: For sizing the turkey, prepare pieces close to 1/2 inch wide by using a 1/2-inch gauge or by measuring with the thumbnail width as a rough guide; ensure pieces are uniform. For the onion, confirm quantity with a 1/4 cup measure and level it with the flat edge; ensure the measured onion fills the cup without overflowing.\n\nActions:\n1) Cut the turkey into 1/2-inch pieces.\n2) Chop enough onion to fill a 1/4 cup, using a 1/4-cup measure to verify the amount.\n3) Wrap any remaining onion with plastic wrap and refrigerate.\n4) Cut the tomatoes into slices.\n\nVerification and recovery:\nAfter completing these actions, verify that the turkey pieces are about 1/2 inch, the chopped onion fills 1/4 cup, the remaining onion is wrapped and refrigerated, and the tomatoes are sliced. If any item is not in the expected state, stop and redo the affected action before proceeding to Step 2.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "The final instruction adds a explicit completion check: it specifies the expected outcomes for each sub-action (turkey size, onion quantity, wrap/refrigeration, and tomato slices) and provides a recovery rule if not met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Make the salad kit as directed on the bag, adding the turkey and onion.",
+      "final_instruction": "Purpose: Assemble the Caesar salad kit with the cooked turkey and onion according to bag directions.\n\nItems here include the Caesar salad kit components and the dressing, cheese, and croutons as listed on the page’s Cook’s Tips. In a large bowl, place 5 cups romaine, 1/2 cup bottled Caesar dressing, 2 tablespoons shredded Parmesan cheese and 1/2 cup seasoned croutons, as directed on the bag. Add the chopped turkey and onion to the bowl and toss until everything is evenly coated with the dressing. Nonvisual cues: For bag components and quantities by touch, rely on cues described in Cook’s Tips image captions: romaine should feel crisp and long; dressing should feel smooth and pourable; Parmesan should feel like fine shreds; croutons should be small dry pieces. To verify quantities by touch, check that the romaine feel corresponds to roughly 5 cups of volume, and that the dressing, cheese, and croutons feel in the amounts listed (1/2 cup dressing, 2 tablespoons cheese, 1/2 cup croutons).\n\nVerification and recovery:\nAfter tossing, confirm that all kit components are coated with dressing. If some portions are not evenly coated, toss again until coated.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "The final instruction specifies exact bag-based quantities (romaine, dressing, Parmesan, croutons) and instructs tossing until everything is evenly coated with the dressing, addressing the lack of specificity in the original step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Spoon salad mixture evenly down center of each tortilla to within 2 inches of bottom. Top with tomatoes. Fold up the bottom of the tortilla, then fold over the sides. Secure each with a toothpick if necessary.",
+      "final_instruction": "Purpose: Assemble the wraps using the prepared salad filling.\n\nNotes: Use eight 10-inch flour tortillas for the wraps. Nonvisual cues: Identify tortillas by their size and smooth texture; they should feel similar in diameter and pliable enough to fold. When folding, perform bottom edge up first, then fold the sides in, keeping the fill contained. If a toothpick is not available, you may skip securing.\n\nActions:\n1) Spoon the salad mixture evenly down center of each tortilla to within 2 inches of the bottom.\n2) Top with tomatoes.\n3) Fold up the bottom of the tortilla, then fold over the sides.\n4) Secure each with a toothpick if necessary.\n5) Repeat for all tortillas.\n\nVerification and recovery:\nConfirm that each wrap contains the salad filling and is folded and sealed as described. If a toothpick is not available, you may skip securing the wrap.",
+      "ammo_deficits_addressed": []
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Final instruction adds explicit completion checks and recovery guidance for the sub-actions (size verification, quantity verification, wrap/refrigerate, and slicing)."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final instruction provides bag-based quantities and coating verification by tossing until evenly coated, addressing the original lack of specific measurements."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "Original AMMO deficits did not require changes to intent or outcome for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No new decomposition deficits; the final instruction preserves a clear sequence."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No original NVC deficits identified for this step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No execution detail gaps were identified by the original AMMO assessment."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No deficits requiring recovery guidance were identified for this step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: All three steps preserved meaning and were made usable for blind users. Step 1 and Step 2 address AMMO deficits (FRS and EPS). Step 3 had no deficits identified in the original AMMO assessment, so all dimensions are marked not_applicable."
+}

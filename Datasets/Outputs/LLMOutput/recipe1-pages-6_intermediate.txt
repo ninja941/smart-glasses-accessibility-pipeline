@@ -1,0 +1,972 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Pour the heavy whipping cream into the mixer bowl. Using the whisk attachment, beat on medium speed until the cream separates into butter and buttermilk. You will notice the following stages: Foamy • Thickened Cream • Whipped Cream • Grainy Whipped Cream • Butter & Buttermilk Separation. Time: Approximately 8–12 minutes.",
+      "final_instruction": "Purpose: To separate heavy whipping cream into butter and buttermilk.\n\nRequired items: heavy whipping cream; mixer with whisk attachment; mixer bowl.\n\nProcedure:\n1) Attach the whisk attachment to the mixer and place the mixer bowl in position.\n2) Pour the heavy whipping cream into the mixer bowl.\n3) Run the mixer on medium speed and beat until separation into butter and buttermilk is complete, approximately 8–12 minutes.\n\nVerification and recovery:\n- You should observe the separation of butter from buttermilk. If separation does not occur within 12 minutes, stop the mixer and verify that the whisk is securely attached and the bowl is suitable for the mixer. Do not proceed to step 2 until separation is achieved.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose clarifying the intended outcome as separating cream into butter and buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved and clarified atomic actions by listing three distinct actions: attach whisk, pour cream, and mix until separation."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified required equipment, action, speed (medium), and duration (8–12 minutes) to guide nonvisual execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check and a recovery note: stop and verify setup if separation does not occur within the expected time, and do not proceed until separation is achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Place a fine mesh strainer over a bowl. Pour the contents through the strainer. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.",
+      "final_instruction": "Purpose: Separate butter from the buttermilk and reserve the buttermilk for future use.\n\nRequired items: fine mesh strainer; bowl.\n\nProcedure:\n1) Place a fine mesh strainer over a bowl.\n2) Pour the contents from Step 1 through the strainer into the bowl, so the butter stays in the strainer and the buttermilk collects in the bowl. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.\n\nRecovery:\n- If the butter does not separate into a lump in the strainer or the buttermilk is not clearly separated, stop and verify the cream separation in Step 1 before retrying.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: separating butter from buttermilk and reserving buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintained two core actions as separate steps (place strainer; pour and reserve) to preserve atomic execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Identified equipment (fine mesh strainer, bowl) and clarified the pour action to separate solids from liquids."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a recovery note in case separation fails, guiding user to verify Step 1 before retrying."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Return the butter to a clean bowl. Cover with ice-cold water and press the butter with a spatula. Drain the cloudy water. Repeat until the water runs mostly clear.",
+      "final_instruction": "Purpose: Wash the butter to remove residual buttermilk.\n\nRequired items: butter (from Step 2, in a clean bowl); ice-cold water; spatula; clean bowl.\n\nProcedure:\n1) Return the butter to a clean bowl.\n2) Cover the butter with ice-cold water and press the butter with a spatula to wash it.\n3) Drain the cloudy water.\n4) Repeat washing and draining until the water runs mostly clear.\n\nConfirmation and recovery:\n- The washing is considered complete when the water runs mostly clear. If the water remains cloudy after multiple washes, stop and verify that the butter was formed correctly in Step 1 and that you are using fresh ice-cold water.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: washing butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Expanded to four clear atomic actions (return butter, wash, drain, repeat) to guide stepwise execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified procedure steps and the water-clarity cue as a concrete, repeatable process."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added completion criterion (water runs mostly clear) and a recovery note if not achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Stir in sea salt if desired. Mix into the butter.",
+      "final_instruction": "Purpose: Season the butter, if desired, and incorporate the salt evenly.\n\nRequired items: sea salt (optional); butter.\n\nProcedure:\n1) If desired, add sea salt to the butter.\n2) Mix until the salt is evenly incorporated.\n\nRecovery:\n- If salt does not appear evenly distributed, continue mixing until incorporation is even. If you chose not to add salt, proceed to the next step.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: seasoning the butter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two clear actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified that salt addition is optional and requires mixing until incorporation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added guidance to check for even distribution and continue mixing if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Transfer to a butter crock, butter dish, or airtight container. Refrigerate any extra butter not being used immediately.",
+      "final_instruction": "Purpose: Store butter for later use.\n\nRequired items: butter; storage container such as a butter crock, butter dish, or airtight container.\n\nProcedure:\n1) Transfer the butter to a butter crock, butter dish, or airtight container.\n2) Refrigerate any extra butter not used immediately.\n\nRecovery:\n- Ensure the container is closed and placed in the refrigerator.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two clear actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified storage options and refrigeration without introducing unsupported details."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple container-seal and refrigeration check to confirm proper storage."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "record_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose clarifying intended outcome."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserved atomic actions as attach whisk, pour cream, and mix until separation."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified equipment (mixer with whisk), action, speed, and duration."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes completion check and recovery instruction if separation fails."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues; relies on visual separation cue."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "Missing nonvisual guidance for confirming separation; relies on vision.",
+          "evidence": [
+            "final_instruction emphasizes visual observation of separation"
+          ],
+          "recommended_revision": "Add tactile, auditory, or other nonvisual cues and a nonvisual completion check."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: separate butter from buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two core actions preserved: place strainer and pour through; reserve buttermilk."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Identified equipment (fine mesh strainer, bowl) and clarified pour action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance if separation fails by verifying Step 1 before retrying."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues indicating how to confirm separation nonvisually."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual cues for confirming straining success.",
+          "evidence": [
+            "Final instruction lacks tactile/auditory guidance."
+          ],
+          "recommended_revision": "Incorporate nonvisual indicators and step-level confirmation cues."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "fail",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: wash butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Expanded to four clear atomic actions: return butter; wash; drain; repeat."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified steps and water-clarity cue as a concrete, repeatable process."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion criterion (water runs mostly clear) and recovery guidance."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided for determining water clarity or completion."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual cues for confirming washing completion; relies on visual state of water.",
+          "evidence": [
+            "final_instruction indicates visual cue water clarity."
+          ],
+          "recommended_revision": "Provide tactile or auditory indicators for washing completion."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: season the butter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Salt addition is optional and requires mixing to incorporate."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: continue mixing if not evenly distributed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues for confirming even salt distribution."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "Lack of nonvisual cues for even salt distribution.",
+          "evidence": [
+            "final_instruction lacks tactile confirmation."
+          ],
+          "recommended_revision": "Provide tactile feedback or a simple test for even incorporation."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "record_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified storage options and refrigeration without introducing unsupported details."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: container sealed and refrigerated."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues for verifying proper sealing or storage state."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "major",
+          "issue": "No nonvisual cues for confirming proper storage/closure.",
+          "evidence": [
+            "final_instruction mentions storage but not nonvisual confirmation."
+          ],
+          "recommended_revision": "Add tactile or auditory indicators for secure sealing and proper refrigeration."
+        }
+      ],
+      "step_pass": false
+    }
+  ],
+  "summary": "Five transformed records were produced. Source meaning is preserved in all steps (IE/SA/EPS/FRS addressed). Blind usability is degraded for steps 1 and 3 (no nonvisual cues for separation or water clarity); steps 2, 4, and 5 are more usable by blind users. Because nonvisual cue deficits remain unaddressed in every step, all steps fail the step_pass criterion. The main revisions needed are to add nonvisual cues or tactile/auditory confirmation for all steps (especially visual cues like separation of butter, straining results, water clarity, and salt distribution), with explicit confirmation cues and recovery guidance grounded in nonvisual feedback."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Pour the heavy whipping cream into the mixer bowl. Using the whisk attachment, beat on medium speed until the cream separates into butter and buttermilk. You will notice the following stages: Foamy • Thickened Cream • Whipped Cream • Grainy Whipped Cream • Butter & Buttermilk Separation. Time: Approximately 8–12 minutes.",
+      "final_instruction": "Purpose: To separate heavy whipping cream into butter and buttermilk.\n\nRequired items: heavy whipping cream; mixer with whisk attachment; mixer bowl.\n\nProcedure:\n1) Attach the whisk attachment to the mixer and place the mixer bowl in position.\n2) Pour the heavy whipping cream into the mixer bowl.\n3) Run the mixer on medium speed and beat until separation into butter and buttermilk is complete, approximately 8–12 minutes.\nNonvisual cues and confirmation:\n- If you cannot see the mixture clearly, listen for a change in sound: the whisk will move more slowly as butter forms and buttermilk pools. You should also feel the mass change as butter forms and pulls away from the liquid. When the mixture no longer has a milk-like feel and forms a cohesive lump, butter and buttermilk have separated.\nRecovery:\n- If separation does not occur within 12 minutes, stop the mixer and verify that the whisk is securely attached and the bowl is suitable for the mixer. Do not proceed to step 2 until separation is achieved.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose clarifying the intended outcome as separating cream into butter and buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved and clarified atomic actions by listing three distinct actions: attach whisk, pour cream, and mix until separation."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified required equipment, action, speed (medium), and duration (8–12 minutes) to guide nonvisual execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check and a recovery note: stop and verify setup if separation does not occur within the expected time, and do not proceed until separation is achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Place a fine mesh strainer over a bowl. Pour the contents through the strainer. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.",
+      "final_instruction": "Purpose: Separate butter from the buttermilk and reserve the buttermilk for future use.\n\nRequired items: fine mesh strainer; bowl.\n\nProcedure:\n1) Place a fine mesh strainer over a bowl.\n2) Pour the contents from Step 1 through the strainer into the bowl, so the butter stays in the strainer and the buttermilk collects in the bowl. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.\n\nNonvisual cues:\n- Nonvisually confirm separation: you should feel a lump of butter in the strainer and a liquid buttermilk collecting in the bowl. If you tilt the strainer slightly, the liquid should run freely while butter remains as a solid mass.\n\nRecovery:\n- If the butter does not separate into a lump in the strainer or the buttermilk is not clearly separated, stop and verify the cream separation in Step 1 before retrying.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: separating butter from buttermilk and reserving buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintained two core actions as separate steps (place strainer; pour and reserve) to preserve atomic execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Identified equipment (fine mesh strainer, bowl) and clarified the pour action to separate solids from liquids."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a recovery note in case separation fails, guiding user to verify Step 1 before retrying."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Return the butter to a clean bowl. Cover with ice-cold water and press the butter with a spatula. Drain the cloudy water. Repeat until the water runs mostly clear.",
+      "final_instruction": "Purpose: Wash the butter to remove residual buttermilk.\n\nRequired items: butter (from Step 2, in a clean bowl); ice-cold water; spatula; clean bowl.\n\nProcedure:\n1) Return the butter to a clean bowl.\n2) Cover the butter with ice-cold water and press the butter with a spatula to wash it.\n3) Drain the cloudy water.\n4) Repeat washing and draining until the water runs mostly clear.\n\nNonvisual cues:\n- While washing, you should feel the butter become more cohesive as residual liquid is removed; the water will gradually become clearer. If you cannot see, listen for a slight slosh in the water as you agitate. Stop when the water runs clear to your touch or when you no longer feel any milky residue in the butter.\n\nRecovery:\n- The washing is complete when the water runs mostly clear. If the water remains cloudy after multiple washes, stop and verify that the butter was formed correctly in Step 1 and that you are using fresh ice-cold water.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: washing butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Expanded to four clear atomic actions (return butter, wash, drain, repeat) to guide stepwise execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified procedure steps and the water-clarity cue as a concrete, repeatable process."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added completion criterion (water runs mostly clear) and a recovery note if not achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Stir in sea salt if desired. Mix into the butter.",
+      "final_instruction": "Purpose: Season the butter, if desired, and incorporate the salt evenly.\n\nRequired items: sea salt (optional); butter.\n\nProcedure:\n1) If desired, add sea salt to the butter.\n2) Mix until the salt is evenly incorporated.\n\nRecovery:\n- If salt does not appear evenly distributed, continue mixing until incorporation is even. If you chose not to add salt, proceed to the next step.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: seasoning the butter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two clear actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified that salt addition is optional and requires mixing until incorporation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added guidance to check for even distribution and continue mixing if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Transfer to a butter crock, butter dish, or airtight container. Refrigerate any extra butter not being used immediately.",
+      "final_instruction": "Purpose: Store butter for later use.\n\nRequired items: butter; storage container such as a butter crock, butter dish, or airtight container.\n\nProcedure:\n1) Transfer the butter to a butter crock, butter dish, or airtight container.\n2) Refrigerate any extra butter not used immediately.\n\nRecovery:\n- Ensure the container is closed and placed in the refrigerator.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two clear actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified storage options and refrigeration without introducing unsupported details."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple container-seal and refrigeration check to confirm proper storage."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose added: separating cream into butter and buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Atomic actions preserved as three actions: attach whisk, pour cream, and mix until separation."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Equipment, action, speed, and duration specified (mixer with whisk, medium speed, approximately 8–12 minutes)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion check and recovery: stop and verify setup if separation does not occur within the expected time."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues provided: listening for sound change and feeling mass change as butter forms; tactile confirmation of separation."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: separating butter from buttermilk and reserving buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two core actions kept separate (place strainer; pour through) to preserve atomic execution."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Identified equipment (fine mesh strainer, bowl) and clarified pour action to separate solids from liquids."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery note provided if separation fails."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: feel butter lump in strainer and liquid buttermilk collecting."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: washing butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Four atomic actions: return butter; wash; drain; repeat."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Procedure steps and water-clarity cue specified; repeat until clear."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion criterion (water runs mostly clear) and recovery guidance."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues described: cohesive butter, clearer water, audible slosh."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: seasoning the butter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Salt addition is optional and requires mixing until incorporation."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance to check even distribution."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues provided for Step 4."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "NVC",
+          "severity": "minor",
+          "issue": "No nonvisual cues provided for Step 4 to support blind execution.",
+          "evidence": [
+            "Final_instruction for Step 4 has no nonvisual cues or tactile guidance."
+          ],
+          "recommended_revision": "Add nonvisual cues such as tactile texture or audible cues to indicate even salt incorporation."
+        }
+      ],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies storage options and refrigeration."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Container seal and refrigeration check."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: mentions containers and refrigeration as cues."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation completed with 5 transformed steps aligned to original steps. Steps 1, 2, 3, and 5 are fully addressed and usable by blind users. Step 4 lacks nonvisual cues (NVC) and is flagged as a minor AMMO issue requiring revision; Step 4's deficiency prevents step_pass. Overall, four steps pass and one step requires revision; accepted = false."
+}
+
+Revision 2/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Pour the heavy whipping cream into the mixer bowl. Using the whisk attachment, beat on medium speed until the cream separates into butter and buttermilk. You will notice the following stages: Foamy • Thickened Cream • Whipped Cream • Grainy Whipped Cream • Butter & Buttermilk Separation. Time: Approximately 8–12 minutes.",
+      "final_instruction": "Purpose: To separate heavy whipping cream into butter and buttermilk.\n\nRequired items: heavy whipping cream; mixer with whisk attachment; mixer bowl.\n\nProcedure:\n1) Attach the whisk attachment to the mixer and place the mixer bowl in position.\n2) Pour the heavy whipping cream into the mixer bowl.\n3) Run the mixer on medium speed and beat until separation into butter and buttermilk is complete, approximately 8–12 minutes.\nNonvisual cues and confirmation:\n- If you cannot see the mixture clearly, listen for a change in sound: the whisk will move more slowly as butter forms and buttermilk pools. You should also feel the mass change as butter forms and pulls away from the liquid. When the mixture no longer has a milk-like feel and forms a cohesive lump, butter and buttermilk have separated.\nRecovery:\n- If separation does not occur within 12 minutes, stop the mixer and verify that the whisk is securely attached and the bowl is suitable for the mixer. Do not proceed to step 2 until separation is achieved.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose clarifying the intended outcome as separating cream into butter and buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved and clarified atomic actions by listing three distinct actions: attach whisk, pour cream, and mix until separation."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified required equipment, action, speed (medium), and duration (8–12 minutes) to guide nonvisual execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check and a recovery note: stop and verify setup if separation does not occur within the expected time, and do not proceed until separation is achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Place a fine mesh strainer over a bowl. Pour the contents through the strainer. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.",
+      "final_instruction": "Purpose: Separate butter from the buttermilk and reserve the buttermilk for future use.\n\nRequired items: fine mesh strainer; bowl.\n\nProcedure:\n1) Place a fine mesh strainer over a bowl.\n2) Pour the contents from Step 1 through the strainer into the bowl, so the butter stays in the strainer and the buttermilk collects in the bowl. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.\n\nNonvisual cues:\n- Nonvisually confirm separation: you should feel a lump of butter in the strainer and a liquid buttermilk collecting in the bowl. If you tilt the strainer slightly, the liquid should run freely while butter remains as a solid mass.\n\nRecovery:\n- If the butter does not separate into a lump in the strainer or the buttermilk is not clearly separated, stop and verify the cream separation in Step 1 before retrying.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: separating butter from buttermilk and reserving buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintained two core actions as separate steps (place strainer; pour and reserve) to preserve atomic execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Identified equipment (fine mesh strainer, bowl) and clarified the pour action to separate solids from liquids."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a recovery note in case separation fails, guiding user to verify Step 1 before retrying."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Return the butter to a clean bowl. Cover with ice-cold water and press the butter with a spatula. Drain the cloudy water. Repeat until the water runs mostly clear.",
+      "final_instruction": "Purpose: Wash the butter to remove residual buttermilk.\n\nRequired items: butter (from Step 2, in a clean bowl); ice-cold water; spatula; clean bowl.\n\nProcedure:\n1) Return the butter to a clean bowl.\n2) Cover the butter with ice-cold water and press the butter with a spatula to wash it.\n3) Drain the cloudy water.\n4) Repeat washing and draining until the water runs mostly clear.\n\nNonvisual cues:\n- While washing, you should feel the butter become more cohesive as residual liquid is removed; the water will gradually become clearer. If you cannot see, listen for a slight slosh in the water as you agitate. Stop when the water runs clear to your touch or when you no longer feel any milky residue in the butter.\n\nRecovery:\n- The washing is complete when the water runs mostly clear. If the water remains cloudy after multiple washes, stop and verify that the butter was formed correctly in Step 1 and that you are using fresh ice-cold water.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: washing butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Expanded to four clear atomic actions (return butter, wash, drain, repeat) to guide stepwise execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified procedure steps and the water-clarity cue as a concrete, repeatable process."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added completion criterion (water runs mostly clear) and a recovery note if not achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Stir in sea salt if desired. Mix into the butter.",
+      "final_instruction": "Purpose: Season the butter, if desired, and incorporate the salt evenly.\n\nRequired items: sea salt (optional); butter.\n\nNonvisual cues:\n- Feel the butter for even salt distribution; it should become uniformly smooth as salt is integrated.\n- If you cannot visually confirm, listen for a subtle hum from the mixer and feel the texture for uniform consistency.\n- If salt distribution seems uneven, stop and mix for a few more seconds, then recheck by feeling for uniform texture.\n\nProcedure:\n1) If desired, add sea salt to the butter.\n2) Mix until the salt is evenly incorporated.\n\nRecovery:\n- If salt does not appear evenly distributed, continue mixing until incorporation is even. If you chose not to add salt, proceed to the next step.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: seasoning the butter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two clear actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified that salt addition is optional and requires mixing until incorporation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added guidance to check for even distribution and continue mixing if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Transfer to a butter crock, butter dish, or airtight container. Refrigerate any extra butter not being used immediately.",
+      "final_instruction": "Purpose: Store butter for later use.\n\nRequired items: butter; storage container such as a butter crock, butter dish, or airtight container.\n\nProcedure:\n1) Transfer the butter to a butter crock, butter dish, or airtight container.\n2) Refrigerate any extra butter not used immediately.\n\nRecovery:\n- Ensure the container is closed and placed in the refrigerator.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two clear actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified storage options and refrigeration without introducing unsupported details."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple container-seal and refrigeration check to confirm proper storage."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 2/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose added: to separate cream into butter and buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Atomic actions clarified into three distinct actions: attach whisk, pour cream, and run mixer until separation."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues provided: listen for sound changes and feel mass change as butter forms to indicate separation."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Equipment, action, speed (medium), and duration (8–12 minutes) specified."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion check and recovery guidance added: stop and verify if separation fails and do not proceed until separation is achieved."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: separate butter from buttermilk and reserve buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two core actions maintained: place strainer; pour contents and reserve buttermilk."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues described: feel butter lump in strainer and liquid buttermilk collecting."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Equipment and pour action clarified (fine mesh strainer, bowl)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance: verify Step 1 if separation fails."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: washing butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Expanded into four clear atomic actions (return butter; wash with ice-cold water and press; drain; repeat) to guide stepwise execution."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: butter cohesion develops; water clarity by touch; optional audible cues."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified procedure steps and the water-clarity cue as a concrete, repeatable process."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion criterion (water runs mostly clear) and a recovery note if not achieved."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: seasoning the butter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: feel for even salt distribution; audible mixer hum; texture check."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Salt optional; mixing until incorporation described."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Check for even distribution and continue mixing if needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nonvisual cues: feel the container and ensure it is closed and in the refrigerator."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Storage options and refrigeration described without introducing unsupported details."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Container closed and refrigerated check."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "The transformed record set preserves the original steps in order, adds explicit purpose, nonvisual guidance, and completion/recovery criteria for each step, and maintains all actions, equipment, and timing. All AMMO dimensions (IE, SA, NVC, EPS, FRS) are addressed for each step. No steps were removed or merged, and blind usability is supported for all five steps. Overall, transformation accepted; no major issues remain."
+}

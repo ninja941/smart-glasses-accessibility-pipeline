@@ -1,0 +1,510 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat oven to 350 degrees F (175 degrees C).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated; action is to set oven temperature."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) preheat the oven to 350 degrees F (175 C)"
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts described."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Temperature is specified; no verification method described."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Grease a 2 quart casserole dish.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose; action is to grease dish."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) grease the casserole dish"
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: casserole dish to grease."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Does not specify what grease to use or how much."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Bring a large pot of lightly salted water to a boil.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated; action is to boil water."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) bring water to a boil in a large pot"
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: pot with water and salt."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No boil time or target temperature beyond boiling; salt amount not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Add macaroni and cook for 8 to 10 minutes or until al dente; drain.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Cook pasta to al dente for mixing with cheese and sauce."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) add macaroni to boiling water; (2) cook 8-10 minutes; (3) drain"
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: macaroni; pot; drain method implied."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times provided; doneness described as al dente; drainage step included."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance if pasta is over/under cooked."
+            }
+          },
+          "5": {
+            "step_text": "Heat the milk in a small saucepan.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond heating milk."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) heat milk in small saucepan"
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: milk; saucepan."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No temperature or duration specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Stir in mustard, Worcestershire sauce, salt, and hot sauce.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) stir in four condiments"
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "NV: mustard bottle, Worcestershire bottle, salt shaker, hot sauce bottle."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or order beyond 'stir in'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "7": {
+            "step_text": "Set aside.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond setting mixture aside."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) set aside"
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No artifacts specified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No condition for when to continue."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "8": {
+            "step_text": "Stir in 1 1/2 tablespoons butter and 3 cups cheese into the drained macaroni.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add butter; (2) add cheese and stir into macaroni"
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: butter; cheese; macaroni."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Quantities provided for butter and cheese."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "9": {
+            "step_text": "Pour the hot milk mixture over the cheese and macaroni.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) pour milk over macaroni and cheese"
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: hot milk; cheese macaroni bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No indication of final texture or temperature target."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "10": {
+            "step_text": "Transfer to prepared baking dish.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) transfer to baking dish"
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: baking dish."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No guidance on how to transfer without spilling."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "11": {
+            "step_text": "Sprinkle remaining 1/2 cup cheddar on top.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) sprinkle cheddar on top"
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: cheddar for topping."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No guidance on even distribution."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "12": {
+            "step_text": "Combine the bread crumbs with the melted butter, and spread over the top.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) mix breadcrumbs with melted butter; (2) spread topping"
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: breadcrumbs; melted butter; baking dish top."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No measurement for crumbs; spreading technique not detailed."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "13": {
+            "step_text": "Sprinkle with paprika.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) sprinkle paprika"
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: paprika."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No amount or distribution guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "14": {
+            "step_text": "Bake in preheated oven for 30 minutes, and then place under the broiler for 1 to 2 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) bake in preheated oven for 30 minutes, and then broil for 1-2 minutes"
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual artifacts named."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time guidance and dual methods are provided; nodoneness target."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear but lack explicit checkpoints; user would benefit from knowing which state constitutes readiness to continue."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Step references are consistent; utensils and ingredients names remain stable."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5357,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0714,
+            "step_atomicity": 0.881
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4453",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5148",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

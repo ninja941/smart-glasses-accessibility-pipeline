@@ -1,0 +1,165 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Heat a pan over medium high heat. When hot, add the ground beef and onion. As it cooks, crumble the beef.",
+      "final_instruction": "Purpose: Start building the sauce base by browning beef with onion.\n1. Heat a pan over medium-high heat until hot.\n2. Add 1 pound ground beef and 1/2 small onion to the pan.\n3. Break the beef into small pieces and crumble it as it cooks until browned.\n\nNonvisual cue: rely on the aroma of browning beef and onion to indicate readiness to proceed to the next step.\nRecovery: if the beef does not brown within a reasonable time, continue cooking on medium-high heat and monitor for browning.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a clear purpose: start building the sauce base by browning beef with onion."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into three atomic actions (heat pan; add beef and onion; crumble beef as it cooks)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included a nonvisual cue: aroma of browning beef as a cue to proceed."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified exact quantities (1 pound beef, 1/2 onion) and defined a concrete action sequence."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a basic recovery check: proceed to step 2 when beef is browned; included a simple follow-up if not browned."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Once browned, turn down the heat. Remove any excess grease.",
+      "final_instruction": "Purpose: Reduce heat after browning and remove excess grease.\n1. Turn the heat down to medium.\n2. Remove excess grease from the pan.\n\nNonvisual cue: reduced sizzling as grease is removed.\nRecovery: if grease remains heavy, continue with the next step once you have minimized excess fat.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Stated purpose: reducing heat after browning and removing fat."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Kept two atomic actions: turn heat down; remove grease."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Provided a nonvisual cue: reduced sizzling indicates grease removal progress."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified target state (medium heat) and explicit grease removal step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a basic recovery note: if grease remains heavy, proceed with caution and continue as directed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Add the garlic, Italian seasoning, salt, and pepper to the pan.",
+      "final_instruction": "Purpose: Season the meat with garlic and herbs for flavor.\n1. Add minced garlic (2 cloves), Italian seasoning (2 teaspoons), salt, and pepper to the pan.\n\nNonvisual cue: aroma of garlic and herbs developing as seasoning distributes.\nRecovery: if seasonings are not evenly distributed, stir to distribute before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as seasoning the meat for flavor."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified amounts for garlic and Italian seasoning; kept salt/pepper to taste."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added a nonvisual cue: aroma development indicates distribution of seasonings."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a simple distribution check and urge to stir if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Pour in the beef broth and deglaze the pan to remove any browned bits.",
+      "final_instruction": "Purpose: deglaze with broth to lift browned bits into the sauce.\n1. Pour in 3 cups low-sodium beef broth.\n2. Deglaze the pan by scraping up the browned bits with a wooden spoon until incorporated.\n\nNonvisual cue: the broth loosens browned bits and combines with the pan liquid.\nRecovery: if browned bits remain stuck, continue deglazing until they loosen.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as deglazing to lift browned bits into the sauce."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the broth quantity (3 cups) and the deglazing action."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check: confirm browned bits are loosened into the liquid; provide a safe recovery if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Add the diced tomatoes, tomato paste, and lasagna noodles.",
+      "final_instruction": "Purpose: introduce the tomato components and noodles to the simmering base.\n1. Add 28 ounces diced tomatoes.\n2. Add 4 ounces tomato paste.\n3. Break 8 lasagna sheets into pieces and add to the pan.\n\nNonvisual cue: aroma develops as the tomatoes release steam.\nRecovery: stir to ensure even distribution of tomatoes, paste, and noodles if needed.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the purpose as combining tomato components with noodles to form the lasagna base."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified quantities for tomatoes, paste, and noodles; preserved action order from source."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a completion cue to stir and distribute ingredients after adding."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Simmer for 20 minutes, stirring occasionally, until the lasagna noodles are cooked.",
+      "final_instruction": "Purpose: cook the noodles in the sauce until tender.\n1. Bring the mixture to a simmer and cook for 20 minutes, stirring occasionally.\n2. Check that the lasagna noodles are cooked to the desired tenderness before serving.\n\nNonvisual cue: the timer (20 minutes) is active and you should occasionally stir to prevent sticking.\nRecovery: if noodles are not fully cooked after 20 minutes, continue simmering a few more minutes and test tenderness.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Preserved explicit outcome: lasagna noodles are cooked."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Retained the 20-minute duration and stirring directive; added a tenderness check."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included an explicit timer cue as nonvisual guidance for progress."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a practical tenderness check and a recovery path if noodles aren’t yet cooked."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Add the mozzarella cheese, give it a quick toss to incorporate it into the dish, but don’t stir it in. Let sit for 3 minutes. Serve with additional cheese sprinkled on top.",
+      "final_instruction": "Purpose: finish the dish with melted cheese and a brief rest before serving.\n1. Add 1 cup mozzarella, shredded, and toss quickly to incorporate it into the dish without fully stirring.\n2. Let sit for 3 minutes.\n3. Serve with additional mozzarella sprinkled on top.\n\nNonvisual cue: cheese melts into the sauce during the 3-minute rest.\nRecovery: if the cheese clumps, stir gently after the 3-minute rest and adjust serving.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Clarified the final purpose: finish with cheese and rest before serving."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Included exact amount of mozzarella (1 cup) and preserved the incorporation, resting, and serving steps."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added a nonvisual cue: cheese melting during the resting period."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a simple recovery: if cheese clumps, stir gently after resting."
+        }
+      ]
+    }
+  ]
+}

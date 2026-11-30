@@ -1,0 +1,130 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.",
+      "final_instruction": "Purpose: Prepare the pancake batter by combining the dry ingredients.\n\n1. In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt until well combined.\n\nConfirmation: The dry ingredients are evenly mixed with no visible lumps.\n\nRecovery: If lumps persist, whisk briefly in one direction until smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds a brief purpose statement: 'Prepare the pancake batter by combining the dry ingredients.'"
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction uses explicit identification 'In a large bowl' and explicit ingredient list to support nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves the exact ingredient list and the 'until well combined' target for clear execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a confirmation line checking for uniform mixing and a recovery line if lumps appear."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "In a separate bowl, whisk together buttermilk, eggs, and vanilla.",
+      "final_instruction": "Purpose: Prepare the pancake batter by combining the wet ingredients.\n\n1. In a separate bowl, whisk together buttermilk, eggs, and vanilla until smooth.\n\nConfirmation: The wet mixture is smooth and uniform.\n\nRecovery: If small lumps persist, whisk briefly until smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds a brief purpose statement: 'Prepare the pancake batter by combining the wet ingredients.'"
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references 'separate bowl' to support nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction maintains the specified ingredients and target of 'until smooth' for clear execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes confirmation of smoothness and recovery guidance if lumps appear."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction adds a brief purpose statement: 'Prepare the pancake batter by combining the dry ingredients.'"
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit identified; step remains a single action."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Final_instruction references 'In a large bowl' and explicit ingredient list to support nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves exact ingredient list and 'until well combined' target for clear execution."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes confirmation that dry ingredients are evenly mixed and recovery if lumps appear."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction adds a brief purpose statement: 'Prepare the pancake batter by combining the wet ingredients.'"
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit identified; step remains a single action."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Final_instruction references 'separate bowl' to support nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Maintains specified ingredients and target of 'until smooth' for clear execution."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes confirmation of smoothness and recovery if lumps appear."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: both steps preserve meaning and improve accessibility for blind users. All AMMO deficits requiring correction addressed (IE, NVC, EPS, FRS). SA not applicable. No issues detected."
+}

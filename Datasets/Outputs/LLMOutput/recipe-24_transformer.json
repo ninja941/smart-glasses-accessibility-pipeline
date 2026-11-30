@@ -1,0 +1,112 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 350°F (175°C). Grease a 9x9 inch baking pan, or line with parchment paper.",
+      "final_instruction": "Purpose: Preheat the oven and prepare the pan for baking.\nIdentify items: oven set to 350°F (175°C); a 9x9 inch baking pan; parchment paper (optional).\nActions:\n1) Preheat the oven to 350°F (175°C).\n2) Grease a 9x9 inch baking pan, or line with parchment paper.\nConfirmation and recovery:\n- Confirm the oven reads 350°F (175°C) and the pan is greased or lined before proceeding.\n- If the oven will not reach 350°F, retry preheating as needed.\n- If the pan cannot be prepared, use an alternate pan with equivalent capacity and prepare it.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction states the intended outcome: preheating and pan preparation."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction splits into two explicit actions in order."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues are described: oven at 350°F and a greased/parchment-lined pan."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Temperature and pan-prep steps are explicit and unambiguous."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a straightforward confirmation check and safe recovery guidance if temperature or pan prep fails."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "In a large bowl, mix melted butter and brown sugar until combined. Beat in egg and vanilla.",
+      "final_instruction": "Purpose: Combine butter with sugar, then incorporate egg and vanilla to form a cohesive batter.\nIdentify items: melted butter (1/2 cup, melted); brown sugar (1 cup, packed); egg (1 large); vanilla extract (1 teaspoon); large bowl.\nActions:\n1) In a large bowl, mix melted butter and brown sugar until combined.\n2) Beat in the egg and vanilla extract until evenly incorporated.\nNonvisual cues:\n- The mixture should be smooth and cohesive with no visible lumps.\nQuantities:\n- 1/2 cup unsalted butter, melted\n- 1 cup packed brown sugar\n- 1 large egg\n- 1 teaspoon vanilla extract\nConfirmation and recovery:\n- If the mixture remains grainy or separated, whisk longer until smooth.\n- If egg or vanilla lumps are present, whisk again until fully integrated.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction defines purpose as forming a cohesive batter by combining fats, sugar and eggs."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two explicit actions listed in order to execute."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues describe smooth, lump-free mixture as an identification cue."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Quantities and ingredient order are specified; explicit handling of each ingredient."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a check for smoothness and recovery guidance if mixture isn't cohesive."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Stir in flour, baking powder, and salt, then fold in chocolate chips.",
+      "final_instruction": "Purpose: Incorporate dry ingredients and evenly distribute chocolate chips.\nIdentify items: all-purpose flour (1 cup? not specified in evidence); baking powder (unknown quantity); salt (unknown quantity); semi-sweet chocolate chips (1 cup).\nActions:\n1) Stir in flour, baking powder, and salt.\n2) Fold in chocolate chips.\nNonvisual cues:\n- The batter should begin to come together as a cohesive mass; chocolate chips should be evenly distributed.\nQuantities and caveat:\n- The evidence does not provide amounts for flour, baking powder, or salt; confirm exact quantities before continuing to action 2.\n- Chocolate chips: 1 cup (as listed in ingredients).\nConfirmation and recovery:\n- If the dry-ingredient amounts are not known, stop after action 1 to obtain exact quantities before proceeding to action 2.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction states the intended action of combining dry ingredients and adding chips."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two actions maintained in ordered sequence."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues describe dough joining and chips distributed when the amounts are correct."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Notes missing quantities for flour, baking powder, salt; requires confirmation before proceeding."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Includes a hard stop after action 1 if quantities are unknown and recovery guidance to obtain them."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Spread the dough evenly in the prepared pan and bake for 20-25 minutes, until golden brown. Let cool before slicing.",
+      "final_instruction": "Purpose: Bake the batter in the pan and cut into bars after cooling.\nIdentify items: prepared pan; oven; timer set for 20-25 minutes.\nActions:\n1) Spread the dough evenly in the prepared pan.\n2) Bake for 20-25 minutes, until golden brown.\nCooling:\n- Let cool before slicing.\nNonvisual cues:\n- Edges should appear golden brown when baked; use timer as a guide (20-25 minutes).\nConfirmation and recovery:\n- If the bars do not appear golden brown after 25 minutes, continue baking and check again in short intervals; once done, let cool before slicing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction conveys the baking outcome and final slicing step."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two clear actions (spread; bake) plus cooling instruction after actions."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Nonvisual cues include the timer window and golden-brown appearance as cues."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Times and doneness cue (golden brown) provided; includes cooling requirement."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Recovery guidance if color not achieved within time; cooling guidance included."
+        }
+      ]
+    }
+  ]
+}

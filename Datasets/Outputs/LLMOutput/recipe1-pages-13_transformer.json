@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Cut the turkey into 1/2-inch pieces. Chop enough of the onion to measure 1/4 cup. Wrap any remaining onion with plastic wrap and refrigerate. Cut the tomatoes into slices.",
+      "final_instruction": "Purpose: Prepare turkey, onion and tomato portions for the wraps.\n\nIdentify needed items: turkey, onion, plastic wrap, measuring cup, tomatoes. Nonvisual cues: For sizing the turkey, prepare pieces close to 1/2 inch wide by using a 1/2-inch gauge or by measuring with the thumbnail width as a rough guide; ensure pieces are uniform. For the onion, confirm quantity with a 1/4 cup measure and level it with the flat edge; ensure the measured onion fills the cup without overflowing.\n\nActions:\n1) Cut the turkey into 1/2-inch pieces.\n2) Chop enough onion to fill a 1/4 cup, using a 1/4-cup measure to verify the amount.\n3) Wrap any remaining onion with plastic wrap and refrigerate.\n4) Cut the tomatoes into slices.\n\nVerification and recovery:\nAfter completing these actions, verify that the turkey pieces are about 1/2 inch, the chopped onion fills 1/4 cup, the remaining onion is wrapped and refrigerated, and the tomatoes are sliced. If any item is not in the expected state, stop and redo the affected action before proceeding to Step 2.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "The final instruction adds a explicit completion check: it specifies the expected outcomes for each sub-action (turkey size, onion quantity, wrap/refrigeration, and tomato slices) and provides a recovery rule if not met."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Make the salad kit as directed on the bag, adding the turkey and onion.",
+      "final_instruction": "Purpose: Assemble the Caesar salad kit with the cooked turkey and onion according to bag directions.\n\nItems here include the Caesar salad kit components and the dressing, cheese, and croutons as listed on the page’s Cook’s Tips. In a large bowl, place 5 cups romaine, 1/2 cup bottled Caesar dressing, 2 tablespoons shredded Parmesan cheese and 1/2 cup seasoned croutons, as directed on the bag. Add the chopped turkey and onion to the bowl and toss until everything is evenly coated with the dressing. Nonvisual cues: For bag components and quantities by touch, rely on cues described in Cook’s Tips image captions: romaine should feel crisp and long; dressing should feel smooth and pourable; Parmesan should feel like fine shreds; croutons should be small dry pieces. To verify quantities by touch, check that the romaine feel corresponds to roughly 5 cups of volume, and that the dressing, cheese, and croutons feel in the amounts listed (1/2 cup dressing, 2 tablespoons cheese, 1/2 cup croutons).\n\nVerification and recovery:\nAfter tossing, confirm that all kit components are coated with dressing. If some portions are not evenly coated, toss again until coated.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "The final instruction specifies exact bag-based quantities (romaine, dressing, Parmesan, croutons) and instructs tossing until everything is evenly coated with the dressing, addressing the lack of specificity in the original step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Spoon salad mixture evenly down center of each tortilla to within 2 inches of bottom. Top with tomatoes. Fold up the bottom of the tortilla, then fold over the sides. Secure each with a toothpick if necessary.",
+      "final_instruction": "Purpose: Assemble the wraps using the prepared salad filling.\n\nNotes: Use eight 10-inch flour tortillas for the wraps. Nonvisual cues: Identify tortillas by their size and smooth texture; they should feel similar in diameter and pliable enough to fold. When folding, perform bottom edge up first, then fold the sides in, keeping the fill contained. If a toothpick is not available, you may skip securing.\n\nActions:\n1) Spoon the salad mixture evenly down center of each tortilla to within 2 inches of the bottom.\n2) Top with tomatoes.\n3) Fold up the bottom of the tortilla, then fold over the sides.\n4) Secure each with a toothpick if necessary.\n5) Repeat for all tortillas.\n\nVerification and recovery:\nConfirm that each wrap contains the salad filling and is folded and sealed as described. If a toothpick is not available, you may skip securing the wrap.",
+      "ammo_deficits_addressed": []
+    }
+  ]
+}

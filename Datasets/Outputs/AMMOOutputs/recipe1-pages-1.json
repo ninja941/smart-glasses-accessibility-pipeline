@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Whisk together the flour, sugar, baking powder, and salt in a large bowl.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk dry ingredients together."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 6,
+              "cot": "Artifacts: flour, sugar, baking powder, salt, large bowl, whisk are visual artifacts."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities; instruction to whisk until combined, which leaves some uncertainty about texture."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Whisk together the milk, egg, melted butter, and vanilla extract (if using) in a separate bowl.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk wet ingredients together."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 6,
+              "cot": "Artifacts: milk, egg, melted butter, vanilla extract, separate bowl, whisk are visual artifacts."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities; some details missing (e.g., whether to melt butter before whisking)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Pour the wet ingredients into the dry ingredients and stir until just combined.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) pour wet into dry; (2) stir until just combined."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 3,
+              "cot": "Artifacts: wet ingredients bowl, dry ingredients bowl, spoon/spatula."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No exact mixing time or until a specific batter consistency is stated."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Heat a non-stick pan or griddle over medium heat. Scoop 1/4 cup of batter onto the pan for each pancake.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) heat pan; (2) scoop batter onto pan."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 3,
+              "cot": "Artifacts: non-stick pan, batter, 1/4 cup scoop/measure."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Medium heat and portion size are specified; no cooking time per pancake is given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Cook until bubbles form on the surface of the pancake and the edges start to dry out. Flip and cook for another 1-2 minutes until golden brown on both sides.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) cook until bubbles form and edges dry; (2) flip and cook 1-2 minutes more."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 2,
+              "cot": "Artifacts: pan, spatula (for flipping), batter."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Doneness cues provided (bubbles, edges dry, golden brown) and a specific additional time after flipping."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if pancakes are not done after 1-2 minutes."
+            }
+          },
+          "6": {
+            "step_text": "Repeat with the remaining batter.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) repeat cooking steps with remaining batter."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 2,
+              "cot": "Artifacts: remaining batter, pan."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No details on timing or order beyond repeating."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if batter runs out or pancakes undercook."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered with a straightforward progression; no explicit checkpoints between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and tools remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.75
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.2578",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.3810",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

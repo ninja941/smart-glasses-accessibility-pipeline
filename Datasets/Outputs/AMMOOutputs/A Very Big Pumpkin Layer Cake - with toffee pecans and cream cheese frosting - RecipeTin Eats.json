@@ -1,0 +1,665 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat oven to 180°C/350°F (160°C fan-forced). Lightly oil spray or butter grease two 38 x 25 cm / 10 x 15\" baking trays that are 2.5 cm / 1\" deep (jelly roll pans). Line with a sheet of baking paper. (Note 6)",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (preheat; prepare pans; line with paper) and never states a high-level purpose such as 'prepare the oven and pans for baking.'"
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "Two independently executable units: (1) preheat the oven to 180°C/350°F; (2) prepare two baking trays by spraying with baking spray or buttering and lining with baking paper."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: oven temperature (NV numeric/control); two baking trays (NV size); baking spray or butter; baking paper."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Oven temperature, pan count, pan size, and prep method are specified. Completion is setting the oven and finishing pan prep."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No check of the resulting oven/pan state and no recovery if the wrong pan size or temperature is used."
+            }
+          },
+          "2": {
+            "step_text": "Batter - In a large bowl, whisk together the pumpkin and Wet ingredients. Add the Dry ingredients and whisk well until combined.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only actions; no explicit purpose such as 'mix the dry ingredients.'"
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) whisk pumpkin with Wet ingredients; (2) add Dry ingredients and whisk until combined."
+            },
+            "nonvisual_cues": {
+              "n_nv": 5,
+              "n_vis": 0,
+              "cot": "Artifacts: large bowl; whisk; pumpkin; Wet ingredients; Dry ingredients."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Ingredients and method are given, but quantities are missing, so some uncertainty remains."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual outcome check and no recovery for lumps or missing ingredients."
+            }
+          },
+          "3": {
+            "step_text": "Fill trays - Divide the batter between the trays (735g batter each). Spread out to the edges using a spatula then tap the trays on the counter (assertively!) to spread the batter out as evenly as you can.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) divide batter between trays; (2) spread to edges with spatula; (3) tap trays to distribute evenly."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: trays; spatula; batter."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Contains a quantity (735g per tray) and a completion cue (evenly spread)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if uneven spread."
+            }
+          },
+          "4": {
+            "step_text": "Bake 15 minutes or until a toothpick comes out clean.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "Bake until done (15 minutes or toothpick test)."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: oven; timer; toothpick for test."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Time and doneness criterion provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if under- or over-baked."
+            }
+          },
+          "5": {
+            "step_text": "Cool for 10 minutes. Invert onto cooling racks then cool completely (1 hour+) or refrigerate overnight.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) cool for 10 minutes; (2) invert onto cooling racks; (3) continue cooling or refrigerate overnight."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: cooling racks; refrigerator; timer."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Cools durations provided; multiple completion paths."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance if not cooled sufficiently."
+            }
+          },
+          "6": {
+            "step_text": "Invert a piece of cake onto a cutting board. Cut in half lengthways. Trim as needed for level, even layers. Cover each piece of cake with its own sheet of baking paper (trimmed to size), with overhang for ease of handling.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) invert piece onto cutting board; (2) cut in half lengthways; (3) trim for level; (4) cover pieces with baking paper."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: piece of cake; cutting board; knife; baking paper sheets."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Actions but some flexible terms (trim as needed)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "7": {
+            "step_text": "Platter - Assemble on the platter you intend to serve it on (moving once assembled is hard / risky).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step states the purpose: 'Assemble on the platter you intend to serve it on'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One unit: assemble on the serving platter."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: platter."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Minimal guidance beyond placing on platter."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "8": {
+            "step_text": "Frosting amounts to use - one-fifth between each layer, and two-fifths for the top and sides.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "Distribute frosting amounts according to fractions."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: frosting."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies fractions to divide frosting, but lacks total amounts."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit verification or recovery guidance."
+            }
+          },
+          "9": {
+            "step_text": "Layering - Use the paper to transfer one piece on the cake platter. Spread with one-fifth of the frosting, sprinkle with about 1/4 cup of pecan toffee crumble. Top with another layer of cake (invert using paper, or use 2 long offset spatulas/knives/rulers to handle). Repeat twice more with frosting and pecan crumble.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 10,
+              "cot": "(1) transfer one piece to platter; (2) spread one-fifth of frosting; (3) sprinkle with pecan crumble; (4) top with another layer; (5) repeat frosting and crumble sequence; (6) repeat frosting and crumble sequence; (7) repeat frosting and crumble sequence; (8) repeat frosting and crumble sequence; (9) repeat frosting and crumble sequence; (10) final layer with frosting and crumble."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "Artifacts: parchment paper, frosting, pecan toffee crumble, cake pieces, offset spatulas/knives/rulers, platter."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some steps detailed; repeats are implied."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit verification or recovery guidance."
+            }
+          },
+          "10": {
+            "step_text": "Frost surface - Spread the top and sides with remaining frosting. Sprinkle the surface with remaining pecan crumble.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) spread frosting on top and sides; (2) sprinkle remaining pecan crumble."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: frosting; pecan crumble."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Defines use of remaining frosting/crumble but not exact coverage."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "11": {
+            "step_text": "Refrigerate for at least 1 hour (to stabilise a bit) then cut slices to serve! Use extra pecan crumble for serving, if you want (I want!).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) refrigerate at least 1 hour; (2) cut slices to serve; (3) use extra pecan crumble for serving (optional)."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: refrigerator, timer, knife, pecan crumble."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Explicit durations and actions."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "12": {
+            "step_text": "Toast nuts - Preheat the oven to 180°C/350°F (160°C fan-forced). Spread the nuts on a tray and roast for 10 minutes. Remove and let cool for at least 5 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) preheat oven; (2) roast nuts 10 minutes; (3) cool 5 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: oven; tray; nuts; timer."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Temperature, time, and cooling guidance provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "13": {
+            "step_text": "Toffee - Spread the sugar in a large saucepan over medium low heat. Leave it until you see the edges melting into a clear sugar syrup, then use a chopstick to stir every now and then to encourage the sugar to fully melt. Once it turns pale golden, remove from heat (it will go more golden in the next step).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) spread sugar in saucepan; (2) stir occasionally as edges melt; (3) remove from heat when pale golden."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: saucepan; sugar; chopstick; stove."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear steps and end cue provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "14": {
+            "step_text": "Add the pecans and salt into the toffee. Use a rubber spatula to quickly coat. Spread onto a baking paper lined tray as best you can before the toffee starts to firm up (don't worry if you can't though, we're chopping it up).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) add pecans and salt; (2) coat with spatula; (3) spread onto baking paper lined tray."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "Artifacts: pecans; salt; toffee; rubber spatula; baking paper; tray."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Explicit steps with coating and spreading guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "15": {
+            "step_text": "Cool for an hour until the toffee hardens. Break into large chunks then use a knife to chop it into small pieces and toffee pecan dust (this is really nice!). Set aside until required.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) cool until hard; (2) break into chunks; (3) chop into small pieces and dust."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "Artifacts: toffee; knife; cutting board."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "More guidance than minimal, but some flexibility remains."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "16": {
+            "step_text": "Place the cream cheese and butter in a bowl. Beat for 2 minutes on medium high until smooth and fluffy. Use the paddle attachment if using a stand mixer.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) place ingredients in bowl; (2) beat 2 minutes; (3) use paddle if using stand mixer."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "Artifacts: cream cheese; butter; bowl; mixer/paddle."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Duration and method specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "17": {
+            "step_text": "Add the icing sugar in 3 batches, starting the beater on low after each addition, to avoid a snowstorm. Scrape down the sides as needed. Once the icing sugar is mixed in, add the vanilla and salt. Turn the beater up to high and beat for 1 minute.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) add icing sugar in 3 batches; (2) start beater on low after each; (3) scrape sides; (4) add vanilla and salt; (5) beat on high for 1 minute."
+            },
+            "nonvisual_cues": {
+              "n_nv": 5,
+              "n_vis": 0,
+              "cot": "Artifacts: icing sugar; vanilla; salt; bowl; beater."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Detailed steps and order provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "18": {
+            "step_text": "Use immediately, or refrigerate until required, even overnight, though you'll need to bring it back to room temp if it chills and hardens, and give it a good beat to re-fluff.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) use frosting now or refrigerate; (2) bring back to room temp if chilled; (3) beat to re-fluff."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: frosting; refrigerator."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some guidance is vague on timing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "19": {
+            "step_text": "This can also be made as a tall 3 or 4 layer 20cm/8\" or 23\" cake, in either 3 pans or 2 pans (then cut each in half). The bake time will vary, just check with a toothpick:\n- 3 x 20cm/8\" pans - 20 to 22 minutes\n- 3 x 23cm/9\" pans - 18 to 20 minutes\n- 2 x 20cm/8\" pans - 30 to 35 minutes\n- 2 x 23cm/9\" pans - 25 to 30 minutes",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One unit: guidance on alternate pans with check with toothpick."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: pans; toothpick."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times provided for pan configurations."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered with a clear progression, but there are no explicit checkpoints or saved state markers to resume mid-task."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terminology and references (batter, trays/pans, cake, frosting, pecan crumble) remain stable across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.7895,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0526,
+            "step_atomicity": 0.4675
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5283",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5741",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

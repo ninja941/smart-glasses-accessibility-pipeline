@@ -1,0 +1,94 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 150C. Butter a standard sized cake tin of choice.",
+      "final_instruction": "Purpose: Prepare oven and tin for baking.\nIdentify: the oven in the kitchen and the standard-sized cake tin.\n\n1) Preheat the oven to 150C and wait until the oven indicates it has reached that temperature.\n\n2) Butter the standard-sized cake tin, coating all inner surfaces.\n\nConfirmation and recovery: If the oven does not reach 150C within a reasonable time, stop and re-check the oven setting. If you cannot butter the tin, stop and reattempt with a different tin.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction includes a brief purpose line clarifying the intent of Step 1."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit verification to reach 150C and requires greasing the tin."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides basic recovery guidance: stop and re-check if the required oven temperature is not reached."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Sift flour, raising agents and spice into a large bowl and stir through sugar.",
+      "final_instruction": "Purpose: Dry ingredients preparation.\nIdentify: a large mixing bowl and a hand-held sifter.\n\n1) Sift flour, raising agents and spice into the large bowl using the sifter.\n\n2) Add the sugar and stir through until the mixture is evenly distributed.\n\nConfirmation: Check there are no dry pockets in the mixture and that the dry ingredients are evenly mixed. If lumps remain, break them up with the spoon.\n\nRecovery: If you cannot complete, pause and re-check identifications or re-sift.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction provides tactile cues by naming the large bowl and sifter for nondiscreet identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies the action sequence (sift into bowl; stir through sugar) and states the outcome as evenly distributed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Whisk bananas, oil, eggs and vanilla extract until combined.",
+      "final_instruction": "Purpose: Combine wet ingredients.\nIdentify: a bowl containing bananas, oil, eggs and vanilla extract.\n\n1) Whisk the bananas, oil, eggs and vanilla extract in the bowl until combined and the mixture is smooth.\n\nConfirmation: The wet mixture should be uniform with no separation.\n\nRecovery: If separation remains, whisk a bit longer until the mixture is smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction identifies the wet-ingredients bowl and lists the component items for nonvisual recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies to whisk until combined and smooth, reducing subjectivity with the term 'uniform'."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add to dry ingredients and use wooden spoon to fold through just until combined.",
+      "final_instruction": "Purpose: Bring wet and dry ingredients together with minimal mixing.\nIdentify: the dry ingredients in their bowl and a wooden spoon.\n\n1) Add the wet mixture to the dry ingredients.\n\n2) Fold with a wooden spoon until just combined. Confirm by touch: the batter should feel smooth and uniform, with no dry flour lumps detectable by touch.\n\nConfirmation: The batter feels smooth and uniform to touch, with no dry flour lumps detected.\n\nRecovery: If batter appears under- or over-mixed, adjust by gentle, brief folding to reach the described state.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction provides nondiscrete cues by naming the dry bowl and wooden spoon for tactile recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies 'fold until just combined' to specify achieving a state with no visible pockets of dry flour."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Pour into prepared cake tin and bake for around 50 minutes (check after 40 minutes).",
+      "final_instruction": "Purpose: Bake batter to produce a cake.\nIdentify: the batter and the prepared cake tin.\n\n1) Pour the batter into the prepared cake tin.\n\n2) Bake in the preheated oven at 150C for about 50 minutes, checking progress after 40 minutes.\n\nConfirmation: The cake batter is in the tin and cooking in the oven; progress will be visible by the timing and oven activity.\n\nRecovery: If the cake has not progressed as expected by 40 minutes, reassess the oven temperature and oven environment before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction keeps the baking temperature at 150C and preserves the 40-minute progress check while giving an explicit 50-minute bake window."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction adds nondiscreet timing cues (40 and 50 minutes) as progress references."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Allow cake to cool in tin for 10 minutes then turn out onto cooling rack. Dust cooled cake with icing sugar if you like.",
+      "final_instruction": "Purpose: Cool the cake and complete optional finishing.\nIdentify: the cake in the tin, a cooling rack, and optional icing sugar.\n\n1) Cool the cake in the tin for 10 minutes.\n\n2) Turn the cake out onto a cooling rack.\n\n3) If desired, dust the cooled cake with icing sugar.\n\nConfirmation: The cake has been removed from the tin and is resting on a rack; optional icing sugar has been applied if chosen.\n\nRecovery: If the cake sticks to the tin, stop and avoid forcing; consider additional cooling time or gentle edge loosening before attempting to release.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction names the cooling rack and icing sugar as identifiable items for nonvisual execution."
+        }
+      ]
+    }
+  ]
+}

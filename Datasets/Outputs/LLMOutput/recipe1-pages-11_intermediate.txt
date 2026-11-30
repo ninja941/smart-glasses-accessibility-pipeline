@@ -1,0 +1,554 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Grease the baking pan with butter.",
+      "final_instruction": "Purpose: Prepare the pan for baking by preventing sticking.\nIdentify: You will need a baking pan and butter.\n1. Grease the interior of the baking pan with butter to create a light coating.\nConfirmation: There is a light, even film of butter on the interior of the pan.\nRecovery: If there is no coating, reapply butter and recheck.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a brief purpose stating intent: to prevent sticking and prepare the pan for baking."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included nonvisual cues by naming the pan and butter as required items and added a confirmation cue."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple confirmation check about the coating and a basic recovery step if there is no coating."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Tear the bread into chunks, or cut into cubes, and evenly distribute in the pan.",
+      "final_instruction": "Purpose: Prepare bread for soaking by creating bite-sized pieces and ensuring even distribution.\nIdentify: Bread and pan.\n1. Tear the bread into chunks or cut into cubes.\n2. Evenly distribute the bread across the pan surface.\nConfirmation: Bread pieces are spread across the pan surface with no large gaps.\nRecovery: If bread is clumped, rearrange to achieve more even distribution.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Explicitly identifies bread and pan; provides distribution cue and a confirmation check for evenness."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Describes two distinct actions within the step (tear/cut; distribute) to improve action granularity."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Crack the eggs in a big bowl.",
+      "final_instruction": "Purpose: Ready eggs for whisking by getting them into a large mixing vessel.\nIdentify: Eggs and a large bowl.\n1. Crack the eggs into the large bowl.\nConfirmation: The eggs are in the bowl without shell fragments remaining in the mixture.\nRecovery: If shell fragments are present, remove them and continue.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a purpose clarifying intent to prepare eggs for whisking."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified eggs and bowl to aid nonvisual selection; added shell-check confirmation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included shell-removal recovery guidance."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Whisk together using a fork.",
+      "final_instruction": "Purpose: Combine eggs and dairy with sugars and vanilla to form a uniform mixture.\nIdentify: Eggs, milk, cream, granulated sugar, brown sugar, vanilla; large bowl; fork.\n1. Whisk together the eggs, milk, cream, granulated sugar, brown sugar and vanilla in the large bowl using a fork until well combined.\nConfirmation: The mixture is evenly blended.\nRecovery: If lumps remain, whisk a little longer until smooth.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a purpose that describes forming a uniform mixture."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified all ingredients and tools used for the whisking action."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified the exact ingredients involved and the method (fork whisk) to clarify the operation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a confirmation of uniform blending and a simple follow-up if not yet smooth."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Pour evenly over the bread.",
+      "final_instruction": "Purpose: Soak the bread evenly with the egg mixture.\nIdentify: Bread in pan; bowl of prepared mixture.\n1. Pour the mixture evenly over the bread in the pan.\nConfirmation: The bread is immersed with the mixture and coverage is even.\nRecovery: If the mixture pools in one area, gently tilt the pan or press bread pieces to redistribute.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose to describe soaking the bread."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified bread and mixture sources to support nonvisual recognition."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added an outcome check for even coverage and a practical redistribution step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Cover the pan tightly and store in the fridge until needed (overnight preferably).",
+      "final_instruction": "Purpose: Refrigerate the prepared bread-soak mixture to allow soaking overnight.\nIdentify: Pan with its cover or lid; fridge.\n1. Cover the pan tightly with a lid or wrap to seal.\n2. Store the pan in the fridge overnight.\nConfirmation: The pan is covered and stored in the refrigerator.\nRecovery: If overnight storage is not possible, extend chill time as allowed by the recipe or proceed with shorter soak if appropriate.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose describing overnight refrigeration for soaking."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the pan cover and fridge to support nonvisual handling."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Included a confirmation that the pan is covered and refrigerated and a basic recovery note if overnight storage is not possible."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "For the topping: Mix the flour, brown sugar, cinnamon, salt and some nutmeg in a separate bowl.",
+      "final_instruction": "Purpose: Prepare a dry topping by combining flour, brown sugar, cinnamon, salt and nutmeg in a separate bowl.\nIdentify: Separate bowl; flour; brown sugar; cinnamon; salt; nutmeg.\n1. Mix flour, brown sugar, cinnamon, salt and nutmeg in the separate bowl.\nConfirmation: The topping ingredients are well combined.\nRecovery: If dry pockets remain, mix a bit longer until evenly distributed.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a purpose for topping preparation."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the topping components and the separate bowl."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added confirmation of mixing and a basic recovery for uneven distribution."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Stir together using a fork.",
+      "final_instruction": "Purpose: Combine topping ingredients into a uniform mixture.\nIdentify: Topping bowl; fork.\n1. Stir the topping ingredients together in the bowl using a fork until blended.\nConfirmation: The topping is evenly mixed.\nRecovery: If parts remain unmixed, continue stirring until uniform.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a purpose for mixing the topping."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the topping bowl and utensil for nonvisual identification."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a confirmation that the topping is mixed and a basic recovery for incomplete mixing."
+        }
+      ]
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Add the butter and with a pastry cutter, blend.",
+      "final_instruction": "Purpose: Incorporate butter into the topping to create a cohesive mixture.\nIdentify: Butter; pastry cutter.\n1. Add the butter to the topping.\n2. Blend with a pastry cutter until the mixture is evenly integrated.\nConfirmation: The butter is fully blended into the topping.\nRecovery: If butter remains in chunks, continue blending until evenly incorporated.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose describing blending butter into the topping."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified butter and pastry cutter for nonvisual reference."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added confirmation of blending and a basic recovery for uneven incorporation."
+        }
+      ]
+    },
+    {
+      "source_step_id": "10",
+      "original_instruction": "Store in a resealable plastic bag in the fridge.",
+      "final_instruction": "Purpose: Preserve the prepared topping for later use by refrigeration.\nIdentify: Resealable plastic bag; fridge.\n1. Store the topping in a resealable plastic bag in the fridge.\nConfirmation: The topping is stored in a closed bag in the refrigerator.\nRecovery: If the bag leaks, transfer to a new bag and reseal before returning to the fridge.\n",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added purpose noting refrigeration for storage."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified the bag and fridge for nonvisual handling."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added confirmation of storage and a basic recovery for bag leakage."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added a brief purpose to prepare the pan for baking (prevent sticking)."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step remains a single action; no decomposition required."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified pan and butter; added a confirmation cue for coating."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No additional operational specifics beyond 'grease interior'."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Added a confirmation cue (coating present) and recovery guidance if coating is insufficient."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: prepare bread for soaking by creating bite-sized pieces."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into two executable actions (tear/cut; distribute)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified bread and pan; includes process to achieve even distribution."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Describes two actions (tear/cut; distribute) for clearer execution."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of even distribution; recovery if clumped."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarified: ready eggs for whisking."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action within a step."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified eggs and large bowl; shell fragments addressed in recovery."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies location (large bowl) for cracking eggs."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance to remove shell fragments."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: form a uniform mixture of eggs, dairy, sugars, and vanilla."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action with explicit steps; no extra decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified all ingredients and tools (eggs, milk, cream, sugars, vanilla, large bowl, fork)."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies ingredients and method (fork whisk) to achieve mixing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of uniform blending; recovery if lumps remain."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: soak bread evenly with egg mixture."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action; no decomposition required."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified bread in pan and bowl of mixture."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Describes pouring action with expectation of even coverage."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of even immersion; recovery guidance if uneven."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: refrigerate overnight to let soaking occur."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two actions decomposed: cover and refrigerate."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified pan cover and fridge for nonvisual handling."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Two clear steps with overnight timing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation that pan is covered and refrigerated; recovery if overnight storage isn’t possible."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: prepare topping by combining ingredients."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action in step; no additional decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified separate bowl and topping ingredients."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies mixing of listed ingredients."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of well-combined topping; recovery if dry pockets remain."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_8",
+      "source_step_id": "8",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: mix topping into a uniform mixture."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action; no decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified topping bowl and fork for nonvisual handling."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Stir until blended; specifies tool and action."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of even mixing; recovery for unmixed portions."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_9",
+      "source_step_id": "9",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: blend butter into topping."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Two actions in step; decomposition noted as part of final instruction."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified butter and pastry cutter for nonvisual reference."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specifies two actions: add butter; blend with pastry cutter."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of full blending; recovery if chunks remain."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_10",
+      "source_step_id": "10",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose defined: refrigerate topping for storage."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action; no decomposition needed."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified bag and fridge for nonvisual handling."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Stores topping in a bag in the fridge."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Confirmation of storage in a closed bag; recovery for bag leakage."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: all 10 steps preserved meaning and added explicit nonvisual guidance and confirmations. Each step remains order-preserving with no removals or mergers. All applicable AMMO dimensions were addressed where deficits existed (IE, NVC, FRS; SA addressed for steps with internal decomposition). No unsupported information introduced."
+}

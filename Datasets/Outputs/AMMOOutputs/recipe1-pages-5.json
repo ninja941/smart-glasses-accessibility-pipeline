@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat oven to 175°C (350°F) and prepare two 9-inch pans.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions without an explicit high-level goal."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) preheat the oven; (2) prepare two 9-inch pans."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Temperature and pan preparation are specified; no missing critical details for these actions."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check and no recovery guidance if temperature is incorrect or pans are not prepared."
+            }
+          },
+          "2": {
+            "step_text": "Combine the dry ingredients in a bowl. Add milk, oil, eggs, and vanilla to the dry ingredients; mix well.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit stated purpose beyond performing actions."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) combine the dry ingredients; (2) add wet ingredients and mix."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Dry/wet ingredients are named but quantities are missing, leaving some guesswork about ratios."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance if mixture is lumpy or incorrect."
+            }
+          },
+          "3": {
+            "step_text": "Stir in boiling water until batter is smooth. Divide batter into pans and bake for 30–35 minutes. Cool.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose like 'create cake batter'."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) stir in boiling water; (2) divide batter into pans; (3) bake; (4) cool."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Boiling water and bake time are provided; no details on batter consistency checks or exact temperatures are repeated."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of doneness or recovery steps if batter remains lumpy or pans overflow."
+            }
+          },
+          "4": {
+            "step_text": "Beat butter, powdered sugar, cocoa powder, and cream until fluffy.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No stated purpose such as 'make frosting'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) beat the ingredients until fluffy."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No speeds, times, or texture indicators beyond 'fluffy'."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if frosting is not fluffy."
+            }
+          },
+          "5": {
+            "step_text": "Frost and assemble the cake.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose like 'finish cake assembly'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) frost and assemble."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No nonvisual cues identified in the step text."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Very minimal guidance; no steps for assembling or frosting technique."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on verifying frosting/assembly success or what to do if frosting is insufficient."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered, but there are no explicit checkpoints describing current batter/dake state between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References to ingredients and pans are stable and consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.65
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4097",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4895",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

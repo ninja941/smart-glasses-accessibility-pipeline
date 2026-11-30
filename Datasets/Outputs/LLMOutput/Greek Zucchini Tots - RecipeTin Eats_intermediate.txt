@@ -1,0 +1,376 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 200°C/390°F (180°C fan-forced)",
+      "final_instruction": "Purpose: Preheat the oven to baking temperature for the tots.\n1. Set the oven to 200°C and enable 180°C fan-forced if available. Confirm the oven display shows 200°C before proceeding.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added a concise purpose statement clarifying the outcome of the action."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included a nonvisual cue: verify the oven setpoint on the temperature display."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Sweat zucchini - Grate the zucchini using a standard box grater. Place into a large colander, sprinkle with the salt, toss with your fingers and leave to sweat for 30 minutes.",
+      "final_instruction": "Purpose: Remove surface moisture from zucchini to improve batter texture.\n1. Grate the zucchini using a standard box grater.\n2. Transfer the grated zucchini to a large colander; sprinkle with salt and toss with your fingers to distribute the salt.\n3. Let the zucchini sweat for 30 minutes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved the three distinct actions from the source (grate, transfer with salt distribution, sweat for 30 minutes)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Noted artifacts (zucchini, colander, salt) as nonvisual cues in the task description."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintained explicit process steps and duration without adding unsupported quantities."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Squeeze out liquid - Working a handful at a time, squeeze out the excess water (as much as you can) and place the zucchini in a bowl.",
+      "final_instruction": "Purpose: Remove moisture from sweating zucchini.\n1. Working a handful at a time, squeeze out the excess water from the zucchini.\n2. Place the squeezed zucchini in a bowl for draining.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Kept two atomic actions to match the source step."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Includes nonvisual cues: zucchini and bowl as identifiable artifacts."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Tots batter - Add the Batter ingredients except the feta and mix well to combine. Add the feta and gently stir through.",
+      "final_instruction": "Purpose: Form a cohesive tots batter by combining dry and wet batter components with zucchini, then incorporate feta gently.\n1. In a bowl, add the batter ingredients except feta and mix well to combine: 1/2 cup plain flour, 1 cup panko breadcrumbs, 2 eggs, 3/4 cup green onion (finely sliced), 1/2 cup parmesan cheese (finely grated), 1 tablespoon dried oregano, 2 garlic cloves (minced), 1/4 teaspoon salt.\n2. Add 150 g feta cheese (crumbled) and gently stir through.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Conflict resolved by preserving two steps: combine non-feta ingredients, then fold in feta."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Includes full batter ingredient list with quantities as evidenced; avoids introducing new items."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Form tots - Dollop heaped tablespoons 2 trays lined with baking paper / parchment paper (I get 29 in total). Then use your fingers to shape them into cylinder \\\"tater-tot / potato gem\\\" shapes.",
+      "final_instruction": "Purpose: Shape the batter into evenly sized tot portions on parchment for baking.\n1. Dollop heaped tablespoons of batter onto 2 trays lined with baking paper/parchment (yield about 29 tots).\n2. Use your fingers to shape each dollop into cylinder (tater-tot / potato gem) shapes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved two-step form for portioning and shaping."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Notes the trays, parchment, and shaping actions as nonvisual cues."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Bake - Spray generously with oil. Bake for 30 minutes, swapping the trays at around 20 minutes (for extra golden, spray again with oil), or until golden brown and a crunchy crust forms on the surface. The tray on the bottom might need a few extra minutes.",
+      "final_instruction": "Purpose: Bake tots until golden brown and crispy.\n1. Spray the tots generously with oil.\n2. Bake for 30 minutes, swapping the trays at around 20 minutes; if desired, spray the tops again with oil for extra golden color.\n3. Continue baking until the surface is golden and a crunchy crust forms; the bottom tray may require a few extra minutes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintains three atomic actions corresponding to oil spray, baking with tray swap, and final doneness cue."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Includes the visual cue of golden crust as a completion indicator."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves provided time and visual-doneness criteria without adding new temperatures or steps."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Serve with Minted Yogurt, lemon wedges and sprinkled with fresh oregano leaves if using.",
+      "final_instruction": "Purpose: Serve the tots with a complementary minted yogurt and garnishes.\n1. Serve the hot zucchini tots with minted yogurt, lemon wedges and oregano leaves if using. If you are making minted yogurt, mix together 3/4 cup plain Greek yogurt, 1 tablespoon fresh mint (finely chopped), 1/2 tablespoon lemon juice, 1/2 tablespoon extra virgin olive oil, and 1/4 teaspoon salt and pepper; let stand at least 10 minutes before serving.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved the single action of serving with specified accompaniments; added optional minted yogurt preparation as a sub-instruction within the same action."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Clarifies serving accompaniments and minted yogurt preparation with explicit ingredient cues."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Provided a concrete minted yogurt preparation with timing, aligned to the source notes."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added a concise purpose statement clarifying the outcome of the action."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Not split into multiple executable actions."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Included a nonvisual cue: verify the oven setpoint on the temperature display."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No execution-level quantity or direction deficiency present in original assessment."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit feedback or recovery guidance required."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: remove surface moisture from zucchini to improve batter texture."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserved the three distinct actions from the source (grate, transfer with salt distribution, sweat for 30 minutes)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Notes artifacts (zucchini, colander, salt) as nonvisual cues."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Maintained explicit process steps and duration without adding unsupported quantities."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "Original deficits did not require explicit recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: remove moisture from sweating zucchini."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Kept two atomic actions to match the source step."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Includes nonvisual cues: zucchini and bowl as identifiable artifacts."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Procedure described with a defined sequence; moisture removal quantified by duration in the original step."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance required."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: form a cohesive tots batter by combining dry and wet batter components with zucchini, then incorporate feta gently."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step sequence preserved: mix non-feta ingredients, then fold in feta."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Notes ingredients and bowls as nonvisual cues."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Includes full batter ingredient list with quantities as evidenced; avoids introducing new items."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance needed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: shape the batter into evenly sized tot portions on parchment for baking."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Preserved two-step form for portioning and shaping."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Notes the trays, parchment, and shaping actions as nonvisual cues."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Dollop sizes and yields provided."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose added: bake tots until golden brown and crispy."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three atomic actions preserved: oil spray, bake with tray swap, and doneness cue."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Includes the visual cue of golden crust as a completion indicator."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves provided time and visual-doneness criteria without adding new temperatures or steps."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Includes a clear completion cue and optional extra spray if desired."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_7",
+      "source_step_id": "7",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicit outcome: serve with specific accompaniments."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Single action of serving with accompaniments; includes minted yogurt preparation as a sub-instruction in the same action."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Clarifies serving accompaniments and minted yogurt preparation with explicit ingredient cues."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provided a concrete minted yogurt preparation with timing, aligned to the source notes."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Minted yogurt timing and serving steps provide completion cues."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: all seven steps preserved in order with accessible guidance. Added purpose statements and nonvisual cues improve blind usability without changing required actions, quantities, or sequence. Minted yogurt details added in step 7 align with original ingredients and optional serving suggestions. No steps removed or merged; no unsupported information introduced."
+}

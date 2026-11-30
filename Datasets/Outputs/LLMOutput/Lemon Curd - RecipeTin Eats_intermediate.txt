@@ -1,0 +1,224 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Rub the sugar and zest together in a small bowl using your fingers to release lemon flavour.",
+      "final_instruction": "Purpose: Prepare the lemon-sugar base to release lemon flavour.\n\nItems needed: 3 tablespoons caster sugar; 1 tablespoon lemon zest.\n\n1) In a small bowl, place the sugar and lemon zest.\n2) Rub the zest into the sugar with your fingers until the lemon aroma is released.\n3) Set aside the sugar-zest blend for Step 2.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction includes a tactile action cue (rub with fingers) to identify the task; Step 1 uses a tactile method to combine sugar and zest."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides concrete actions and sequence for Step 1 with named ingredients and a clear tactile procedure (rub until fragrant)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction notes a completion cue by aroma release; however Step 1 lacks an explicit post-completion verification, which remains a partial gap."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Whisk lemon sugar and egg yolks together in a small saucepan using a small whisk. Add lemon juice, butter and salt, then mix. Place the saucepan on the stove over medium heat (or medium-low if your stove is strong).",
+      "final_instruction": "Purpose: Start cooking lemon curd by combining lemon sugar, yolks and liquids, then heat gently.\n\nIngredients to reference: 3 tablespoons caster sugar; 1 tablespoon lemon zest; 1/4 cup lemon juice; 3 egg yolks; 50 g unsalted butter, cut into 1 cm cubes; pinch of salt.\n\n1) In a small saucepan, whisk the lemon sugar (from Step 1) and the egg yolks together until smooth with a small whisk.\n2) Add the lemon juice, butter cubes and salt; whisk to combine.\n3) Place the saucepan on the stove and heat over medium heat (or medium-low if your stove is strong).",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies the exact actions and order for Step 2, including reference to Step 1 ingredients, explicit quantities for the added liquids, and heating direction."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "No explicit outcome check introduced for Step 2; final_instruction does not add a completion criterion for Step 2; remains partially addressed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Whisk every now and then as the butter melts, then whisk constantly once the butter has melted. When you see the first bubble after about 3 to 4 minutes, whisk for 1 minute, then remove from the stove. The mixture should be custard-like; if not, keep cooking.",
+      "final_instruction": "Purpose: Cook the curd until it thickens to a custard-like consistency.\n\n1) Whisk occasionally while the butter melts.\n2) When the butter has melted, whisk constantly.\n3) Watch for the first bubble after about 3 to 4 minutes.\n4) When you see the first bubble, whisk for 1 more minute.\n5) Remove the pan from the stove.\n6) If the mixture is not yet custard-like, continue cooking and whisking until it reaches a custard-like consistency.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves the timing cues (3–4 minutes, 1 minute after bubble) and the custard-like doneness target, with explicit action sequence."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a closure check (custard-like) and a recovery by continuing cooking."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Pour into a small bowl and strain to remove any little egg lumps. Immediately cover with cling wrap touching the surface. Cool on the counter for 30 minutes, then refrigerate for 1 hour before using.",
+      "final_instruction": "Purpose: Strain any lumps and cool the curd before chilling.\n\n1) Pour the curd into a small bowl.\n2) Strain the mixture to remove any small egg lumps.\n3) Immediately cover with cling wrap touching the surface of the curd.\n4) Let the curd cool on the counter for 30 minutes.\n5) Refrigerate for 1 hour before using.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a clear cooling and chilling schedule and explicit actions to verify completion, addressing the lack of explicit verification guidance in Step 4."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies purpose: prepare the lemon-sugar base to release flavour."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step 1 text is decomposed into explicit actions (assemble, rub, set aside for Step 2) within this final_instruction."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Includes tactile action cue (rub with fingers) as required."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides explicit sequence and named ingredients for Step 1."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Aroma-release serves as a soft completion cue; no explicit post-completion verification is required."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose is stated and aligns with Step 2 objective."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Three-action sequence (whisk, add ingredients, heat) captured."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues added; not required by this step."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit actions and order; ingredients quantities listed for added items."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit completion/verification criterion for Step 2."
+        }
+      ],
+      "issues": [
+        {
+          "issue_type": "FRS",
+          "severity": "major",
+          "issue": "No explicit completion check for Step 2.",
+          "evidence": [
+            "Final_instruction does not provide a verification cue for Step 2."
+          ],
+          "recommended_revision": "Add a clear completion criterion for Step 2, e.g., 'mixture is smooth and heated through and ready for Step 3'."
+        }
+      ],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose stated: cook until custard-like."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into six explicit actions."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues required."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Timing cues included (3-4 minutes) and doneness cue."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Contains explicit completion cue and recovery by continuing cooking."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose clarifies: strain lumps and cool before chilling."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Steps 1-5 clearly ordered and executable."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nonvisual cues required."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit steps with actions and timing (30 min, 1 hour)."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Contains cooling/chilling timing and verification via process steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: all four steps preserved meaning and are actionable for blind users. Step 2 lacks an explicit completion check, requiring a minor revision; no other major issues detected."
+}

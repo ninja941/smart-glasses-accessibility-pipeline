@@ -1,0 +1,138 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step implies the purpose to combine dry ingredients (whisk until well-combined)."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "The step contains a single procedural action: whisking dry ingredients in a large bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues described beyond named ingredients and equipment."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Ingredients are listed and the mixing action is described, but quantities are missing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if lumps remain or ingredients omitted."
+            }
+          },
+          "2": {
+            "step_text": "In a separate bowl, whisk together buttermilk, eggs, and vanilla.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step implies the purpose to whisk and combine the wet ingredients."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "The step contains a single action: whisking the wet ingredients in a separate bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues described beyond named ingredients and equipment."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Ingredients are listed and the method described, but amounts are missing."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if mixture is not well combined."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are ordered with a clear progression, but no checkpoints indicating batter readiness."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain stable: dry ingredients lead to dry mix; separate bowl used for wet ingredients."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 1.0,
+            "step_atomicity": 1.0
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5257",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5723",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

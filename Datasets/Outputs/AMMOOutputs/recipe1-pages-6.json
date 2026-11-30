@@ -1,0 +1,231 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Pour the heavy whipping cream into the mixer bowl. Using the whisk attachment, beat on medium speed until the cream separates into butter and buttermilk. You will notice the following stages: Foamy • Thickened Cream • Whipped Cream • Grainy Whipped Cream • Butter & Buttermilk Separation. Time: Approximately 8–12 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated; describes process and observed stages."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) pour cream into mixer bowl; (2) beat with whisk on medium speed until separation."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 4,
+              "cot": "Artifacts named in step text but are observable visually; no nonvisual cues identifiably required."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Specifies actions, equipment, speed, approximate duration, and finish condition (separation into butter and buttermilk)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery instructions if separation does not occur as described."
+            }
+          },
+          "2": {
+            "step_text": "Place a fine mesh strainer over a bowl. Pour the contents through the strainer. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit purpose: separate butter from buttermilk and reserve buttermilk."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) place strainer over bowl; (2) pour contents through strainer and reserve buttermilk."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 2,
+              "cot": "Artifacts: fine mesh strainer, bowl; buttermilk as a usable product."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear instructions on separation and collection of buttermilk; leave no ambiguity about where to reserve it."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on what to do if separation fails or if buttermilk is not properly reserved."
+            }
+          },
+          "3": {
+            "step_text": "Return the butter to a clean bowl. Cover with ice-cold water and press the butter with a spatula. Drain the cloudy water. Repeat until the water runs mostly clear.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit stated purpose beyond washing the butter."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) wash by pressing with ice-cold water; (2) drain and repeat until water runs clear."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 2,
+              "cot": "NV: butter, ice-cold water, spatula, clean bowl. VIS: presence of cloudy vs clear water as a visual cue for doneness."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Describes wash process, water clarity cue, and repetition until clear; no quantities."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps if butter is not adequately washed."
+            }
+          },
+          "4": {
+            "step_text": "Stir in sea salt if desired. Mix into the butter.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit purpose: season the finished butter."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add sea salt (optional); (2) mix to incorporate."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "NV: sea salt; butter. VIS: no visual-only cues mentioned."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Salt addition is optional; mixing until incorporation is implied but quantities are not given."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of salt level or guidance if salt is not evenly incorporated."
+            }
+          },
+          "5": {
+            "step_text": "Transfer to a butter crock, butter dish, or airtight container. Refrigerate any extra butter not being used immediately.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit purpose: store butter for later use."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) transfer to storage container; (2) refrigerate remainder."
+            },
+            "nonvisual_cues": {
+              "n_nv": 3,
+              "n_vis": 0,
+              "cot": "NV: storage containers (butter crock/dish/airtight container); refrigeration."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Specifies storage method and refrigeration for leftovers."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance on how to verify proper sealing or if butter exhibits spoilage."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear but there is no explicit checkpoint state between steps; user can proceed but without reminders of prior results."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Consistent terminology: butter, buttermilk, buttered terms kept stable across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.9,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.4,
+            "step_purpose": 0.6,
+            "step_atomicity": 0.5
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5353",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5791",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

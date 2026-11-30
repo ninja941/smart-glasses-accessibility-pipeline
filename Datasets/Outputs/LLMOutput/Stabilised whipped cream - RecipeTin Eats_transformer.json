@@ -1,0 +1,165 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Put the cream, cream stabiliser, vanilla, and sugar or icing sugar in a bowl. Beat for 2 minutes on high until soft peaks form (or a little longer if you want stiff peaks).",
+      "final_instruction": "Purpose: Whip cream with stabiliser and sugar to soft peaks (and optionally stiff peaks).\n\n1) Place the cream, cream stabiliser powder, vanilla, and sugar (or icing sugar) in a bowl.\n2) Beat on high with an electric mixer for 2 minutes, or a little longer if you want stiff peaks, until soft peaks form.\n\nNonvisual cues: Use a bowl and mixer; you will feel the mix thickening as peaks form.\n\nIf you want stiffer peaks, continue beating briefly after soft peaks appear until stiff peaks form.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the intended outcome (soft peaks, with option for stiff peaks) and preserves two-action structure."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction preserves two actions: (1) place ingredients in bowl; (2) beat on high for 2 minutes until soft peaks (extend for stiff peaks)."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction adds nonvisual cues referencing a bowl and mixer to aid nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides explicit times and required equipment (bowl, mixer)."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction includes a completion check to continue beating if peaks are not yet formed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Holds its structure for up to 3 days in the fridge.",
+      "final_instruction": "Purpose: Store whipped cream for later use.\n\nNonvisual cues: The fridge environment.\n\n1) Store the whipped cream in the fridge for up to 3 days.\n\nFeedback and recovery: None.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction restates the storage duration as up to 3 days."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Place the cream, mascarpone, and icing sugar or sugar and vanilla in a bowl. Beat until it is the stiffness you are after (1 1/2 minutes if you want soft peaks (kind of dollops) or 2 minutes for stiff peaks (for piping)).",
+      "final_instruction": "Purpose: Beat to reach the stiffness you are after using the mascarpone method.\n\n1) Place the cream, mascarpone, and icing sugar or sugar and vanilla in a bowl.\n2) Beat for 1 1/2 minutes for soft peaks or 2 minutes for stiff peaks; continue beating briefly if needed to reach the desired stiffness.\n\nNonvisual cues: Ingredients and bowl are identified; you’ll hear the mixer and feel the mix thickening as it reaches stiffness.\n\nIf stiffness is not reached in the specified time, continue beating briefly until the desired stiffness is achieved.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the stiffness targets (soft vs stiff peaks) and links to Mascarpone method."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction maintains two actions: (1) place ingredients in a bowl; (2) beat for the specified times."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction notes nonvisual cues (ingredients, bowl) to aid identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides exact beat times for the target stiffness."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction adds guidance to continue beating if the stiffness isn’t reached by the initial times."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Holds its structure for up to 3 days in the fridge.",
+      "final_instruction": "Purpose: Store the stabilised whipped cream for later use.\n\nNonvisual cues: The fridge environment; use refrigeration to preserve texture.\n\n1) Store the whipped cream in the fridge for up to 3 days.\n\nFeedback and recovery: None.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Place the water in a small bowl and sprinkle the gelatin over. Mix to dissolve then leave for 5 minutes to bloom - it will turn into a rubbery lump.",
+      "final_instruction": "Purpose: Bloom the gelatin for setting stabilisation.\n\n1) Place water in a small bowl.\n2) Sprinkle gelatin over the water.\n3) Mix to dissolve.\n4) Leave for 5 minutes to bloom — it will turn into a rubbery lump.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction specifies the gelatin blooming process and duration."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction breaks the gelatin preparation into four clear actions."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction references water, gelatin, and a small bowl as nonvisual cues."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction includes bloom time and dissolution step."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Microwave for 10 to 15 seconds to melt. Stir in 1 tbsp cream to cool it down.",
+      "final_instruction": "Purpose: Melt the gelatin and begin cooling before adding to whipped cream.\n\n1) Microwave the gelatin mixture 10 to 15 seconds to melt.\n2) Stir in 1 tablespoon cream to cool it down.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the melting and cooling steps for the gelatin."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction reduces this step to two clear actions."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction identifies microwave and cream as nonvisual cues."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction provides explicit timing and cooling cue."
+        }
+      ]
+    },
+    {
+      "source_step_id": "7",
+      "original_instruction": "Put the cream, vanilla, and sugar or icing sugar in a bowl. Beat for 1 minute until quite foamy, then add the gelatine liquid. Keep beating until it is the stiffness you are after - about 30 seconds for soft peaks, or 1 minute for stiff peaks (for piping)).",
+      "final_instruction": "Purpose: Create a foamy stabilized whipped cream using gelation liquid to reach the desired stiffness.\n\n1) Put the cream, vanilla, and sugar (or icing sugar) in a bowl.\n2) Beat for 1 minute until quite foamy.\n3) Add the gelatin liquid.\n4) Keep beating until it is the stiffness you are after — about 30 seconds for soft peaks, or 1 minute for stiff peaks (for piping).",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the gelation-based stabilization objective."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Final_instruction maintains four actions in sequence."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction names ingredients and the gelatin liquid for nonvisual identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves explicit timings for foaming and stiffness."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction adds a note to continue beating to reach the target stiffness if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "8",
+      "original_instruction": "Use immediately as you would regular cream (eg decorating cakes, piping, spreading).",
+      "final_instruction": "Purpose: Use stabilised whipped cream immediately.\n\nNonvisual cues: It should be ready for immediate use in decorating or piping.\n\n1) Use immediately as you would regular cream (e.g., decorating cakes, piping, spreading).\n\nFeedback and recovery: None.",
+      "ammo_deficits_addressed": []
+    },
+    {
+      "source_step_id": "9",
+      "original_instruction": "Keep for use later - immediately transfer into a piping bag or bowl for use the next day. Important: DO NOT STIR before use, it breaks the cream and makes it watery.",
+      "final_instruction": "Purpose: Store stabilised whipped cream for later use and avoid stirring before use.\n\n1) Transfer to a piping bag or bowl for use the next day.\n2) Do not stir before use.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies storage for later use and the no-stir instruction."
+        }
+      ]
+    }
+  ]
+}

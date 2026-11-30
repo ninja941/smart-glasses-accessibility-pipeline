@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Heat the oven to 160 C",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome stated: preheat the oven to 160 C."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) heat the oven to 160 C."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Temperature is specified; completion is reaching that temperature is implicit."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance specified."
+            }
+          },
+          "2": {
+            "step_text": "Combine butter, brown sugar, white sugar, egg and vanilla, mix thoroughly using a mixer",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose like 'cream together'."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) combine the listed ingredients using a mixer."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Mixing is specified; quantities are omitted and mixer usage is stated."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification of doneness or recovery steps."
+            }
+          },
+          "3": {
+            "step_text": "Once combined, add flour and baking soda, mix it again with chocolate bits and a pinch of salt",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond mixing steps."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add flour and baking soda; (2) mix with chocolate bits and salt."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details provided; quantities missing and no explicit mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery instructions."
+            }
+          },
+          "4": {
+            "step_text": "Take a scoop of dough, spread it across the trays, make sure it has enough spaces in between",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit baking-related purpose stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) take a scoop of dough; (2) spread across trays; (3) ensure spaces between portions."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some guidance on spreading and spacing; no quantitative spacing or tool guidance."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Bake for 10-15 minutes until the edge is crispy",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit baking goal stated beyond bake duration."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) bake for 10-15 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time is specified; the criterion 'edge is crispy' is visually descriptive without nonvisual alternative."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual outcome check or recovery steps described."
+            }
+          },
+          "6": {
+            "step_text": "Let cool for at least 10 minutes on cooling rack",
+            "step_purpose": {
+              "value": 0,
+              "": "No explicit purpose stated (cooling is implied)."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) cool for at least 10 minutes on cooling rack."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers in the step text."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Only a time requirement is provided; completion condition nonvisually is not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with a basic structure, but lacks explicit checkpoints for batter state or pan readiness."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Step references are consistent; terms like mixture, dough, batter, trays, and rack remain stable."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.4167,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.1667,
+            "step_atomicity": 0.8056
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3990",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4818",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

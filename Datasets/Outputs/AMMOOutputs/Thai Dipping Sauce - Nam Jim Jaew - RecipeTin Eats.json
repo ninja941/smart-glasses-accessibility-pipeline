@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Mix all the ingredients together until the sugar is dissolved.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step explicitly communicates the outcome 'sugar is dissolved' by mixing until dissolved."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One independent action: mix all ingredients until the sugar dissolves."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual artifacts identified in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Method described (mix until sugar dissolves) but lacks quantities or specific mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance provided."
+            }
+          },
+          "2": {
+            "step_text": "Set aside for 30 minutes or longer to let the flavours meld.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit purpose: to let the flavours meld."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One action: set aside for 30 minutes or longer."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: container or dish to set aside; timer to track 30 minutes."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time is specified but there is no precise condition for completion beyond time."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery steps if flavors don’t meld."
+            }
+          },
+          "3": {
+            "step_text": "Substitute with an extra squeeze of lime juice plus a teaspoon of ketchup (thickens and is the right colour, and the lime adds extra sour. This is my secret sub for Pad Thai too. Works so well!)",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit substitution rationale is stated as the outcome/purpose of the action."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One action: substitute with lime juice and ketchup."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual artifacts named in the step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Includes quantities: extra squeeze of lime juice and teaspoon of ketchup."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Eschalots - Also known as French onions, called \u001cshallots\u001d in the US. The ones that look like baby onions, they are not as harsh as regular onions, and also finer so good when you want little bits in sauces. Not to be confused with what some people in Australia call \u001cshallots\u001c ie the long green onions.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Informational content; no explicit action."
+            },
+            "action_count": {
+              "value": 0,
+              "cot": "One informational unit about shallots."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifact: shallots (ingredient) described; no nonvisual cues beyond identification."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No procedural action; just informational content."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "Not applicable for recovery; no outcome to verify."
+            }
+          },
+          "5": {
+            "step_text": "Spiciness - This sauce is often spicy in Thailand but it doesn't mean it has to be! Feel free to skip the chilli. You can also use dried chili flakes. To control the spiciness, start with less and add more to taste.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit guidance to control spiciness."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One action related to spice control: adjust amount to taste."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: fresh chili or dried chili flakes; lime or other flavoring optional."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Some details provided (skip chili, use flakes, start with less and taste) but no exact quantities."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "Guidance to adjust spice by tasting is present, but explicit verification/recovery steps are limited."
+            }
+          },
+          "6": {
+            "step_text": "Storage - Keeps for 2 days in the fridge. Not suitable for freezing (fresh flavours lost!).",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit storage guidance for shelf life."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One action: store in fridge for up to 2 days."
+            },
+            "nonvisual_cues": {
+              "n_nv": 2,
+              "n_vis": 0,
+              "cot": "Artifacts: refrigerator; 2-day timeframe."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time and storage conditions specified; freezing prohibition noted."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery steps described."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are listed in order, but there are no explicit checkpoints indicating intermediate states (e.g., after meld, before substitution)."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terminology remains consistent across steps (ingredients, flavours, spice, storage)."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.4167,
+            "feedback_recovery": 0.0833,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.8333,
+            "step_atomicity": 1.0
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4957",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5509",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

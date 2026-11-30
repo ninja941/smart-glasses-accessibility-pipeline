@@ -1,0 +1,386 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Whisk together the flour, sugar, baking powder, and salt in a large bowl.",
+      "final_instruction": "Purpose: to create a uniform dry mix for the pancake batter.\n\nItems you will use: a large mixing bowl; a whisk.\n\n1) In the large bowl, whisk together 1 cup all-purpose flour, 2 tablespoons sugar, 2 teaspoons baking powder, and 1/2 teaspoon salt until evenly dispersed.\n\n2) Confirm the dry ingredients are evenly mixed with no visible pockets of flour.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added an explicit purpose for the action."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Split the single step into two actions: mixing and verification."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included a nonvisual cue for verification that the dry mix is uniform."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified exact ingredient quantities and units from the ingredient list."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check to verify uniformity of dry ingredients."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Whisk together the milk, egg, melted butter, and vanilla extract (if using) in a separate bowl.",
+      "final_instruction": "Purpose: to create a smooth, evenly combined wet mixture.\n\nItems you will use: a separate mixing bowl; a whisk.\n\n1) In the separate bowl, whisk together 1 cup milk, 1 large egg, 2 tablespoons melted butter, and 1 teaspoon vanilla extract (if using) until smooth.\n\n2) Confirm the wet ingredients are well mixed and free of lumps.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for wet ingredients.\n"
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two actions: mixing and verification."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Added nonvisual cue to verify smoothness."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Included exact quantities and units for all wet ingredients."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a completion check for smooth consistency."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Pour the wet ingredients into the dry ingredients and stir until just combined.",
+      "final_instruction": "Purpose: to form batter by combining wet and dry ingredients.\n\nItems you will use: the dry ingredient bowl from Step 1; the wet ingredient bowl from Step 2; a spoon or spatula.\n\n1) Pour the wet mixture from Step 2 into the dry mixture from Step 1.\n\n2) Stir gently with a spoon or spatula until just combined; there may be small lumps.\n\n3) Do not overmix. Stop as soon as there are no large pockets of dry flour remaining.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose for batter formation."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Split into two actions: pour and mix; added a separate directive as a third for not overmixing."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Reinforced nonvisual cue: batter may be slightly lumpy but combined."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified that the batter should be mixed just until combined; avoids overmixing."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion cue: no large dry flour pockets."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Heat a non-stick pan or griddle over medium heat. Scoop 1/4 cup of batter onto the pan for each pancake.",
+      "final_instruction": "Purpose: to cook portions of batter into pancakes.\n\nItems you will use: a non-stick pan or griddle; a 1/4 cup batter scoop or measuring cup.\n\n1) Place a non-stick pan or griddle on the stove and heat over medium heat until hot.\n\n2) Use a 1/4 cup measure to scoop batter for each pancake and place portions onto the pan, leaving space between pancakes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Explicitly states heating and portioning actions."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two actions: heating and portioning."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Identified tools: non-stick pan; 1/4 cup measure for guidance."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Included precise portion size for each pancake."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a completion cue that the pan is ready and batter is positioned for cooking."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Cook until bubbles form on the surface of the pancake and the edges start to dry out. Flip and cook for another 1-2 minutes until golden brown on both sides.",
+      "final_instruction": "Purpose: to cook pancakes to doneness.\n\nItems you will use: a spatula for flipping; the pan with batter.\n\n1) Cook the pancake until bubbles appear on the surface and the edges look dry.\n\n2) Flip the pancake with a spatula and cook for 1–2 minutes more, until golden brown on both sides.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit cooking doneness cues."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintained two actions per pancake: initial cook and flip with follow-up cook."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Included nonvisual cues for doneness: bubbles, dry edges, golden brown."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserved the specified doneness criteria and post-flip time."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a completion check after the second cook step for each pancake."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Repeat with the remaining batter.",
+      "final_instruction": "Purpose: to cook all batter into pancakes.\n\nItems you will use: remaining batter; pan and spatula.\n\n1) Repeat steps 4 and 5 with the remaining batter until it is finished.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Applied the purpose to continue cooking all batter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Expanded to reference repeating the cooking steps for each batch."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Reinforced the iteration cue for nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Maintained specified cooking process and times for subsequent pancakes."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provided a completion check by stating \"until it is finished.\""
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added an explicit purpose for the action."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Split the step into two actions: mixing and verification."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Included a nonvisual cue for verification that the dry mix is uniform."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Specified exact ingredient quantities and units from the ingredient list."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Added a completion check to verify uniformity of dry ingredients."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for wet ingredients."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Separated into two actions: mixing and verification."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Added nonvisual cue to verify smoothness."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Included exact quantities and units for all wet ingredients."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provided a completion check for smooth consistency."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit purpose for batter formation."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Split into two actions: pour and mix; added a separate directive as a third for not overmixing."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Reinforced nonvisual cue: batter may be slightly lumpy but combined."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clarified that the batter should be mixed just until combined; avoids overmixing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Added a completion cue: no large dry flour pockets remaining."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Explicitly states heating and portioning actions."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Separated into two actions: heating and portioning."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identified tools: non-stick pan; 1/4 cup measure for guidance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Included precise portion size for each pancake."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provided a completion cue that the pan is ready and batter is positioned for cooking."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Added explicit cooking doneness cues."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Maintained two actions per pancake: initial cook and flip with follow-up cook."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Included nonvisual cues for doneness: bubbles, dry edges, golden brown."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserved the specified doneness criteria and post-flip time."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provided a completion check after the second cook step for each pancake."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Applied the purpose to continue cooking all batter."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Expanded to reference repeating the cooking steps for each batch."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Reinforced the iteration cue for nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Maintained specified cooking process and times for subsequent pancakes."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Provided a completion check by stating \"until it is finished.\""
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "All six transformed steps were accepted. No steps failed. Revisions added explicit purposes, decomposed steps into atomic actions, added nonvisual cues, standardized quantities, and included completion checks and doneness cues where applicable to maintain alignment with the original recipe."
+}

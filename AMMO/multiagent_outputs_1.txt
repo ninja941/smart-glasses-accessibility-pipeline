@@ -1,0 +1,466 @@
+================ SOLVER OUTPUT ================
+
+{
+  "response": [
+    {
+      "domain": [
+        "kitchen"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Bring a large pot of water to a rolling boil. Add salt.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions: bringing water to a boil and adding salt. It does not include a high-level intent label like 'Prepare boiling water for cooking pasta.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Bring a large pot of water to a rolling boil, 2) Add salt. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'rolling boil' (VIS), 'Add salt' (NV). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: pot size, water amount, salt amount. Present: 'large pot' (pot size), 'Add salt' (action but not amount). Missing: water amount, salt amount. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: True ('rolling boil' is a clear endpoint). Verification: False (no method to verify boil or salt amount). Recovery: False (no guidance if water doesn't boil)."
+            }
+          },
+          "2": {
+            "step_text": "Add pasta to the boiling water and stir immediately to prevent sticking. Cook according to package instructions until al dente, then drain and set aside.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Cook pasta until al dente.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "This step has 3 actions: 1) Add pasta to boiling water, 2) Stir immediately, 3) Cook until al dente, then drain and set aside. N = 3, so 1/N = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'boiling water' (VIS), 'stir immediately' (NV), 'until al dente' (VIS). n_NV = 1, n_VIS = 2, so score = 1/(1+2) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: pasta amount, water amount, cooking time. Present: 'boiling water' (state), 'until al dente' (endpoint). Missing: pasta amount, water amount, specific cooking time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: True ('until al dente' is a clear endpoint). Verification: False (no method to verify al dente). Recovery: False (no guidance if pasta overcooks)."
+            }
+          },
+          "3": {
+            "step_text": "Heat butter in a pan. Add minced garlic and sauté.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Prepare garlic sauté.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Heat butter in a pan, 2) Add minced garlic and sauté. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'Heat butter' (NV), 'sauté' (VIS). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: butter amount, garlic amount, sauté time. Present: 'Heat butter' (action), 'Add minced garlic' (action). Missing: butter amount, garlic amount, sauté time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for sauté). Verification: False (no method to verify sauté). Recovery: False (no guidance if garlic burns)."
+            }
+          },
+          "4": {
+            "step_text": "Add flour to the pan and stir continuously to form a smooth roux.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Prepare roux.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Add flour to the pan, 2) Stir continuously to form a smooth roux. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'Add flour' (NV), 'smooth roux' (VIS). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: flour amount, stirring time. Present: 'Add flour' (action). Missing: flour amount, stirring time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for roux). Verification: False (no method to verify smoothness). Recovery: False (no guidance if roux is lumpy)."
+            }
+          },
+          "5": {
+            "step_text": "Slowly pour in milk while whisking to prevent lumps. Continue stirring until the sauce thickens to a smooth, creamy consistency.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Prepare white sauce.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Slowly pour in milk while whisking, 2) Continue stirring until the sauce thickens. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'pour in milk' (NV), 'smooth, creamy consistency' (VIS). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: milk amount, stirring time. Present: 'pour in milk' (action). Missing: milk amount, stirring time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for sauce). Verification: False (no method to verify consistency). Recovery: False (no guidance if sauce is lumpy)."
+            }
+          },
+          "6": {
+            "step_text": "Season the white sauce with salt, black pepper, and herbs. Add grated cheese and stir until melted. Add the cooked pasta to the white sauce and toss gently over low heat until the pasta is evenly coated.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Finish pasta dish.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "This step has 3 actions: 1) Season the white sauce, 2) Add grated cheese and stir until melted, 3) Add cooked pasta and toss until coated. N = 3, so 1/N = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'season with salt, black pepper, and herbs' (NV), 'stir until melted' (VIS), 'evenly coated' (VIS). n_NV = 1, n_VIS = 2, so score = 1/(1+2) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: salt amount, pepper amount, herb type, cheese amount, pasta amount. Present: 'season with salt, black pepper, and herbs' (action), 'add grated cheese' (action). Missing: specific amounts for all ingredients. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for coating). Verification: False (no method to verify coating). Recovery: False (no guidance if pasta is not evenly coated)."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.5",
+          "cot": "Step-level aggregation: \n- Rank order: phi_params > phi_fb > phi_act > phi_select_spans\n- Weights: [0.4551, 0.2760, 0.1674, 0.1015]\n- Means: phi_params = 0.5, phi_fb = 0.1667, phi_act = 0.4444, phi_select_spans = 0.5\n- S_step = 0.4551*0.5 + 0.2760*0.1667 + 0.1674*0.4444 + 0.1015*0.5 = 0.5"
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Steps are clearly delineated but lack explicit checkpoints or state recaps."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) = 6, U(I) = 0, D_cons(I) = 1.0. Stable naming, no ambiguous references."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.8113",
+          "cot": "Doc-level aggregation: \n- Resumability = 0.5, Reference Consistency = 1.0\n- Weights: [0.6225, 0.3775]\n- S_doc = 0.6225*1.0 + 0.3775*0.5 = 0.8113"
+        },
+        "final_overall_score": {
+          "value": "0.5634",
+          "cot": "Final score: \n- S_step = 0.5, S_doc = 0.8113, α = 0.8\n- Overall = 0.8*0.5 + 0.2*0.8113 = 0.5634"
+        }
+      }
+    }
+  ]
+}
+
+================ REVIEWER OUTPUT ================
+
+{
+  "response": [
+    {
+      "doc_id": "demo-01",
+      "pr_score": 0.6,
+      "or_score": 0.5,
+      "feedback": "PR: The solver's output has several issues. In step 2, the phi_select_spans value is incorrect; it should be 0.3333, not 0.5, as there are 2 visual cues ('boiling water' and 'until al dente') and 1 non-visual cue ('stir immediately'). The phi_params in step 2 incorrectly states the present parameters; 'boiling water' is a state, not a parameter, and the cooking time is not explicitly present. In step 6, the solver incorrectly calculates phi_select_spans; 'evenly coated' is a visual cue, making the NV/VIS ratio 1/3, not 0.5. The phi_fb values are consistently marked as False without considering potential non-visual verification methods or recovery actions that could be inferred. OR: The report lacks specificity in addressing blind-operationalizability issues, such as the reliance on visual cues like 'smooth roux' and 'evenly coated.' The solver does not suggest non-visual alternatives or highlight the absence of tactile or auditory cues, which limits its usefulness for improving the instructions for blind users.",
+      "actions": [
+        "In step 2, correct phi_select_spans to 0.3333 by recognizing 'boiling water' and 'until al dente' as visual cues and 'stir immediately' as non-visual.",
+        "In step 2, adjust phi_params to reflect that 'boiling water' is not a parameter and that cooking time is not explicitly present; recompute the score accordingly.",
+        "In step 6, update phi_select_spans to 0.3333 by correctly identifying 'evenly coated' as a visual cue.",
+        "In all steps, consider potential non-visual verification methods or recovery actions that could be inferred, and adjust phi_fb values and cots accordingly."
+      ]
+    }
+  ]
+}
+
+================ REFINER OUTPUT ================
+
+{
+  "response": [
+    {
+      "domain": [
+        "kitchen"
+      ],
+      "solution": {
+        "step_score": {
+          "1": {
+            "step_text": "Bring a large pot of water to a rolling boil. Add salt.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step only lists actions: bringing water to a boil and adding salt. It does not include a high-level intent label like 'Prepare boiling water for cooking pasta.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Bring a large pot of water to a rolling boil, 2) Add salt. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'rolling boil' (VIS), 'Add salt' (NV). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: pot size, water amount, salt amount. Present: 'large pot' (pot size), 'Add salt' (action but not amount). Missing: water amount, salt amount. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: True ('rolling boil' is a clear endpoint). Verification: False (no method to verify boil or salt amount). Recovery: False (no guidance if water doesn't boil)."
+            }
+          },
+          "2": {
+            "step_text": "Add pasta to the boiling water and stir immediately to prevent sticking. Cook according to package instructions until al dente, then drain and set aside.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Cook pasta until al dente.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "This step has 3 actions: 1) Add pasta to boiling water, 2) Stir immediately, 3) Cook until al dente, then drain and set aside. N = 3, so 1/N = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Cues: 'boiling water' (VIS), 'stir immediately' (NV), 'until al dente' (VIS). n_NV = 1, n_VIS = 2, so score = 1/(1+2) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.0",
+              "cot": "Needed parameters: pasta amount, water amount, cooking time. Present: None. Missing: pasta amount, water amount, specific cooking time. Score = 0/3 = 0.0."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "True",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: True ('until al dente' is a clear endpoint). Verification: False (no method to verify al dente). Recovery: False (no guidance if pasta overcooks)."
+            }
+          },
+          "3": {
+            "step_text": "Heat butter in a pan. Add minced garlic and sauté.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Prepare garlic sauté.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Heat butter in a pan, 2) Add minced garlic and sauté. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'Heat butter' (NV), 'sauté' (VIS). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: butter amount, garlic amount, sauté time. Present: 'Heat butter' (action), 'Add minced garlic' (action). Missing: butter amount, garlic amount, sauté time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for sauté). Verification: False (no method to verify sauté). Recovery: False (no guidance if garlic burns)."
+            }
+          },
+          "4": {
+            "step_text": "Add flour to the pan and stir continuously to form a smooth roux.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Prepare roux.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Add flour to the pan, 2) Stir continuously to form a smooth roux. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'Add flour' (NV), 'smooth roux' (VIS). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: flour amount, stirring time. Present: 'Add flour' (action). Missing: flour amount, stirring time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for roux). Verification: False (no method to verify smoothness). Recovery: False (no guidance if roux is lumpy)."
+            }
+          },
+          "5": {
+            "step_text": "Slowly pour in milk while whisking to prevent lumps. Continue stirring until the sauce thickens to a smooth, creamy consistency.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Prepare white sauce.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "This step has 2 actions: 1) Slowly pour in milk while whisking, 2) Continue stirring until the sauce thickens. N = 2, so 1/N = 0.5."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.5"
+              ],
+              "cot": "Cues: 'pour in milk' (NV), 'smooth, creamy consistency' (VIS). n_NV = 1, n_VIS = 1, so score = 1/(1+1) = 0.5."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: milk amount, stirring time. Present: 'pour in milk' (action). Missing: milk amount, stirring time. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for sauce). Verification: False (no method to verify consistency). Recovery: False (no guidance if sauce is lumpy)."
+            }
+          },
+          "6": {
+            "step_text": "Season the white sauce with salt, black pepper, and herbs. Add grated cheese and stir until melted. Add the cooked pasta to the white sauce and toss gently over low heat until the pasta is evenly coated.",
+            "phi_goal": {
+              "value": "1",
+              "cot": "The step lists actions without a high-level intent label like 'Finish pasta dish.'"
+            },
+            "phi_act": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "This step has 3 actions: 1) Season the white sauce, 2) Add grated cheese and stir until melted, 3) Add cooked pasta and toss until coated. N = 3, so 1/N = 0.3333."
+            },
+            "phi_select_spans": {
+              "value": [
+                "0.3333"
+              ],
+              "cot": "Cues: 'season with salt, black pepper, and herbs' (NV), 'stir until melted' (VIS), 'evenly coated' (VIS). n_NV = 1, n_VIS = 2, so score = 1/(1+2) = 0.3333."
+            },
+            "phi_params": {
+              "value": "0.5",
+              "cot": "Needed parameters: salt amount, pepper amount, herb type, cheese amount, pasta amount. Present: 'season with salt, black pepper, and herbs' (action), 'add grated cheese' (action). Missing: specific amounts for all ingredients. Score = 1/2 = 0.5."
+            },
+            "phi_fb": {
+              "value": {
+                "stop_condition": "False",
+                "verification": "False",
+                "recovery": "False"
+              },
+              "cot": "Stop condition: False (no clear endpoint for coating). Verification: False (no method to verify coating). Recovery: False (no guidance if pasta is not evenly coated)."
+            }
+          }
+        },
+        "step_level_score_calc": {
+          "value": "0.4444",
+          "cot": "Step-level aggregation: \n- Rank order: phi_params > phi_fb > phi_act > phi_select_spans\n- Weights: [0.4551, 0.2760, 0.1674, 0.1015]\n- Means: phi_params = 0.3333, phi_fb = 0.1667, phi_act = 0.4444, phi_select_spans = 0.4444\n- S_step = 0.4551*0.3333 + 0.2760*0.1667 + 0.1674*0.4444 + 0.1015*0.4444 = 0.4444"
+        },
+        "doc_level_score": {
+          "resumability": {
+            "value": "3",
+            "cot": "Steps are clearly delineated but lack explicit checkpoints or state recaps."
+          },
+          "reference_consistency": {
+            "value": "Pass",
+            "cot": "R(I) = 6, U(I) = 0, D_cons(I) = 1.0. Stable naming, no ambiguous references."
+          }
+        },
+        "doc_level_score_calc": {
+          "value": "0.8113",
+          "cot": "Doc-level aggregation: \n- Resumability = 0.5, Reference Consistency = 1.0\n- Weights: [0.6225, 0.3775]\n- S_doc = 0.6225*1.0 + 0.3775*0.5 = 0.8113"
+        },
+        "final_overall_score": {
+          "value": "0.5364",
+          "cot": "Final score: \n- S_step = 0.4444, S_doc = 0.8113, α = 0.8\n- Overall = 0.8*0.4444 + 0.2*0.8113 = 0.5364"
+        }
+      }
+    }
+  ]
+}

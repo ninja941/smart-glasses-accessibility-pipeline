@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Shake ingredients in a jar.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (shake) and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "One independent action: shake the jar contents."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: jar; no nonvisual or visual cues described."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No guidance on duration, speed, number of shakes, or completion condition."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check; no recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Chop broccoli into small pieces - think, spoon scoop-able size. I slice wads of florets into ~1/2cm / 0.2\\\" thick slices, spread out on the board then run the knife through, chopping like you would herbs until you have small pieces no bigger than 1.5cm / 0.6\\\" long, suitable for scooping. Try to make the floret stem parts a bit smaller. (Note 1)",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome: broccoli chopped into small, scoop-able pieces."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) slice florets into ~1/2 cm thick slices; (2) spread on the board; (3) run the knife through to chop into pieces no bigger than 1.5 cm; (4) shrink stem parts."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: broccoli florets, cutting board, knife."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Sizes and sequence are specified (thickness, max piece length); 'spread' is included."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Measure out 4 cups of broccoli and put in a bowl. Scrape in all the scattered little flore t \\\"confetti\\\"! Toss with the vinegar, 1/4 tsp salt and 2 tablespoons of the Dressing. Leave for 30 minutes - softens slightly and takes the raw edge off.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome: the broccoli is measured and mixed with dressing/marinade to soften."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) measure 4 cups broccoli and put in bowl; (2) scrape in florets; (3) toss with vinegar, salt and Dressing; (4) leave for 30 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts (nonvisual): broccoli florets, bowl, measuring cup, measuring spoons, vinegar, salt, Dressing, timer."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Quantities given; marinade time specified; steps to combine are explicit."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Bring a large saucepan of water to the boil. Cook the couscous for 5 minutes, adding cranberries for last 30 seconds (they plump!). Drain well, then return to saucepan. Toss with 2 tablespoons of Dressing (while hot), then set aside for 10 minutes to cool and absorb flavour.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose beyond cooking the couscous."
+            },
+            "action_count": {
+              "value": 6,
+              "cot": "(1) bring water to boil; (2) cook couscous 5 minutes with cranberries last 30 seconds; (3) drain well and return to saucepan; (4) toss with Dressing while hot; (5) set aside for 10 minutes to cool and absorb flavour."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: large saucepan, water, couscous, cranberries, colander, dressing, tablespoon, timer, spoon."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times and quantities provided; sequence defined."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "5": {
+            "step_text": "Heat the olive oil over medium high in a large non-stick pan. Add the salami and cook for about 1 1/2 minutes to give them a head start. Then add the almonds and onion, cook for 2 minutes, then add garlic and cook for another 1 minute until the salmon is golden (it won't crisp though - Note 7) and the onion is softened. Tip it on top of the broccoli, let cool for 10 minutes.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome: prepare savory components to be added to broccoli."
+            },
+            "action_count": {
+              "value": 7,
+              "cot": "(1) heat olive oil; (2) cook salami ~1.5 minutes; (3) add almonds and onion; (4) cook for 2 minutes; (5) add garlic and cook 1 minute; (6) tip it on top of broccoli; (7) let cool for 10 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "Artifacts: olive oil, pan, salami, almonds, onion, garlic, broccoli."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear instructions and final preparation steps; timings provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "6": {
+            "step_text": "Add couscous, all the remaining Dressing and toss well. Tumble into a serving bowl, sprinkle with parmesan then serve!",
+            "step_purpose": {
+              "value": 1,
+              "cot": "Explicit outcome: the step communicates purpose (to combine couscous with remaining dressing and then serve)."
+            },
+            "action_count": {
+              "value": 6,
+              "cot": "(1) add couscous; (2) add remaining dressing; (3) toss well; (4) tumble into a serving bowl; (5) sprinkle parmesan; (6) serve."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues provided for this step."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "The step provides a basic sequence but lacks quantitative timing/details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Partial resumability: steps are linear with timing cues (30-minute marination, 10-minute cooling) but there is no explicit state marker indicating what is already done if interrupted."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Terms consistently refer to broccoli, couscous, dressing, cranberries, parmesan; no ambiguous cross-step references."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.75,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.6667,
+            "step_atomicity": 0.3294
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1667,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.1429,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.1667,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.5621",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5983",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

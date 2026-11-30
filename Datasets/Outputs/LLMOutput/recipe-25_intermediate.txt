@@ -1,0 +1,628 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 150C. Butter a standard sized cake tin of choice.",
+      "final_instruction": "Purpose: Prepare oven and tin for baking.\nIdentify: the oven in the kitchen and the standard-sized cake tin.\n\n1) Preheat the oven to 150C and wait until the oven indicates it has reached that temperature.\n\n2) Butter the standard-sized cake tin, coating all inner surfaces.\n\nConfirmation and recovery: If the oven does not reach 150C within a reasonable time, stop and re-check the oven setting. If you cannot butter the tin, stop and reattempt with a different tin.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction includes a brief purpose line clarifying the intent of Step 1."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit verification to reach 150C and requires greasing the tin."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides basic recovery guidance: stop and re-check if the required oven temperature is not reached."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Sift flour, raising agents and spice into a large bowl and stir through sugar.",
+      "final_instruction": "Purpose: Dry ingredients preparation.\nIdentify: a large mixing bowl and a hand-held sifter.\n\n1) Sift flour, raising agents and spice into the large bowl using the sifter.\n\n2) Add the sugar and stir through until the mixture is evenly distributed.\n\nConfirmation: Check there are no dry pockets in the mixture and that the dry ingredients are evenly mixed. If lumps remain, break them up with the spoon.\n\nRecovery: If you cannot complete, pause and re-check identifications or re-sift.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction provides tactile cues by naming the large bowl and sifter for nondiscreet identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies the action sequence (sift into bowl; stir through sugar) and states the outcome as evenly distributed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Whisk bananas, oil, eggs and vanilla extract until combined.",
+      "final_instruction": "Purpose: Combine wet ingredients.\nIdentify: a bowl containing bananas, oil, eggs and vanilla extract.\n\n1) Whisk the bananas, oil, eggs and vanilla extract in the bowl until combined and the mixture is smooth.\n\nConfirmation: The wet mixture should be uniform with no separation.\n\nRecovery: If separation remains, whisk a bit longer until the mixture is smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction identifies the wet-ingredients bowl and lists the component items for nonvisual recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies to whisk until combined and smooth, reducing subjectivity with the term 'uniform'."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add to dry ingredients and use wooden spoon to fold through just until combined.",
+      "final_instruction": "Purpose: Bring wet and dry ingredients together with minimal mixing.\nIdentify: the dry ingredients in their bowl and a wooden spoon.\n\n1) Add the wet mixture to the dry ingredients.\n\n2) Fold with a wooden spoon until just combined, stopping as soon as there are no visible pockets of dry flour.\n\nConfirmation: The batter is just combined with no dry flour pockets.\n\nRecovery: If batter appears under- or over-mixed, adjust by gentle, brief folding to reach the described state.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction provides nondiscrete cues by naming the dry bowl and wooden spoon for tactile recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies 'fold until just combined' to specify achieving a state with no visible pockets of dry flour."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Pour into prepared cake tin and bake for around 50 minutes (check after 40 minutes).",
+      "final_instruction": "Purpose: Bake batter to produce a cake.\nIdentify: the batter and the prepared cake tin.\n\n1) Pour the batter into the prepared cake tin.\n\n2) Bake in the preheated oven at 150C for about 50 minutes, checking progress after 40 minutes.\n\nConfirmation: The cake batter is in the tin and cooking in the oven; progress will be visible by the timing and oven activity.\n\nRecovery: If the cake has not progressed as expected by 40 minutes, reassess the oven temperature and oven environment before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction keeps the baking temperature at 150C and preserves the 40-minute progress check while giving an explicit 50-minute bake window."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction adds nondiscreet timing cues (40 and 50 minutes) as progress references."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Allow cake to cool in tin for 10 minutes then turn out onto cooling rack. Dust cooled cake with icing sugar if you like.",
+      "final_instruction": "Purpose: Cool the cake and complete optional finishing.\nIdentify: the cake in the tin, a cooling rack, and optional icing sugar.\n\n1) Cool the cake in the tin for 10 minutes.\n\n2) Turn the cake out onto a cooling rack.\n\n3) If desired, dust the cooled cake with icing sugar.\n\nConfirmation: The cake has been removed from the tin and is resting on a rack; optional icing sugar has been applied if chosen.\n\nRecovery: If the cake sticks to the tin, stop and avoid forcing; consider additional cooling time or gentle edge loosening before attempting to release.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction names the cooling rack and icing sugar as identifiable items for nonvisual execution."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": false,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a brief purpose line clarifying the intent."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step is decomposed into two sequential actions (1) preheat; (2) butter)."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identify: the oven in the kitchen and the standard-sized cake tin."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit verification to reach 150C; wait for oven readiness."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance provided if the oven fails to reach temperature within a reasonable time."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Dry ingredients preparation."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step split into two actions."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identify large bowl and sifter."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Action sequence clarified (sift into bowl; stir through sugar) and outcome described as evenly distributed."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: If you cannot complete, pause and re-check identifications or re-sift."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Combine wet ingredients."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step remains a single action; no sub-steps required."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identify: a bowl containing bananas, oil, eggs and vanilla extract."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Whisk until combined and the mixture is smooth; uses 'uniform' as outcome."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: If separation remains, whisk a bit longer until the mixture is smooth."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Bring wet and dry ingredients together with minimal mixing."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into two actions: (1) add wet to dry; (2) fold until just combined with no dry pockets."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identify: the dry ingredients in their bowl and a wooden spoon."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clarifies 'fold until just combined' and defines stopping point as no dry flour pockets."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: If batter under- or over-mixed, adjust by gentle folding to reach the described state."
+        }
+      ],
+      "issues": [],
+      "step_pass": false
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Bake batter to produce a cake."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into two actions: (1) pour batter into tin; (2) bake for ~50 minutes with a 40-minute check."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identify: the batter and the prepared cake tin."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Bake at 150C for about 50 minutes; check progress after 40 minutes."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: If progress is not seen by 40 minutes, reassess oven temperature and environment."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Purpose: Cool the cake and complete optional finishing."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step decomposed into three actions: (1) cool in tin for 10 minutes; (2) turn out onto rack; (3) dust with icing sugar if desired."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Identify: the cake in the tin, a cooling rack, and optional icing sugar."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Provides explicit actions and timing for cooling and finishing."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery: If the cake sticks, stop and attempt to loosen safely or extend cooling time."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Six transformed steps were aligned with the original steps. All steps address Intent/Expected Outcome (IE), Execution Specificity (EPS), and Recovery/Feedback (FRS); Nonvisual Cues (NVC) and Step Atomicity (SA) are addressed for steps 1–2 and 4–6, with step 3 marking SA as not_applicable. Step 4 is the sole step with blind_usability flagged as 'fail' due to the use of a visually-based criterion ('no visible pockets' of dry flour) in its folding check, which hinders blind execution. As a result, overall acceptance is false. Recommended revisions: for Step 4, replace the visual criterion with a tactile or auditory test (e.g., feel for uniform batter texture, eliminate dry flour by touch) and provide a nonvisual confirmation cue to indicate complete incorporation."
+}
+
+Revision 1/2 — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat oven to 150C. Butter a standard sized cake tin of choice.",
+      "final_instruction": "Purpose: Prepare oven and tin for baking.\nIdentify: the oven in the kitchen and the standard-sized cake tin.\n\n1) Preheat the oven to 150C and wait until the oven indicates it has reached that temperature.\n\n2) Butter the standard-sized cake tin, coating all inner surfaces.\n\nConfirmation and recovery: If the oven does not reach 150C within a reasonable time, stop and re-check the oven setting. If you cannot butter the tin, stop and reattempt with a different tin.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction includes a brief purpose line clarifying the intent of Step 1."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit verification to reach 150C and requires greasing the tin."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides basic recovery guidance: stop and re-check if the required oven temperature is not reached."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Sift flour, raising agents and spice into a large bowl and stir through sugar.",
+      "final_instruction": "Purpose: Dry ingredients preparation.\nIdentify: a large mixing bowl and a hand-held sifter.\n\n1) Sift flour, raising agents and spice into the large bowl using the sifter.\n\n2) Add the sugar and stir through until the mixture is evenly distributed.\n\nConfirmation: Check there are no dry pockets in the mixture and that the dry ingredients are evenly mixed. If lumps remain, break them up with the spoon.\n\nRecovery: If you cannot complete, pause and re-check identifications or re-sift.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction provides tactile cues by naming the large bowl and sifter for nondiscreet identification."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies the action sequence (sift into bowl; stir through sugar) and states the outcome as evenly distributed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Whisk bananas, oil, eggs and vanilla extract until combined.",
+      "final_instruction": "Purpose: Combine wet ingredients.\nIdentify: a bowl containing bananas, oil, eggs and vanilla extract.\n\n1) Whisk the bananas, oil, eggs and vanilla extract in the bowl until combined and the mixture is smooth.\n\nConfirmation: The wet mixture should be uniform with no separation.\n\nRecovery: If separation remains, whisk a bit longer until the mixture is smooth.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction identifies the wet-ingredients bowl and lists the component items for nonvisual recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies to whisk until combined and smooth, reducing subjectivity with the term 'uniform'."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Add to dry ingredients and use wooden spoon to fold through just until combined.",
+      "final_instruction": "Purpose: Bring wet and dry ingredients together with minimal mixing.\nIdentify: the dry ingredients in their bowl and a wooden spoon.\n\n1) Add the wet mixture to the dry ingredients.\n\n2) Fold with a wooden spoon until just combined. Confirm by touch: the batter should feel smooth and uniform, with no dry flour lumps detectable by touch.\n\nConfirmation: The batter feels smooth and uniform to touch, with no dry flour lumps detected.\n\nRecovery: If batter appears under- or over-mixed, adjust by gentle, brief folding to reach the described state.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction provides nondiscrete cues by naming the dry bowl and wooden spoon for tactile recognition."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction clarifies 'fold until just combined' to specify achieving a state with no visible pockets of dry flour."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Pour into prepared cake tin and bake for around 50 minutes (check after 40 minutes).",
+      "final_instruction": "Purpose: Bake batter to produce a cake.\nIdentify: the batter and the prepared cake tin.\n\n1) Pour the batter into the prepared cake tin.\n\n2) Bake in the preheated oven at 150C for about 50 minutes, checking progress after 40 minutes.\n\nConfirmation: The cake batter is in the tin and cooking in the oven; progress will be visible by the timing and oven activity.\n\nRecovery: If the cake has not progressed as expected by 40 minutes, reassess the oven temperature and oven environment before continuing.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction keeps the baking temperature at 150C and preserves the 40-minute progress check while giving an explicit 50-minute bake window."
+        },
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction adds nondiscreet timing cues (40 and 50 minutes) as progress references."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Allow cake to cool in tin for 10 minutes then turn out onto cooling rack. Dust cooled cake with icing sugar if you like.",
+      "final_instruction": "Purpose: Cool the cake and complete optional finishing.\nIdentify: the cake in the tin, a cooling rack, and optional icing sugar.\n\n1) Cool the cake in the tin for 10 minutes.\n\n2) Turn the cake out onto a cooling rack.\n\n3) If desired, dust the cooled cake with icing sugar.\n\nConfirmation: The cake has been removed from the tin and is resting on a rack; optional icing sugar has been applied if chosen.\n\nRecovery: If the cake sticks to the tin, stop and avoid forcing; consider additional cooling time or gentle edge loosening before attempting to release.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Final_instruction names the cooling rack and icing sugar as identifiable items for nonvisual execution."
+        }
+      ]
+    }
+  ]
+}
+
+Revision 1/2 — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a Purpose line clarifying the intent."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit identified for Step 1 in the AMMO assessment."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_applicable",
+          "explanation": "No nondiscreet visual cues deficit identified for Step 1."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit verification to reach 150C and greasing the tin are included."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Basic recovery guidance is provided if the oven does not reach 150C."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No explicit IE deficit flagged for Step 2."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit flagged for Step 2."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Final_instruction provides tactile cues by naming the large bowl and sifter for nondiscreet identification."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Action sequence is clarified (sift into bowl; stir through sugar) and outcome described as evenly distributed."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance beyond the provided steps."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No explicit IE deficit flagged for Step 3."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit flagged for Step 3."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Final_instruction identifies the wet-ingredients bowl and component items for nonvisual recognition."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Whisk until combined and smooth; uses 'uniform' to reduce subjectivity."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance beyond the step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No IE deficit flagged for Step 4."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit flagged for Step 4."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Nondiscrete cues by naming the dry bowl and wooden spoon aid tactile recognition."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Clarifies 'fold until just combined' and aims for a state with no visible pockets of dry flour."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance beyond this step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No IE deficit flagged for Step 5."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit flagged for Step 5."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Adds nondiscreet timing cues (40 and 50 minutes) for progress reference."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Keeps 150C baking temperature with an explicit ~50 minute bake window and a 40 minute check."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance beyond the step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "not_applicable",
+          "explanation": "No IE deficit flagged for Step 6."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "No SA deficit flagged for Step 6."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "Names cooling rack and icing sugar as identifiable items for nonvisual execution."
+        },
+        {
+          "dimension": "EPS",
+          "status": "not_applicable",
+          "explanation": "No EPS deficit flagged for Step 6."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit recovery guidance beyond the step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "All six source steps were transformed in order with accessibility-focused enhancements. Source fidelity and blind usability are pass for all steps. AMMO deficits were addressed per step for IE, NVC, EPS, and FRS where applicable; SA and non-applicable dimensions are marked accordingly. No issues requiring revision were identified."
+}

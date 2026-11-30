@@ -1,0 +1,727 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Simmer chopped chillies 10 min. Strain chillies; blitz Adobo paste. Brown beef, cook off adobo paste, slow-cook beef 2 1/2 hrs (lid on). Remove meat, shred, skim fat off braising liquid (\\\\\\\"Birria Oil\\\\\\\"). Toss beef in skillet with 1 cup braising liquid (aka Consomme). Heat 1 tsp Birria oil over low heat, wipe pan with tortilla, remove, repeat x2 with 1/2 tsp oil each. Top tortilla with cheese, beef, onion, coriander. Fold over, pan fry until crisp. Serve with Birria Consommé for dunking!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step lists actions (simmer, strain, blitz, brown, cook, shred, skim fat, toss, heat oil, wipe, repeat, top, fold, fry, serve) and never states a high-level purpose."
+            },
+            "action_count": {
+              "value": 18,
+              "cot": "(1) Simmer chillies; (2) Strain chillies; (3) Blitz Adobo paste; (4) Brown beef; (5) Cook off adobo paste; (6) Slow-cook beef 2 1/2 hrs; (7) Remove meat; (8) Shred; (9) Skim fat off braising liquid (Birria Oil); (10) Toss beef in skillet with 1 cup braising liquid; (11) Heat 1 tsp Birria oil; (12) Wipe pan with tortilla; (13) Remove; (14) Repeat x2 with 1/2 tsp oil each; (15) Top tortilla with cheese, beef, onion, coriander; (16) Fold over; (17) Pan fry until crisp; (18) Serve with Birria Consommé for dunking)"
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Step specifies simmer duration, sauce ingredients, pan usage, oil, and a sequence with a repeat action; completion is implied by serving."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery steps."
+            }
+          },
+          "2": {
+            "step_text": "Place cooked chillies, reserved 1/2 cup chilli water and remaining Adobo ingredients in a tall jug large enough to fit the head of a stick blender. Blitz for 20 seconds until as smooth as possible. You can also do this in a small food processor, NutriBullet or blender.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Place chillies, chilli water, and remaining Adobo ingredients in a tall jug; (2) Blitz for 20 seconds; (3) Optional alternative: use a small food processor/NutriBullet/blender."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time (20 seconds) and method are given; quantities for ingredients are not specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance if the paste is not smooth."
+            }
+          },
+          "3": {
+            "step_text": "Heat the oil in a large heavy based pot over high heat. Add half the beef and sear each side aggressively until it's dark golden brown. Remove to a bowl and repeat with remaining beef.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal stated."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Heat oil in a large heavy-based pot; (2) Sear half the beef on each side; (3) Remove to bowl and repeat with remaining beef."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Visual cue: dark golden brown; no explicit nonvisual substitutes provided."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Searing until dark brown; no temperatures specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Add the paste to the same pan and stir for 2 minutes in oil. Lower heat if spitting aggressively.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose such as 'develop flavor' stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Add paste to pan and stir for 2 minutes in oil; (2) Lower heat if spitting aggressively."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Adds aroma and color via paste; but no exact temperatures or doneness indicator."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery steps."
+            }
+          },
+          "5": {
+            "step_text": "4. Slow cook 2 1/2 hours - Add all Birria braising ingredients, stir, then add the beef. Bring to a boil then lower heat until it's simmering very gently (small gentle bubbles every now and then). (Note 8 for slow cooker)",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Add all Birria braising ingredients; (2) Stir; (3) Add beef; (4) Bring to a boil and simmer gently."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time guidance provided; no precise temperatures; note about slow cooker."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery steps."
+            }
+          },
+          "6": {
+            "step_text": "5. Shred - Remove the beef to a clean pan and shred well. Add the 1/2 teaspoon of salt and toss meat to distribute.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Remove beef to clean pan; (2) Shred beef; (3) Add 1/2 teaspoon salt; (4) Toss to distribute."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Shredding and salting described; no shredding method or texture cue."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery steps."
+            }
+          },
+          "7": {
+            "step_text": "6. Birria oil - Skim off as much of the red oil floating on braising liquid surface as possible (ideally 6 tbsp+) and place in a separate bowl (this is the \\\"Birria Oil\\\"). Precious stuff!",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Skim off red oil from braising liquid; (2) Place in separate bowl as Birria Oil."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Visual cue: red oil; no explicit nonvisual substitutes provided."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Quantity of oil suggested but not exact; process described."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification or recovery steps."
+            }
+          },
+          "8": {
+            "step_text": "7. Soak beef - Pour 1 cup of the braising liquid (\\\"Birria Consommé\\\") into a large non-stick pan over medium-high heat. Let it simmer for 15 seconds, then add all the beef and toss in the sauce until it's all absorbed by the beef, there should be almost none pooled in the pan. Move beef back into the shredding pan, scraping the non-stick pan clean.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) Pour 1 cup braising liquid into pan; (2) Simmer 15 seconds; (3) Add beef; (4) Toss and simmer until absorbed; (5) Move back to shredding pan and scrape pan."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Visual cue: timing (15 seconds) as a nonvisual cue? No explicit nonvisual substitutes identified beyond the timer."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times, actions, and transfer steps are specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          },
+          "9": {
+            "step_text": "8. Birria Consommé - Taste and check for salt, add more if needed. It should be on the slightly salty side (because it's used for dipping) but not too salty to drink a small cup like soup. Keep warm to use for dipping once tacos are done.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Taste; (2) adjust salt; (3) keep warm for dipping."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "Artifact: Birria Consommé; salt. Tasting is a nonvisual check."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Tasting and seasoning guidance provided; no exact target salt level."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "There is an explicit outcome check (taste) and potential adjustment; no explicit recovery steps."
+            }
+          },
+          "10": {
+            "step_text": "1. Red tortillas - Heat 1 teaspoon Birria Oil in the same non-stick pan over medium-low heat. Put a tortilla in and \\\"wipe\\\" around to make the underside red. Once the tortilla is soft (no need to flip) - about 10 seconds - remove to a work surface red side down. Repeat twice more, heating 1/2 teaspoon Birria Oil for each tortilla.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 10,
+              "cot": "(1) Heat 1 teaspoon Birria Oil; (2) Place tortilla; (3) Wipe underside to make red; (4) Wait ~10 seconds; (5) Remove; (6) Repeat for second tortilla; (7) Heat 1/2 teaspoon Birria Oil; (8) Place second tortilla; (9) Wipe; (10) Repeat for third tortilla."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Visual cue: turning the underside red."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Times and oil amounts provided; process described for three tortillas."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          },
+          "11": {
+            "step_text": "2. Stuff - Spread cheese on half of each tortilla, top with beef, then onion and coriander/cilantro.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Spread cheese on half of each tortilla; (2) Top with beef; (3) Add onion and coriander."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual or visual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Layering steps specified; no quantities."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification."
+            }
+          },
+          "12": {
+            "step_text": "3. Crisp! - Fold over then pan-fry 3 Birria Tacos at a time (in the same pan) over medium-high heat for 2 minutes on each side, until golden-red and crispy.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Fold over; (2) Pan-fry 3 Birria Tacos at a time; (3) Fry 2 minutes per side; (4) Check for golden-red and crispy."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual or visual cues."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Timing and doneness described; process specified."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          },
+          "13": {
+            "step_text": "4. Serve - Remove and serve while hot with the Birria Consommé for dunking! (Drink leftover consommé, it might be the best soup broth you have this year).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Remove tacos; (2) Serve with Consommé; (3) Optional: drink leftover consommé."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual or visual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Serving with consommé described; no plate/dish specifics."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          },
+          "14": {
+            "step_text": "2. Oil quantity - You need a decent amount, so there's enough to skim off for frying the tortillas and giving them their signature red colour. Any neutral oil can be used here as long as it's good for frying.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Ensure enough oil to skim for frying and achieve red color; (2) Choose neutral oil suitable for frying."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Visual cue: oil color red? Not explicitly; but mentions red color in guidance; no explicit nonvisual cues beyond oil."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Oil quantity guidance given; no exact amounts."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification."
+            }
+          },
+          "15": {
+            "step_text": "3. Best beef cut - Some recipes suggest short ribs, but in my opinion chuck is juicy enough once shredded and mixed with the braising liquid. Short ribs are pricier, fattier and fiddly to shred (need to pick through fat globs and gristle). Don't combine chuck and short ribs, they are done at different times (yes you can over slow-cook things to the point of mushy).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Guidance on beef cut choice."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Subjective guidance without concrete instructions."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          },
+          "16": {
+            "step_text": "4. Corn tortillas cook up crispier than flour, and have more flavour too. :) Corn is also traditional! Mine are 14.5cm/6\\\\\" wide. Flour tortillas do also work (and crisp up).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Note about corn tortillas being crisper and traditional; mentions sizes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Artifacts: corn tortillas; flour tortillas."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Very general guidance; no steps to perform."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          },
+          "17": {
+            "step_text": "5. White onion - substitute with red onion, green onion. For milder flavour, soak in water for 30 minutes to reduce oniony-ness.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Substitute onion types; (2) Soak onions for 30 minutes to reduce pungency."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues identified."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Modification steps provided; no timings beyond soaking."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check."
+            }
+          },
+          "18": {
+            "step_text": "6. Cheese - Any melting cheese works here though mozzarella is a bit bland (I'd toss with a pinch of salt).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) Consider cheese type and seasoning."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Very general guidance; no amounts."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check."
+            }
+          },
+          "19": {
+            "step_text": "7. Adobo paste blitzing - If needed, use the minimum amount of the beef stock required to properly blitz using NutriBullet or blender. Proceed with recipe as written, adding the remaining beef stock when called for in the recipe.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Blitz Adobo paste with stock; (2) Add remaining stock when called for."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual or visual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Blitzing method described; no exact stock amounts."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification."
+            }
+          },
+          "20": {
+            "step_text": "8. Slow cooker - Follow recipe up to the point the liquid is simmered, bring it to a simmer on the stove and scrape the base of the pot well (to thoroughly deglaze). Transfer all liquid into a slow cooker, add beef. Slow cook 8 hours on low.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 5,
+              "cot": "(1) Simmer liquid on stove; (2) deglaze pot; (3) Transfer liquid to slow cooker; (4) Add beef; (5) Slow cook 8 hours on low."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual or visual cues."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Clear steps with timing; includes deglazing and transfer."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery instructions."
+            }
+          },
+          "21": {
+            "step_text": "9. Batch cooking - keep cooked ones warm in a 100°C/200°F oven on a rack set over a tray, but you don't want to hold longer than ~ 10 minutes else they just aren't as fresh. You can also assemble lots (i.e stuff and fold) then pan fry.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level goal."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Keep warm in oven at 100°C/200°F; (2) Do not hold longer than 10 minutes; (3) Assemble lots; (4) Pan fry."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual or visual cues."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Procedural guidance provided but not exact timing beyond the hold time."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit recovery steps."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential with some sub-steps interleaved; interruptions could disrupt progression but overall state is inferable."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Names stay stable: Birria Oil, Birria Consommé, braising ingredients persist; numbering within steps is inconsistent but refers to the same entities."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5476,
+            "feedback_recovery": 0.0238,
+            "nonvisual_cues": 0.7143,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.4153
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.0556,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.1,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.2,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3777",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4666",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

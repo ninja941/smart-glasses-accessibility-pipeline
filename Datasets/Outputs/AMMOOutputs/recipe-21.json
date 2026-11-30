@@ -1,0 +1,169 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "In a large bowl combine mince, onion, Stock Pot, egg, parsley, cumin and lemon rind. Mix well and form the meat around 16 skewers (or make 16 'sausages' if no skewers available).",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No high-level purpose statement; only actions for mixing and forming around skewers."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) combine ingredients in a large bowl; (2) form the mixture around 16 skewers or shape into 16 sausages."
+            },
+            "nonvisual_cues": {
+              "n_nv": 9,
+              "n_vis": 0,
+              "cot": "NV artifacts include: mince, onion, Stock Pot, egg, parsley, cumin, lemon rind, skewers, and a large bowl."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Instructions identify ingredients and basic form factor (around skewers or sausages) but do not specify exact quantities or mixing duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance if mixture is under/over mixed or skewers are unavailable."
+            }
+          },
+          "2": {
+            "step_text": "Preheat barbecue or grill pan and cook skewers for 10-15 minutes until browned and cooked through. Alternatively, these could be cooked in the oven.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit statement of purpose beyond cooking the skewers."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) preheat barbecue or grill pan; (2) cook skewers for 10-15 minutes until browned and cooked through; (3) option to cook in the oven."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "NV artifacts: barbecue or grill pan, timer (10-15 minutes), skewers, oven option."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Provides a time range and doneness criterion but lacks a specified temperature and oven method details."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome verification method or recovery steps if undercooked or overcooked."
+            }
+          },
+          "3": {
+            "step_text": "Serve skewers with warm pitta bread, drizzled with tzatziki and a salad of sliced cucumber, tomatoes and salad leaves.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit serving outcome stated beyond serving."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) place skewers with warm pitta bread; (2) drizzle tzatziki; (3) prepare/serve salad of cucumber, tomatoes, and salad leaves."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "NV artifacts: tzatziki, pitta bread, cucumber, tomatoes, salad leaves, and skewers."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities or portion guidance; no detailed plating instructions."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance if components are missing or not warmed."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequential; some implicit state (mixture formed, skewers cooked) but no explicit checkpoints between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain consistent: skewers, pitta bread, tzatziki, and salad components are named consistently across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.0,
+            "step_atomicity": 0.3889
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3946",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.4786",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

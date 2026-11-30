@@ -1,0 +1,262 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Preheat the oven to 375°F.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose beyond performing the action."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) preheat the oven to 375°F."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual artifacts named in this step."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies target temperature but no duration or safety notes."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance if the temperature is not set."
+            }
+          },
+          "2": {
+            "step_text": "In a bowl, combine all of the ingredients and mix.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit high-level purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add ingredients to bowl; (2) mix."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual cues named in this step text."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No quantities listed; some procedural detail but substantial guessing remains."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit outcome check or recovery guidance."
+            }
+          },
+          "3": {
+            "step_text": "Transfer to the prepared dish.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated (transfer batter to dish)."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) transfer batter to the dish."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: prepared dish."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "No details on finishing amount or how to ensure even transfer."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          },
+          "4": {
+            "step_text": "Bake for 30-35 minutes or until center is set.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "States completion condition: bake until center is set."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) bake for 30-35 minutes or until center is set."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: timer 30-35 minutes; doneness check is nonvisual."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Doneness target provided; time window given."
+            },
+            "feedback_recovery": {
+              "value": 2,
+              "cot": "Includes an outcome check (center set) but no explicit longer-bake recovery steps if not set."
+            }
+          },
+          "5": {
+            "step_text": "Let sit for 10 minutes before serving.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose stated."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) let rest 10 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 0,
+              "cot": "NV: timer for 10 minutes."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time duration provided; no other completion checks."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No recovery guidance if it remains hot or difficult to slice."
+            }
+          },
+          "6": {
+            "step_text": "Top with whipped topping or yogurt and maple syrup, if desired.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose statement; describes optional topping."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) top with whipped topping; (2) top with yogurt and maple syrup."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers named for toppings."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Offers options but lacks guidance on how much topping."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are linear with simple rest and transfer; no checkpoints beyond timelines."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "References remain consistent: dish, batter, bake times, and rest duration."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.5833,
+            "feedback_recovery": 0.0833,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.1667,
+            "step_atomicity": 0.8333
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.5
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4937",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5494",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

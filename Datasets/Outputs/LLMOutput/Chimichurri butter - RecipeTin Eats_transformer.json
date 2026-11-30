@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Melt butter with the salt on medium heat.",
+      "final_instruction": "Purpose: Melt butter with salt to create the base for chimichurri butter.\n\n1) Melt 125 g unsalted butter with 3/4 tsp salt on medium heat until melted.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction begins with a purpose that states the intended result: melt butter with salt to create a base for chimichurri butter."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies quantities from the ingredients list (125 g unsalted butter; 3/4 tsp salt) and uses 'medium heat' as the method."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction ends with a clear end state ('until melted'), providing a completion check."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Sauté garlic and red chilli until the garlic is very light golden.",
+      "final_instruction": "2) Add 3 tsp minced garlic and 1 large red chilli (deseeded, finely minced) to the melted butter; sauté on medium heat until the garlic is very light golden, about 30 seconds.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction includes explicit quantities for garlic and chilli and the desired end condition ('very light golden', about 30 seconds)."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Remove from heat. Let it cool for at least 5 minutes. Stir in the parsley, oregano and vinegar just before serving.",
+      "final_instruction": "3) Remove from heat.\n4) Let it cool for at least 5 minutes.\n5) Stir in 1/4 cup finely minced parsley leaves, 2 tbsp fresh oregano and 1 tbsp red wine vinegar just before serving.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction adds explicit cooling time and precise herb quantities, clarifying the intended end state for the sauce before serving."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides a cooling duration check ('at least 5 minutes') as a completion criterion."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Spoon over steak, roast beef slices, vegetables (cooked), other cooked proteins (fish, chicken, prawns/shrimp, pork).",
+      "final_instruction": "4) Spoon over steak, roast beef slices, vegetables (cooked), and other cooked proteins (fish, chicken, prawns/shrimp, pork).",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves the exact foods list and action phrasing from the source."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Let the garlic butter sit for a while (even overnight). Melt to liquify before stirring in the parsley and oregano.",
+      "final_instruction": "5) Let the garlic butter sit for a while (even overnight).\n6) When ready to serve, melt to liquify before stirring in parsley and oregano.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction breaks the actions into two clear steps, clarifying sequencing of sit time and melting before herb addition."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Final_instruction provides the completion sequence: melt to liquify, then stir in parsley and oregano."
+        }
+      ]
+    }
+  ]
+}

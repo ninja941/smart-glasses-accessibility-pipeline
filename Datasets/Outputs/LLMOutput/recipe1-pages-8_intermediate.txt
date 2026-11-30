@@ -1,0 +1,114 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "In a large bowl, whisk together flour, sugar, baking powder, baking soda, and salt, until well-combined.",
+      "final_instruction": "Purpose: Prepare the dry ingredient base for the batter.\n\nRequired items: 2 cups all-purpose flour; 3 tablespoons sugar; 2 teaspoons baking powder; 1/2 teaspoon baking soda; 1/2 teaspoon salt.\n\nIn a large bowl, whisk together 2 cups all-purpose flour, 3 tablespoons sugar, 2 teaspoons baking powder, 1/2 teaspoon baking soda, and 1/2 teaspoon salt until well combined.\n\nRecovery: If any lumps of dry flour remain after whisking, whisk briefly again to finish mixing.\n\nConfirmation: The dry ingredients are evenly distributed with no large pockets of unmixed flour.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit quantities for all dry ingredients are provided in the final_instruction and the action remains a single atomic action, improving execution specificity for this step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added recovery guidance and a confirmation cue: if lumps remain, whisk again; and confirm even distribution of dry ingredients."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "In a separate bowl, whisk together buttermilk, eggs, and vanilla.",
+      "final_instruction": "Purpose: Combine wet ingredients to form the liquid portion of the batter.\n\nRequired items: 2 1/4 cups buttermilk; 2 large eggs; 1 teaspoon vanilla extract.\n\nIn a separate bowl, whisk together 2 1/4 cups buttermilk, 2 large eggs, and 1 teaspoon vanilla extract until just combined.\n\nRecovery: If the ingredients do not fully incorporate, whisk briefly again to finish.\n\nConfirmation: The wet ingredients are smooth and uniformly mixed with no separation.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "EPS",
+          "how_addressed": "Explicit quantities for all wet ingredients are provided in the final_instruction and the action remains a single atomic action, improving execution specificity for this step."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added recovery guidance and a confirmation cue: if ingredients are not fully integrated, whisk again; and confirm a uniform wet mixture."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec-1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a defined purpose ('Purpose: Prepare the dry ingredient base for the batter.')"
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Final_instruction maintains a single atomic action: whisk dry ingredients in a large bowl; step remains functionally atomic."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No new nonvisual cues are provided beyond text; no tactile or auditory guidance added."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantities for all listed dry ingredients are provided in final_instruction."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery guidance and a confirmation cue are included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec-2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes a defined purpose ('Purpose: Combine wet ingredients to form the liquid portion of the batter.')"
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Final_instruction maintains a single atomic action: whisk wet ingredients in separate bowl; step remains atomic."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No explicit nonvisual cues; only textual guidance."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Explicit quantities provided for wet ingredients."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Recovery and confirmation cues included."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Two transformed steps were accepted. Both steps preserve source meaning, are usable by a blind user, and include explicit quantities and recovery/confirmation. Nonvisual cues remain unaddressed (NVC). No issues noted; all AMMO deficits that required addressing (EPS, FRS) are addressed for both steps."
+}

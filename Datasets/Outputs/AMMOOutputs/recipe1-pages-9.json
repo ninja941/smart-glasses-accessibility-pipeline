@@ -1,0 +1,200 @@
+{
+  "response": [
+    {
+      "domain": [
+        "cooking"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Whisk together soy sauce, honey, oil, ginger, and water in a small bowl. Set aside.",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step explicitly states 'Set aside,' indicating the intended outcome of reserving the sauce for later use."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "(1) whisk ingredients together in a small bowl."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "There are no nonvisual cues described; ingredients and a small bowl are listed but do not provide accessible cues for a blind user."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Ingredients and method are provided, but no quantities or whisking duration."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome check or recovery guidance."
+            }
+          },
+          "2": {
+            "step_text": "Season chicken with salt and pepper. Heat oil in a 10\" skillet over medium-high heat 30 seconds. Add chicken and saut\u0000e9 until cooked through, about 4 minutes.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose such as 'brown chicken'."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) season chicken; (2) heat oil in skillet; (3) cook chicken until done."
+            },
+            "nonvisual_cues": {
+              "n_nv": 6,
+              "n_vis": 0,
+              "cot": "NV: salt, pepper, oil bottle, 10\" skillet, stove heat level, timer for 30 seconds."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Cooking time, temperature, and approximate doneness are provided."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance if chicken is under/overcooked or if salt/pepper amounts were incorrect."
+            }
+          },
+          "3": {
+            "step_text": "Add onions, broccoli, and garlic to skillet. Cook, stirring occasionally, one minute until vegetables are crisp-tender.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit purpose like 'cook vegetables to crisp-tender'."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) add vegetables to skillet; (2) cook for one minute while stirring."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "NV: onions, broccoli, garlic, skillet."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Time is specified, but no heat level for this step."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No outcome verification or recovery guidance if vegetables are not crisp-tender."
+            }
+          },
+          "4": {
+            "step_text": "Add cashews and sauce. Cook until mixture comes to a light boil, then reduce heat to low and simmer 3 minutes. Enjoy on a medium plate with cooked rice.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "No explicit goal like 'finish dish'."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) add cashews; (2) add sauce; (3) boil lightly and simmer 3 minutes."
+            },
+            "nonvisual_cues": {
+              "n_nv": 4,
+              "n_vis": 0,
+              "cot": "NV: cashews, sauce bottle; timer for boil; stove to simmer."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Boil and simmer times are given, but no quantities or final doneness criteria."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance if sauce doesn’t reach a light boil or if heat control is off."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "Steps are sequenced but there is no explicit checkpoint of current state between steps."
+          },
+          "reference_consistency": {
+            "value": 3,
+            "cot": "Ingredient names and sequence remain consistent across steps."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.625,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 1.0,
+            "step_purpose": 0.25,
+            "step_atomicity": 0.5417
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 1.0
+          },
+          "per_step": [
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.4809",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.6888",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.5403",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

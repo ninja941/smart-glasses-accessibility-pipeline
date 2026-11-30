@@ -1,0 +1,355 @@
+{
+  "response": [
+    {
+      "domain": [
+        "assembly"
+      ],
+      "solution": {
+        "step_judgments": {
+          "1": {
+            "step_text": "Insert and push each wheel into the base.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "The step only lists actions (insert and push wheels) without stating a purpose/outcome."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "Single immediate goal: install all wheels into the base sockets by inserting and pushing."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers are provided for the wheels or the base in this step; no tactile landmarks, labels, or sounds are specified."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No guidance on orientation, how many wheels/sockets, or completion check (e.g., click/fully seated)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual check (e.g., seated/click) and no recovery steps if a wheel won’t seat."
+            }
+          },
+          "2": {
+            "step_text": "Remove the red protective cap on the top of the base if present. Insert the hydraulic lift cylinder into the center of the base.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only actions (remove cap; insert cylinder); no explicit purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Remove protective cap if present. (2) Insert hydraulic lift cylinder into center of base."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "Artifacts named: base (NV by touch), hydraulic lift cylinder (NV by touch), and red protective cap (VIS by color). ‘Center of the base’ is a location, not a separately named artifact."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies precondition (cap removal) and location (center of base), but lacks orientation/end seating detail."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No check that the cylinder is fully seated and no recovery if it doesn’t insert."
+            }
+          },
+          "3": {
+            "step_text": "Place the telescoping cover over the hydraulic lift cylinder.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only an action; no stated purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "Single action: place cover over the cylinder."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers are provided for the telescoping cover or the hydraulic lift cylinder in this step."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "No orientation details, fit direction, or completion condition (how far to slide)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No check that the cover is properly seated and no corrective guidance."
+            }
+          },
+          "4": {
+            "step_text": "Remove the pre-assembled bolts and washer from the seat back with the hex wrench.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only an action; no explicit purpose."
+            },
+            "action_count": {
+              "value": 1,
+              "cot": "Single action: remove fasteners from the seat back using the hex wrench."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers are provided for the bolts, washer, seat back, or hex wrench in this step."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies tool and location, but not number/size of bolts or handling of removed parts."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No way to verify all fasteners are removed and no recovery if a bolt is stuck or wrong tool size."
+            }
+          },
+          "5": {
+            "step_text": "Remove the protective foam covers from the brackets of the seat base. Position the backrest carefully between the brackets. Insert all 4 bolts (2 on each side) and bring to a loose fit with the hex wrench. Tighten each bolt simultaneously until all are snug.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Multiple actions described without an explicit purpose statement."
+            },
+            "action_count": {
+              "value": 4,
+              "cot": "(1) Remove foam covers. (2) Position backrest between brackets. (3) Insert 4 bolts and start them to a loose fit with hex wrench. (4) Tighten bolts simultaneously until snug."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers are provided for the foam covers, brackets/seat base, backrest, bolts, or hex wrench in this step."
+            },
+            "execution_specificity": {
+              "value": 3,
+              "cot": "Provides quantity (4, 2 per side), sequence (loose fit then tighten), tool, and completion condition (“snug”)."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No explicit nonvisual verification step or recovery guidance is provided; 'until all are snug' is a stop condition, not an outcome check."
+            }
+          },
+          "6": {
+            "step_text": "Install the side covers and tighten the bolts to secure them in place. (Place the cover designated “R” on the side of the chair with the lever.)",
+            "step_purpose": {
+              "value": 1,
+              "cot": "The step includes an explicit purpose: tightening bolts is to secure the side covers in place."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Install side covers. (2) Tighten bolts. (3) Choose placement: cover “R” goes on lever side."
+            },
+            "nonvisual_cues": {
+              "n_nv": 1,
+              "n_vis": 1,
+              "cot": "NV: the lever on the chair side serves as a tactile landmark to identify the correct side. VIS: the cover designated “R” relies on a visual marking."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies which cover goes on lever side but lacks orientation/which bolts and final torque/fit checks."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No verification step that covers are secured properly and no recovery if the designation can’t be read nonvisually."
+            }
+          },
+          "7": {
+            "step_text": "Rest the chair on the seat back. Remove the 4 pre-mounted bolts and washers from the underside.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only actions; no purpose stated."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Orient the chair by resting it on the seat back. (2) Remove 4 bolts and washers from the underside."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers are provided for the seat back or the pre-mounted bolts and washers in this step."
+            },
+            "execution_specificity": {
+              "value": 1,
+              "cot": "Provides quantity and location but omits required tool/type and any precautions or completion check."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No check that all 4 fasteners are removed and no recovery if access is blocked or a bolt is stuck."
+            }
+          },
+          "8": {
+            "step_text": "Align the multi-tilt control unit with the holes on the underside of the chair, making sure the “front” arrow is pointing towards the front of the chair. Insert the bolts and washers and tighten all bolts simultaneously.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Actions only; no explicit purpose."
+            },
+            "action_count": {
+              "value": 3,
+              "cot": "(1) Align control unit with underside holes, ensuring front arrow faces chair front. (2) Insert bolts and washers. (3) Tighten bolts simultaneously."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 1,
+              "cot": "VIS: the “front” arrow is a visual marking used for orientation; no nonvisual identifiers are provided for parts or alignment in this step."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Orientation detail depends on a visual arrow; alignment, insertion, and tightening are specified but lack torque/completion criteria."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No nonvisual verification of correct orientation or tightness and no recovery steps if misaligned."
+            }
+          },
+          "9": {
+            "step_text": "Insert top of the hydraulic lift cylinder into the mounting hole on the control unit, then place the chair upright.",
+            "step_purpose": {
+              "value": 0,
+              "cot": "Only actions; no explicit purpose."
+            },
+            "action_count": {
+              "value": 2,
+              "cot": "(1) Insert cylinder top into control unit mounting hole. (2) Return chair to upright position."
+            },
+            "nonvisual_cues": {
+              "n_nv": 0,
+              "n_vis": 0,
+              "cot": "No explicit nonvisual identifiers are provided for the cylinder top, mounting hole, or chair orientation in this step."
+            },
+            "execution_specificity": {
+              "value": 2,
+              "cot": "Specifies where to insert and final orientation (upright), but lacks seating/engagement check or locking method."
+            },
+            "feedback_recovery": {
+              "value": 1,
+              "cot": "No guidance to verify engagement of the cylinder and no recovery if not fully seated."
+            }
+          }
+        },
+        "doc_judgments": {
+          "resumability": {
+            "value": 2,
+            "cot": "The sequence is ordered and references quantities (e.g., 4 bolts), but there are no explicit checkpoints/states; after interruption it may be unclear which fasteners were removed/installed or which side covers are placed."
+          },
+          "reference_consistency": {
+            "value": 2,
+            "cot": "Terms mostly stable, but there are inconsistencies: “seat back” vs. “backrest,” and “bolts and washer(s)” vary; orientation relies on a visual “front” arrow and an “R” marking without consistent nonvisual alternatives."
+          }
+        },
+        "dimension_scores": {
+          "step_means": {
+            "execution_specificity": 0.3889,
+            "feedback_recovery": 0.0,
+            "nonvisual_cues": 0.7222,
+            "step_purpose": 0.1111,
+            "step_atomicity": 0.6019
+          },
+          "doc": {
+            "resumability": 0.5,
+            "reference_consistency": 0.5
+          },
+          "per_step": [
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 1.0,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.25,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 1.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 1.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.5,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.0,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.3333,
+              "nonvisual_cues": 0.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            },
+            {
+              "step_purpose": 0.0,
+              "step_atomicity": 0.5,
+              "nonvisual_cues": 1.0,
+              "execution_specificity": 0.5,
+              "feedback_recovery": 0.0
+            }
+          ]
+        },
+        "step_level_score": {
+          "value": "0.3261",
+          "source": "computation_module"
+        },
+        "doc_level_score": {
+          "value": "0.5000",
+          "source": "computation_module"
+        },
+        "final_overall_score": {
+          "value": "0.3758",
+          "source": "computation_module",
+          "aggregation": {
+            "lambda": 0.5,
+            "beta": 0.7142857142857143,
+            "step_rank_order": [
+              "execution_specificity",
+              "feedback_recovery",
+              "nonvisual_cues",
+              "step_purpose",
+              "step_atomicity"
+            ],
+            "doc_rank_order": [
+              "resumability",
+              "reference_consistency"
+            ],
+            "step_weights": [
+              0.4287,
+              0.26,
+              0.1577,
+              0.0956,
+              0.058
+            ],
+            "doc_weights": [
+              0.6225,
+              0.3775
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

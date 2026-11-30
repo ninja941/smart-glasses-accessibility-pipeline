@@ -1,0 +1,119 @@
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Pour the heavy whipping cream into the mixer bowl. Using the whisk attachment, beat on medium speed until the cream separates into butter and buttermilk. You will notice the following stages: Foamy • Thickened Cream • Whipped Cream • Grainy Whipped Cream • Butter & Buttermilk Separation. Time: Approximately 8–12 minutes.",
+      "final_instruction": "Purpose: To separate heavy whipping cream into butter and buttermilk.\n\nRequired items: heavy whipping cream; mixer with whisk attachment; mixer bowl.\n\nProcedure:\n1) Attach the whisk attachment to the mixer and place the mixer bowl in position.\n2) Pour the heavy whipping cream into the mixer bowl.\n3) Run the mixer on medium speed and beat until separation into butter and buttermilk is complete, approximately 8–12 minutes.\nNonvisual cues and confirmation:\n- If you cannot see the mixture clearly, listen for a change in sound: the whisk will move more slowly as butter forms and buttermilk pools. You should also feel the mass change as butter forms and pulls away from the liquid. When the mixture no longer has a milk-like feel and forms a cohesive lump, butter and buttermilk have separated.\nRecovery:\n- If separation does not occur within 12 minutes, stop the mixer and verify that the whisk is securely attached and the bowl is suitable for the mixer. Do not proceed to step 2 until separation is achieved.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose clarifying the intended outcome as separating cream into butter and buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Preserved and clarified atomic actions by listing three distinct actions: attach whisk, pour cream, and mix until separation."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified required equipment, action, speed (medium), and duration (8–12 minutes) to guide nonvisual execution."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a completion check and a recovery note: stop and verify setup if separation does not occur within the expected time, and do not proceed until separation is achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "Place a fine mesh strainer over a bowl. Pour the contents through the strainer. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.",
+      "final_instruction": "Purpose: Separate butter from the buttermilk and reserve the buttermilk for future use.\n\nRequired items: fine mesh strainer; bowl.\n\nProcedure:\n1) Place a fine mesh strainer over a bowl.\n2) Pour the contents from Step 1 through the strainer into the bowl, so the butter stays in the strainer and the buttermilk collects in the bowl. Reserve the buttermilk for biscuits, pancakes, breads, or other recipes.\n\nNonvisual cues:\n- Nonvisually confirm separation: you should feel a lump of butter in the strainer and a liquid buttermilk collecting in the bowl. If you tilt the strainer slightly, the liquid should run freely while butter remains as a solid mass.\n\nRecovery:\n- If the butter does not separate into a lump in the strainer or the buttermilk is not clearly separated, stop and verify the cream separation in Step 1 before retrying.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: separating butter from buttermilk and reserving buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Maintained two core actions as separate steps (place strainer; pour and reserve) to preserve atomic execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Identified equipment (fine mesh strainer, bowl) and clarified the pour action to separate solids from liquids."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a recovery note in case separation fails, guiding user to verify Step 1 before retrying."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Return the butter to a clean bowl. Cover with ice-cold water and press the butter with a spatula. Drain the cloudy water. Repeat until the water runs mostly clear.",
+      "final_instruction": "Purpose: Wash the butter to remove residual buttermilk.\n\nRequired items: butter (from Step 2, in a clean bowl); ice-cold water; spatula; clean bowl.\n\nProcedure:\n1) Return the butter to a clean bowl.\n2) Cover the butter with ice-cold water and press the butter with a spatula to wash it.\n3) Drain the cloudy water.\n4) Repeat washing and draining until the water runs mostly clear.\n\nNonvisual cues:\n- While washing, you should feel the butter become more cohesive as residual liquid is removed; the water will gradually become clearer. If you cannot see, listen for a slight slosh in the water as you agitate. Stop when the water runs clear to your touch or when you no longer feel any milky residue in the butter.\n\nRecovery:\n- The washing is complete when the water runs mostly clear. If the water remains cloudy after multiple washes, stop and verify that the butter was formed correctly in Step 1 and that you are using fresh ice-cold water.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: washing butter to remove residual buttermilk."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Expanded to four clear atomic actions (return butter, wash, drain, repeat) to guide stepwise execution."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified procedure steps and the water-clarity cue as a concrete, repeatable process."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added completion criterion (water runs mostly clear) and a recovery note if not achieved."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Stir in sea salt if desired. Mix into the butter.",
+      "final_instruction": "Purpose: Season the butter, if desired, and incorporate the salt evenly.\n\nRequired items: sea salt (optional); butter.\n\nNonvisual cues:\n- Feel the butter for even salt distribution; it should become uniformly smooth as salt is integrated.\n- If you cannot visually confirm, listen for a subtle hum from the mixer and feel the texture for uniform consistency.\n- If salt distribution seems uneven, stop and mix for a few more seconds, then recheck by feeling for uniform texture.\n\nProcedure:\n1) If desired, add sea salt to the butter.\n2) Mix until the salt is evenly incorporated.\n\nRecovery:\n- If salt does not appear evenly distributed, continue mixing until incorporation is even. If you chose not to add salt, proceed to the next step.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: seasoning the butter."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Separated into two clear actions: add salt; mix until incorporated."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Clarified that salt addition is optional and requires mixing until incorporation."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added guidance to check for even distribution and continue mixing if needed."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Transfer to a butter crock, butter dish, or airtight container. Refrigerate any extra butter not being used immediately.",
+      "final_instruction": "Purpose: Store butter for later use.\n\nRequired items: butter; storage container such as a butter crock, butter dish, or airtight container.\n\nProcedure:\n1) Transfer the butter to a butter crock, butter dish, or airtight container.\n2) Refrigerate any extra butter not used immediately.\n\nRecovery:\n- Ensure the container is closed and placed in the refrigerator.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Added explicit purpose: storing butter for later use."
+        },
+        {
+          "dimension": "SA",
+          "how_addressed": "Two clear actions: transfer; refrigerate."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Specified storage options and refrigeration without introducing unsupported details."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Added a simple container-seal and refrigeration check to confirm proper storage."
+        }
+      ]
+    }
+  ]
+}

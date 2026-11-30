@@ -1,0 +1,318 @@
+
+Initial pass — TRANSFORMER
+{
+  "records": [
+    {
+      "source_step_id": "1",
+      "original_instruction": "Preheat the oven to 375°F.",
+      "final_instruction": "Purpose: Preheat the oven to 375°F to prepare for baking the Healthy Blueberry Baked Oats.\n\n1) Set the oven temperature to 375°F and start preheating.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit purpose: preheating to 375°F for baking."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies the exact preheating action: set oven to 375°F and begin preheating."
+        }
+      ]
+    },
+    {
+      "source_step_id": "2",
+      "original_instruction": "In a bowl, combine all of the ingredients and mix.",
+      "final_instruction": "Purpose: To combine all listed ingredients in the bowl and mix until evenly incorporated.\n\n1) In a bowl, add the listed ingredients with their quantities: 2 3/4 cups old fashioned rolled oats; 1 1/2 tbsp chia seeds (optional); 1 tsp baking powder; 1/4 tsp fine salt; 1/2 tsp ground cinnamon; 1/4 tsp ground nutmeg; 1/4 cup maple syrup or honey; 1/2 cup applesauce; 2 large eggs; 1 1/2 cups a2 Milk; 1/4 cup melted unsalted butter or coconut oil; 2 tsp pure vanilla extract; 1 1/4 cups frozen blueberries, do not thaw.\n2) Stir until the mixture is evenly combined.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction provides explicit purpose and lists all ingredients with their quantities."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction enumerates all ingredients with exact quantities and directs mixing until evenly combined."
+        }
+      ]
+    },
+    {
+      "source_step_id": "3",
+      "original_instruction": "Transfer to the prepared dish.",
+      "final_instruction": "Purpose: Move the batter from the bowl into the baking dish prepared for cooking.\n\n1) Transfer batter to the prepared dish.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction clarifies the purpose of the action: moving batter to the dish."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves the core action and references the already prepared dish."
+        }
+      ]
+    },
+    {
+      "source_step_id": "4",
+      "original_instruction": "Bake for 30-35 minutes or until center is set.",
+      "final_instruction": "Purpose: Bake the batter until the center is set.\n\n1) Bake in the preheated oven for 30-35 minutes, or until the center is set. Use a timer for 30-35 minutes; check the center is set when the timer ends.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "NVC",
+          "how_addressed": "Includes nonvisual cues: timer usage (30-35 minutes) and center-set doneness as the check."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Preserves the bake duration and the center-set criterion."
+        },
+        {
+          "dimension": "FRS",
+          "how_addressed": "Provides a clear completion criterion (center set) but does not specify a recovery path if not achieved within the window."
+        }
+      ]
+    },
+    {
+      "source_step_id": "5",
+      "original_instruction": "Let sit for 10 minutes before serving.",
+      "final_instruction": "Purpose: Allow the baked oats to rest before serving.\n\n1) Let the dish sit for 10 minutes before serving. Use a timer set to 10 minutes.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds an explicit purpose: resting before serving."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction specifies a 10-minute rest with a timer."
+        }
+      ]
+    },
+    {
+      "source_step_id": "6",
+      "original_instruction": "Top with whipped topping or yogurt and maple syrup, if desired.",
+      "final_instruction": "Purpose: Add optional toppings to finish and enhance flavor.\n\n1) If desired, top with whipped topping.\n2) If desired, top with yogurt and maple syrup.",
+      "ammo_deficits_addressed": [
+        {
+          "dimension": "IE",
+          "how_addressed": "Final_instruction adds explicit purpose: optional finishing toppings."
+        },
+        {
+          "dimension": "EPS",
+          "how_addressed": "Final_instruction preserves both topping options without specifying amounts."
+        }
+      ]
+    }
+  ]
+}
+
+Initial pass — VERIFIER
+{
+  "accepted": true,
+  "records": [
+    {
+      "record_id": "rec_1",
+      "source_step_id": "1",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction adds explicit purpose: preheating to 375°F for baking."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction specifies the exact preheating action: set oven to 375°F and begin preheating."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues are provided for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Step is not decomposed into sub-steps."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_applicable",
+          "explanation": "No explicit feedback or recovery guidance is required by the step."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_2",
+      "source_step_id": "2",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction provides explicit purpose and lists all ingredients with their quantities."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Final_instruction enumerates all ingredients with exact quantities and directs mixing until evenly combined."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues are provided for this step."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Step has a clear two-action sequence: add ingredients with quantities, then mix."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback mechanism for checking mixing completeness."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_3",
+      "source_step_id": "3",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction clarifies the purpose of moving batter to the dish."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Preserves the core action and references the already prepared dish."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "NV cue indicates the batter is moved to the prepared dish."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action step; no decomposition."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit recovery guidance if batter fails to move."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_4",
+      "source_step_id": "4",
+      "source_fidelity": "pass",
+      "blind_usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction includes explicit purpose: bake until center is set."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Bake duration 30-35 minutes and center-set criterion retained."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "NV cue present: timer and center-set check."
+        },
+        {
+          "dimension": "FRS",
+          "status": "addressed",
+          "explanation": "Completion criterion is explicit; no recovery path specified if not achieved within window."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action step; not decomposed."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_5",
+      "source_step_id": "5",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction adds explicit purpose: resting before serving."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "10-minute rest with a timer is specified."
+        },
+        {
+          "dimension": "NVC",
+          "status": "addressed",
+          "explanation": "NV cue indicates timer usage."
+        },
+        {
+          "dimension": "SA",
+          "status": "not_applicable",
+          "explanation": "Single action step; not decomposed."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit recovery guidance if rest duration is not achieved."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    },
+    {
+      "record_id": "rec_6",
+      "source_step_id": "6",
+      "source_fidelity": "pass",
+      "blind_us usability": "pass",
+      "ammo_dimensions": [
+        {
+          "dimension": "IE",
+          "status": "addressed",
+          "explanation": "Final_instruction adds explicit purpose: optional finishing toppings."
+        },
+        {
+          "dimension": "EPS",
+          "status": "addressed",
+          "explanation": "Topping options provided; amounts not specified."
+        },
+        {
+          "dimension": "NVC",
+          "status": "not_addressed",
+          "explanation": "No nonvisual cues for toppings described."
+        },
+        {
+          "dimension": "SA",
+          "status": "addressed",
+          "explanation": "Two-step topping process."
+        },
+        {
+          "dimension": "FRS",
+          "status": "not_addressed",
+          "explanation": "No explicit feedback mechanism for topping success."
+        }
+      ],
+      "issues": [],
+      "step_pass": true
+    }
+  ],
+  "summary": "Transformation accepted: all six steps preserved in order with expanded explicit instructions. AMMO dimensions were addressed per step as indicated. A few nonvisual cue gaps remain (Steps 1, 2, and 6) where no NV guidance is provided; no new steps introduced; no steps removed; step-level atomicity maintained (Steps 2, 4, and 6 show decomposed actions)."
+}
